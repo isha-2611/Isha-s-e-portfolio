@@ -1,0 +1,1419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isha Choudhary Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="ePortfolio of Isha Choudhary, PGDM Financial Management student at FIIB New Delhi: projects, skills, certifications and leadership.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>/* Layout concept: a light analyst's notebook. Mint-white paper, a ledger-grid hero with a drawn trend line, case studies filed as research notes. */
+:root{
+  --paper:#f5f8f7; --surface:#ffffff; --sky:#e5f2ee;
+  --ink:#122e2b; --text:#2a3d3a; --muted:#566c68; --line:#d6e3df;
+  --accent:#0e6b60; --accent-ink:#0a5048; --accent-soft:#e0f0eb;
+  --green:#2d63a6; --green-soft:#e5eef9;
+  --amber:#d8643c; --amber-soft:#fcebe3; --tba:#9a4a1f;
+  --red:#b4483b;
+  --display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --r:12px; --shadow:0 1px 2px rgba(18,46,43,.05), 0 6px 20px rgba(18,46,43,.06);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-padding-top:84px}
+body{margin:0; background:var(--paper); color:var(--text); font:16px/1.65 var(--body)}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:30; background:var(--surface)}
+img{max-width:100%; display:block}
+a{color:var(--accent)}
+a:hover{color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--amber); outline-offset:3px}
+.wrap{max-width:1100px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display); color:var(--ink); line-height:1.18; margin:0 0 .5em; text-wrap:balance; font-weight:650}
+h2{font-size:clamp(1.65rem,3vw,2.2rem)}
+h3{font-size:1.18rem}
+p{margin:0 0 1em}
+.eyebrow{font:600 .74rem/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:.9rem}
+.lead{color:var(--muted); max-width:62ch}
+section{padding-block:76px}
+section.band{background:var(--surface); border-block:1px solid var(--line)}
+.num{font-family:var(--mono); font-variant-numeric:tabular-nums}
+.tba{display:inline-block; background:var(--amber-soft); color:var(--tba); font:600 .74rem var(--body); padding:2px 9px; border-radius:4px; vertical-align:middle}
+
+/* progress */
+.progress{position:fixed; top:env(safe-area-inset-top,0px); left:0; height:3px; width:0; background:var(--accent); z-index:40}
+
+/* header */
+header.nav{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:rgba(255,255,255,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px; gap:16px}
+.brand{font:650 1.12rem var(--display); color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:10px}
+.brand i{font:600 .78rem var(--mono); font-style:normal; color:#fff; background:var(--accent); width:30px; height:30px; display:grid; place-items:center; border-radius:7px}
+.nav ul{list-style:none; display:flex; gap:2px; margin:0; padding:0}
+.nav ul a{display:block; color:var(--muted); text-decoration:none; font-size:.9rem; font-weight:500; padding:8px 11px; border-radius:6px; transition:color .2s, background .2s}
+.nav ul a:hover{color:var(--ink); background:var(--paper)}
+.nav ul a.active{color:var(--accent); background:var(--accent-soft)}
+.menu-btn{display:none; background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:6px 12px; font:500 .9rem var(--body); color:var(--ink); cursor:pointer}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav ul{display:none; position:absolute; top:64px; left:0; right:0; flex-direction:column; background:var(--surface); border-bottom:1px solid var(--line); padding:8px max(16px, env(safe-area-inset-right,0px)) 14px max(16px, env(safe-area-inset-left,0px))}
+  .nav ul.open{display:flex}
+}
+
+/* buttons */
+.btns{display:flex; flex-wrap:wrap; gap:10px}
+.btn{display:inline-flex; align-items:center; gap:8px; padding:10px 17px; border-radius:8px; font:600 .9rem var(--body); text-decoration:none; border:1px solid var(--accent); cursor:pointer; transition:transform .15s, box-shadow .15s, background .15s, color .15s}
+.btn:hover{transform:translateY(-1px); box-shadow:var(--shadow)}
+.btn.primary{background:var(--accent); color:#fff}
+.btn.primary:hover{background:var(--accent-ink); color:#fff}
+.btn.ghost{background:var(--surface); color:var(--accent)}
+.btn.ghost:hover{background:var(--accent-soft)}
+.btn.small{padding:7px 12px; font-size:.82rem}
+
+/* hero */
+.hero{position:relative; overflow:hidden; background:linear-gradient(180deg,var(--surface) 0%,var(--sky) 100%); border-bottom:1px solid var(--line); padding-block:64px 56px}
+.hero > .wrap{position:relative; z-index:1}
+.ledger{position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none}
+.ledger .grid line{stroke:var(--line); stroke-width:1}
+.ledger .trend{fill:none; stroke:var(--accent); stroke-opacity:.35; stroke-width:2.5; stroke-dasharray:1700; stroke-dashoffset:1700; animation:draw 2.8s ease-out .2s forwards}
+.ledger .area{fill:var(--accent); opacity:0; animation:areaIn 1.2s ease 2s forwards}
+.ledger .dot{fill:var(--amber); opacity:0; animation:fadeIn .4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes areaIn{to{opacity:.05}}
+@keyframes fadeIn{to{opacity:.8}}
+.hero-grid{display:grid; grid-template-columns:210px minmax(0,1fr); gap:48px; align-items:center}
+.photo{width:210px; aspect-ratio:1; max-width:100%; border-radius:50%; background:var(--surface); border:2px dashed var(--accent); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; box-shadow:var(--shadow)}
+.photo b{font:650 2.8rem var(--display); color:var(--accent)}
+.photo.has-img{border:3px solid var(--surface); outline:2px solid var(--accent); outline-offset:3px; overflow:hidden; background:var(--sky)}
+.photo.has-img img{width:100%; height:100%; object-fit:cover; border-radius:50%}
+.photo span{font-size:.72rem; color:var(--muted)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.5rem); margin-bottom:.2em}
+.typeline{font:500 1.02rem var(--body); color:var(--muted); margin:0 0 .9rem; min-height:1.65em}
+.typeline .typed{color:var(--accent); font-weight:600}
+.caret{display:inline-block; width:2px; height:1.05em; background:var(--amber); vertical-align:-2px; margin-left:2px; animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.position{font:500 1.18rem/1.55 var(--body); color:var(--ink); max-width:60ch; margin-bottom:.9rem}
+.creds{display:flex; flex-wrap:wrap; gap:6px 16px; color:var(--muted); font-size:.9rem; margin:0 0 1rem; padding:0; list-style:none}
+.creds b{color:var(--ink); font-weight:600}
+.roles{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 1.4rem; padding:0; list-style:none}
+.roles li{background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:4px 13px; font-size:.84rem; font-weight:500; color:var(--ink)}
+.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:40px}
+.stat{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:14px 16px; transition:transform .2s, border-color .2s}
+.stat:hover{transform:translateY(-2px); border-color:var(--accent)}
+.stat b{display:block; font:600 1.55rem var(--mono); color:var(--accent); font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem; color:var(--muted)}
+.intro > *{animation:rise .6s ease both}
+.intro > *:nth-child(2){animation-delay:.07s}.intro > *:nth-child(3){animation-delay:.14s}.intro > *:nth-child(4){animation-delay:.21s}
+.intro > *:nth-child(5){animation-delay:.28s}.intro > *:nth-child(6){animation-delay:.35s}.intro > *:nth-child(7){animation-delay:.42s}
+@keyframes rise{from{opacity:.001; transform:translateY(10px)}to{opacity:1; transform:none}}
+@media (max-width:760px){.hero-grid{grid-template-columns:1fr; gap:22px}.photo{width:130px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* about */
+.two{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:48px; align-items:start}
+@media (max-width:820px){.two{grid-template-columns:1fr; gap:28px}}
+.timeline{list-style:none; margin:0; padding:0; border-left:2px solid var(--line)}
+.timeline li{position:relative; padding:0 0 20px 22px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:""; position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--surface); border:2px solid var(--accent)}
+.timeline li:first-child::before{background:var(--accent)}
+.timeline .yr{font:600 .78rem var(--mono); color:var(--accent)}
+.timeline b{display:block; color:var(--ink)}
+.timeline small{color:var(--muted); font-size:.86rem}
+.score{display:inline-block; margin-left:6px; font:600 .74rem var(--mono); color:var(--green); background:var(--green-soft); padding:1px 7px; border-radius:4px}
+.course{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+.course span{font-size:.76rem; color:var(--accent-ink); background:var(--accent-soft); padding:2px 8px; border-radius:4px}
+
+/* chips */
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0}
+.chip{border:1px solid var(--line); background:var(--surface); color:var(--muted); font:600 .8rem var(--body); padding:6px 13px; border-radius:999px; cursor:pointer; transition:all .2s}
+.chip:hover{border-color:var(--accent); color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:#fff}
+
+/* skills */
+.lists{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:26px}
+@media (max-width:760px){.lists{grid-template-columns:1fr}}
+.panel{background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:22px}
+.panel h3{font-size:1.05rem; margin-bottom:.6rem}
+.panel ul{list-style:none; margin:0; padding:0}
+.skill{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 12px; align-items:start; padding:11px 0; border-top:1px solid var(--line); transition:opacity .25s}
+.skill:first-child{border-top:0; padding-top:2px}
+.skill b{color:var(--ink); font-weight:600}
+.skill small{grid-column:1/-1; color:var(--muted); font-size:.82rem}
+.skill.dim{opacity:.28}
+.st{font:600 .68rem var(--body); text-transform:uppercase; letter-spacing:.05em; padding:3px 8px; border-radius:999px; white-space:nowrap}
+.st.proj{color:var(--accent-ink); background:var(--accent-soft)}
+.st.cert{color:var(--green); background:var(--green-soft)}
+.st.todo{color:var(--tba); background:var(--amber-soft)}
+.st.learn{color:var(--muted); background:#eef1f5}
+.langs{margin-top:18px; font-size:.9rem; color:var(--muted)}
+.langs b{color:var(--ink)}
+
+/* certs */
+.certs{list-style:none; padding:0; margin:26px 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
+@media (max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.certs{grid-template-columns:1fr}}
+.cert{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px 18px; display:flex; flex-direction:column; gap:6px; transition:transform .15s, border-color .2s}
+.cert:hover{transform:translateY(-2px); border-color:var(--accent)}
+.cert .iss{font:600 .7rem var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+.cert b{color:var(--ink); line-height:1.35}
+.cert a{margin-top:auto; font-weight:600; font-size:.86rem; text-decoration:none}
+.cert a::after{content:" ↗"}
+.cert .tba{margin-top:auto; align-self:flex-start}
+.ach{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:30px}
+@media (max-width:760px){.ach{grid-template-columns:1fr}}
+.ach div{border-top:3px solid var(--amber); background:var(--surface); padding:14px 16px; border-radius:0 0 10px 10px; font-size:.92rem; color:var(--ink)}
+
+/* project list */
+.plist{list-style:none; margin:24px 0 0; padding:0; border-top:1px solid var(--line)}
+.plist li{border-bottom:1px solid var(--line); overflow:hidden; max-height:240px; transition:max-height .35s ease, opacity .3s}
+.plist li.hide{max-height:0; opacity:0; border-bottom-width:0}
+.plist a{display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:18px; padding:22px 10px; text-decoration:none; color:var(--ink); transition:background .2s, padding .2s}
+.plist .kick{display:block; font:600 .72rem var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:6px}
+.plist .t{display:block; font:650 clamp(1.15rem,2.3vw,1.45rem)/1.3 var(--display); text-wrap:balance}
+.plist .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+.plist .tags i{font-style:normal; font:600 .68rem var(--body); color:var(--accent-ink); background:var(--accent-soft); padding:2px 8px; border-radius:4px}
+.plist .tags i.wip{color:var(--tba); background:var(--amber-soft)}
+.plist .go{font:600 .85rem var(--body); color:var(--accent); white-space:nowrap; transition:transform .2s}
+.plist a:hover{background:var(--surface); padding-left:18px}
+.plist a:hover .t{color:var(--accent)}
+.plist a:hover .go{transform:translateX(5px)}
+@media (max-width:560px){.plist .go{display:none}}
+.peek{position:fixed; width:250px; border-radius:10px; overflow:hidden; border:1px solid var(--line); box-shadow:0 18px 40px rgba(18,46,43,.18); pointer-events:none; opacity:0; transform:scale(.94) rotate(-1.5deg); transition:opacity .2s, transform .2s; z-index:25; background:var(--surface)}
+.peek.show{opacity:1; transform:scale(1) rotate(-1.5deg)}
+.peek img{width:100%; height:160px; object-fit:cover; object-position:top}
+@media (hover:none){.peek{display:none}}
+
+/* leadership */
+.lead-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:26px}
+@media (max-width:760px){.lead-grid{grid-template-columns:1fr}}
+.lcard{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:22px}
+.lcard .when{font:600 .74rem var(--mono); color:var(--accent)}
+.lcard h3{margin:.3rem 0 .2rem}
+.lcard .org{color:var(--muted); font-size:.88rem; margin-bottom:.8rem}
+.lcard ul{margin:0; padding-left:18px}
+.lcard li{margin:.35rem 0; font-size:.94rem}
+.lcard .figs{display:flex; flex-wrap:wrap; gap:10px; margin:0 0 12px}
+.lcard .figs span{background:var(--accent-soft); color:var(--accent-ink); border-radius:8px; padding:6px 10px; font-size:.8rem}
+.lcard .figs b{font:600 1.05rem var(--mono); margin-right:4px}
+
+/* contact */
+.contact-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:26px}
+@media (max-width:900px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.contact-grid{grid-template-columns:1fr}}
+.cbox{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px 18px; min-width:0}
+.cbox .lab{display:flex; justify-content:space-between; align-items:center; font:600 .7rem var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:6px}
+.cbox .val{color:var(--ink); font-weight:500; overflow-wrap:anywhere; user-select:all}
+.cbox a.val{color:var(--accent); user-select:auto}
+.copy{font:600 .7rem var(--body); background:var(--accent-soft); color:var(--accent); border:0; border-radius:4px; padding:3px 8px; cursor:pointer; letter-spacing:0; text-transform:none}
+footer{background:var(--surface); border-top:1px solid var(--line); color:var(--muted); padding-block:26px; font-size:.85rem}
+
+/* ---------- project view ---------- */
+.view[hidden]{display:none}
+.p-hero{background:linear-gradient(180deg,var(--surface) 0%,var(--sky) 100%); border-bottom:1px solid var(--line); padding-block:40px 44px; position:relative; overflow:hidden}
+.p-hero > .wrap{position:relative; z-index:1}
+.crumb{display:inline-flex; gap:6px; font-size:.88rem; font-weight:500; text-decoration:none; color:var(--muted); margin-bottom:22px}
+.crumb:hover{color:var(--accent)}
+.p-hero .kick{font:600 .74rem var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--accent); margin-bottom:10px}
+.p-hero h1{font-size:clamp(1.8rem,4.2vw,2.7rem); max-width:24ch}
+.p-hero .sub{color:var(--muted); font-size:1.02rem; max-width:64ch; margin:0}
+.meta{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; padding:0; list-style:none}
+.meta li{background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:.82rem; color:var(--ink)}
+.p-body{padding-block:40px 64px}
+.role{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); padding:18px 22px; border-radius:0 var(--r) var(--r) 0; margin:0 0 26px}
+.role p{margin:.25rem 0}
+.kpis{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:0 0 28px}
+.kpi{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px; transition:transform .2s, border-color .2s}
+.kpi:hover{transform:translateY(-2px); border-color:var(--accent)}
+.kpi b{display:block; font:600 1.5rem var(--mono); color:var(--accent); font-variant-numeric:tabular-nums}
+.kpi span{font-size:.82rem; color:var(--muted)}
+.tabs{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); overflow:hidden}
+.tablist{display:flex; background:var(--paper); border-bottom:1px solid var(--line)}
+.tablist button{flex:1; background:none; border:0; padding:15px 8px; font:600 .9rem var(--body); color:var(--muted); cursor:pointer; transition:color .2s, background .2s}
+.tablist button .n{display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%; background:var(--line); color:var(--muted); font:600 .72rem var(--mono); margin-right:8px; transition:background .2s, color .2s}
+.tablist button:hover{color:var(--ink)}
+.tablist button[aria-selected="true"]{color:var(--ink); background:var(--surface)}
+.tablist button[aria-selected="true"] .n{background:var(--accent); color:#fff}
+.tabprog{height:3px; background:var(--line)}
+.tabprog i{display:block; height:100%; width:33.33%; background:var(--accent); transition:width .35s ease}
+.tabpanel{padding:24px 26px}
+.tabpanel ul{padding-left:20px; margin:.2rem 0}
+.tabpanel li{margin:.4rem 0; max-width:78ch}
+.tabpanel p{max-width:78ch}
+.tabpanel:not([hidden]){animation:panelIn .3s ease}
+@keyframes panelIn{from{opacity:.001; transform:translateY(5px)}to{opacity:1; transform:none}}
+@media (max-width:560px){.tablist button{font-size:.82rem; padding:13px 4px}.tablist button .n{display:none}.tabpanel{padding:18px}}
+.hint{font-size:.8rem; color:var(--muted); margin:8px 2px 0}
+.block{margin-top:36px}
+.block > h2{font-size:1.4rem}
+.links{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:0 0 20px}
+.gallery{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px}
+.gallery.wide{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+figure{margin:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden}
+figure button{display:block; width:100%; padding:0; border:0; background:none; cursor:zoom-in}
+figure img{width:100%; height:auto; transition:transform .3s}
+figure button:hover img{transform:scale(1.03)}
+figcaption{font-size:.8rem; color:var(--muted); padding:8px 12px}
+.pager{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:48px; padding-top:24px; border-top:1px solid var(--line)}
+.pager a{display:block; text-decoration:none; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:14px 18px; color:var(--ink); transition:border-color .2s}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block; font:600 .7rem var(--mono); text-transform:uppercase; letter-spacing:.08em; color:var(--muted)}
+.pager .nx{text-align:right}
+@media (max-width:560px){.pager{grid-template-columns:1fr}.pager .nx{text-align:left}}
+
+/* charts */
+.chartbox{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:22px; position:relative}
+.chartbox .sub{color:var(--muted); font-size:.88rem; margin:0}
+.chart{position:relative; height:300px; margin-top:12px}
+.chart svg{width:100%; height:100%; overflow:visible}
+.chart .bar{fill:var(--accent); transition:fill .2s; cursor:pointer}
+.chart .bar:hover,.chart .bar.on{fill:var(--amber)}
+.chart .bar.neg{fill:var(--red)}
+.chart .axis text,.chart .xl{font:500 11px var(--mono); fill:var(--muted)}
+.chart .axis line{stroke:var(--line)}
+.chart .zero{stroke:var(--muted)}
+.chart .vl{font:600 11px var(--mono); fill:var(--ink); text-anchor:middle}
+.tip{position:absolute; z-index:5; pointer-events:none; background:var(--ink); color:#fff; font-size:.8rem; padding:7px 10px; border-radius:6px; transform:translate(-50%,-115%); white-space:nowrap; opacity:0; transition:opacity .15s}
+.tip.show{opacity:1}
+.chart-note{font-size:.78rem; color:var(--muted); margin:6px 0 0}
+.insight{margin:12px 0 0; padding:10px 14px; background:var(--accent-soft); border-radius:8px; font-size:.9rem; color:var(--ink)}
+.chart-wrap{overflow-x:auto}
+.ranges{margin-top:16px; min-width:520px}
+.rrow{display:grid; grid-template-columns:90px minmax(0,1fr); align-items:center; gap:14px; padding:12px 0; border-top:1px solid var(--line)}
+.rrow:first-child{border-top:0}
+.rrow b{color:var(--ink); font-size:.95rem}
+.track{position:relative; height:34px}
+.track .base{position:absolute; top:16px; left:0; right:0; height:2px; background:var(--line)}
+.track .span{position:absolute; top:11px; height:12px; border-radius:6px; background:var(--accent-soft); border:1px solid var(--line); width:0; transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.track .pt{position:absolute; top:9px; width:16px; height:16px; margin-left:-8px; border-radius:50%; background:var(--accent); border:2px solid var(--surface); box-shadow:0 0 0 1px var(--accent); cursor:pointer; transition:transform .15s}
+.track .pt.mid{background:var(--surface); box-shadow:0 0 0 2px var(--accent)}
+.track .pt.z{background:var(--amber); box-shadow:0 0 0 1px var(--amber)}
+.track .pt:hover,.track .pt:focus-visible{transform:scale(1.3)}
+.rscale{position:relative; height:18px; margin-left:104px; font:500 .72rem var(--mono); color:var(--muted)}
+.rscale span{position:absolute; transform:translateX(-50%); white-space:nowrap}
+.rscale span:first-child{transform:none}.rscale span:last-child{transform:translateX(-100%)}
+.rlegend{display:flex; gap:16px; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin-top:10px}
+.rlegend i{display:inline-block; width:11px; height:11px; border-radius:50%; background:var(--accent); vertical-align:-1px; margin-right:6px}
+.rlegend i.m{background:var(--surface); box-shadow:inset 0 0 0 2px var(--accent)}
+.rlegend i.z{background:var(--amber)}
+
+/* carousel */
+.carousel{position:relative}
+.ctrack{display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; padding:2px 2px 12px; scrollbar-width:none}
+.ctrack::-webkit-scrollbar{display:none}
+.ctrack figure{flex:0 0 min(310px,80%); scroll-snap-align:start}
+.cbtn{position:absolute; top:42%; width:40px; height:40px; border-radius:50%; border:1px solid var(--line); background:var(--surface); color:var(--accent); font-size:1.05rem; cursor:pointer; box-shadow:var(--shadow); z-index:2; transition:opacity .2s, transform .15s}
+.cbtn:hover{transform:scale(1.08)}
+.cbtn.prev{left:-12px}.cbtn.next{right:-12px}
+.cbtn:disabled{opacity:0; pointer-events:none}
+.cdots{display:flex; justify-content:center; gap:7px; margin-top:4px}
+.cdots button{width:8px; height:8px; border-radius:50%; border:0; padding:0; background:var(--line); cursor:pointer; transition:width .25s, background .25s}
+.cdots button.on{width:22px; border-radius:4px; background:var(--accent)}
+@media (max-width:560px){.cbtn{display:none}}
+
+/* overlays */
+.overlay{position:fixed; inset:0; z-index:60; background:rgba(18,46,43,.72); display:flex; align-items:center; justify-content:center; padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.overlay[hidden]{display:none !important}
+.lb img{max-height:84vh; max-width:94vw; border-radius:6px; background:var(--surface)}
+.lb p{position:absolute; bottom:max(14px,env(safe-area-inset-bottom,0px)); left:0; right:0; text-align:center; color:#fff; font-size:.88rem; margin:0; padding:0 20px}
+.x{position:absolute; top:max(14px,env(safe-area-inset-top,0px)); right:max(14px,env(safe-area-inset-right,0px)); background:var(--surface); border:0; color:var(--ink); font-size:1.3rem; width:40px; height:40px; border-radius:50%; cursor:pointer; z-index:2}
+.docv .sheet{background:var(--paper); width:min(920px,100%); height:100%; border-radius:12px; display:flex; flex-direction:column; overflow:hidden}
+.docv .bar{display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 16px; background:var(--surface); border-bottom:1px solid var(--line)}
+.docv .bar b{color:var(--ink); font-family:var(--display); font-size:1.05rem; min-width:0}
+.docv .bar .acts{display:flex; gap:8px; align-items:center; flex-shrink:0}
+.docv .pages{overflow-y:auto; padding:18px; display:flex; flex-direction:column; gap:14px; align-items:center}
+.docv .pages img{width:100%; max-width:820px; background:#fff; box-shadow:var(--shadow); border-radius:4px}
+.docv .close{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:6px 12px; font:600 .85rem var(--body); color:var(--ink); cursor:pointer}
+
+.totop{position:fixed; right:max(18px, calc(env(safe-area-inset-right,0px) + 12px)); bottom:max(18px, calc(env(safe-area-inset-bottom,0px) + 12px)); width:42px; height:42px; border-radius:50%; border:1px solid var(--line); background:var(--surface); color:var(--accent); font-size:1.05rem; cursor:pointer; box-shadow:var(--shadow); opacity:0; pointer-events:none; transition:opacity .25s; z-index:30}
+.totop.show{opacity:1; pointer-events:auto}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important; transition:none !important; scroll-behavior:auto !important}
+  .ledger .trend{stroke-dashoffset:0}
+  .ledger .area{opacity:.05}.ledger .dot{opacity:.8}
+}
+
+/* embedded HCLTech dashboard */
+.dash-host{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:18px; overflow:hidden}
+.cert .acts{margin-top:auto; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center}
+.cert .acts a,.cert .acts button{margin:0; font:600 .86rem var(--body); color:var(--accent); background:none; border:0; padding:0; cursor:pointer; text-decoration:none}
+.cert .acts button::after{content:""}
+.cert small{font:500 .72rem var(--mono); color:var(--muted); overflow-wrap:anywhere}
+
+.ev{display:inline-flex; align-items:center; gap:6px; margin-top:8px; padding:5px 11px; border:1px solid var(--accent); border-radius:999px; background:var(--surface); color:var(--accent); font:600 .78rem var(--body); cursor:pointer; transition:background .2s, color .2s}
+.ev::before{content:"▸"; font-size:.7rem}
+.ev:hover{background:var(--accent); color:#fff}
+.timeline .ev{display:flex; width:fit-content}
+.lcard .ev{margin-top:14px}
+.docv .pages .dvfig{width:100%; max-width:820px; background:var(--surface); border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:0}
+.docv .pages .dvfig img{box-shadow:none; border-radius:0; max-width:none}
+.docv .pages .dvfig figcaption{font-size:.85rem; color:var(--muted); padding:10px 14px}
+.docv .pages > *{flex-shrink:0}
+
+.docv .bar{position:sticky; top:0}
+.docv .bar .ttl{flex:1; min-width:0; display:flex; flex-direction:column}
+.docv .bar .ttl b{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.docv .bar .count{font:500 .74rem var(--mono); color:var(--muted)}
+.docv .back{flex-shrink:0; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:7px 12px; font:600 .85rem var(--body); cursor:pointer}
+.docv .back:hover{background:var(--accent-ink)}
+.docv .close{font-size:1rem; width:36px; height:34px; padding:0}
+
+/* ===== v3: shell with sticky profile ===== */
+.shell{display:grid; grid-template-columns:240px minmax(0,1fr); gap:44px; max-width:1260px; align-items:start}
+.shell .main .wrap{max-width:none; padding-left:0; padding-right:0}
+.shell .main section{padding-block:64px; border-top:1px solid var(--line)}
+.shell .main section:first-child{border-top:0}
+.shell .main section.band{background:none; border-block:0; border-top:1px solid var(--line)}
+.side{position:sticky; top:calc(env(safe-area-inset-top,0px) + 84px); padding-block:40px 24px; display:flex; flex-direction:column; gap:16px}
+.sidecard{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:18px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:6px; box-shadow:var(--shadow)}
+.sidephoto{width:92px; height:92px; border-radius:50%; object-fit:cover; outline:2px solid var(--accent); outline-offset:3px; margin-bottom:6px}
+.sname{font:650 1.1rem var(--display); color:var(--ink)}
+.srole{font-size:.8rem; color:var(--muted)}
+.sroles{list-style:none; padding:0; margin:6px 0; display:flex; flex-wrap:wrap; justify-content:center; gap:4px}
+.sroles li{font-size:.7rem; font-weight:600; color:var(--accent-ink); background:var(--accent-soft); padding:2px 8px; border-radius:999px}
+.sbtns{display:flex; gap:6px; flex-wrap:wrap; justify-content:center; margin-top:4px}
+.scopy{margin-top:4px}
+.snav{display:flex; flex-direction:column; gap:2px; padding-left:4px}
+.snav span{font:600 .68rem var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:6px}
+.snav a{font-size:.86rem; color:var(--muted); text-decoration:none; padding:5px 10px; border-left:2px solid var(--line); transition:all .2s}
+.snav a:hover{color:var(--ink)}
+.snav a.active{color:var(--accent); border-left-color:var(--accent); font-weight:600; background:var(--accent-soft)}
+@media (max-width:1000px){.shell{display:block}.side{display:none}}
+
+/* recruiter toggle */
+.navr{display:flex; align-items:center; gap:8px}
+.rmode-btn{border:1px solid var(--amber); background:var(--amber-soft); color:var(--tba); font:600 .82rem var(--body); padding:7px 12px; border-radius:999px; cursor:pointer; white-space:nowrap; transition:all .2s}
+.rmode-btn:hover,.rmode-btn.on{background:var(--amber); color:#fff}
+.side-r{width:100%}
+@media (max-width:860px){.nav .wrap{gap:8px}.rmode-btn{padding:6px 10px; font-size:.76rem}}
+@media (max-width:400px){.brand{font-size:1rem}.brand i{display:none}}
+
+/* journey */
+.journey{margin-top:22px; --prog:100%}
+.jbar{display:flex; align-items:center; gap:8px}
+.jtrack{position:relative; flex:1; min-width:0; display:flex; gap:0; overflow-x:auto; scroll-snap-type:x proximity; padding:10px 4px 6px; scrollbar-width:thin}
+.jtrack::before{content:""; position:absolute; left:0; right:0; top:27px; height:2px; background:var(--line); min-width:100%}
+.jstop{position:relative; flex:0 0 132px; scroll-snap-align:center; background:none; border:0; padding:0 8px; text-align:left; cursor:pointer; display:flex; flex-direction:column; gap:4px; color:var(--muted)}
+.jdot{width:16px; height:16px; border-radius:50%; background:var(--surface); border:2px solid var(--line); margin:10px 0 6px; position:relative; z-index:1; transition:all .25s}
+.jstop.done .jdot{border-color:var(--accent); background:var(--accent-soft)}
+.jstop[aria-selected="true"] .jdot{background:var(--accent); border-color:var(--accent); box-shadow:0 0 0 5px var(--accent-soft); transform:scale(1.15)}
+.jyr{font:600 .72rem var(--mono); color:var(--accent)}
+.jt{font-size:.82rem; line-height:1.3; color:var(--ink); font-weight:500}
+.jstop[aria-selected="true"] .jt{font-weight:700}
+.jstop:hover .jdot{border-color:var(--accent)}
+.jnav{flex:0 0 36px; height:36px; border-radius:50%; border:1px solid var(--line); background:var(--surface); color:var(--accent); cursor:pointer; font-size:1rem}
+.jnav:disabled{opacity:.35; cursor:default}
+.jpanel{margin-top:14px; background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:0 var(--r) var(--r) 0; padding:18px 22px; animation:panelIn .3s ease}
+.jpanel h3{margin:.2rem 0 .3rem}
+.jpanel p{margin:0; max-width:70ch}
+.jwhen{font:600 .74rem var(--mono); color:var(--muted)}
+.jacts{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.jacts .ev{margin-top:0; text-decoration:none}
+
+/* proof jumps */
+.proof{grid-column:1/-1; justify-self:start; background:none; border:0; padding:2px 0; font:600 .78rem var(--body); color:var(--accent); cursor:pointer; opacity:.75; transition:opacity .2s, transform .2s}
+.skill:hover .proof,.proof:focus-visible{opacity:1; transform:translateX(3px)}
+.flash{animation:flash 2.2s ease}
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(216,100,60,0)}15%,55%{box-shadow:0 0 0 6px rgba(216,100,60,.45)}}
+
+/* project cards */
+.pgrid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:22px}
+@media (max-width:700px){.pgrid{grid-template-columns:1fr}}
+.pcard{display:flex; flex-direction:column; gap:6px; background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:16px 18px 18px; text-decoration:none; color:var(--ink); transition:transform .25s, box-shadow .25s, border-color .25s}
+.pcard.hide{display:none}
+.pcard:hover,.pcard:focus-visible{transform:translateY(-4px); box-shadow:0 14px 34px rgba(18,46,43,.12); border-color:var(--accent)}
+.pcard .viz{height:104px; border-radius:8px; background:linear-gradient(180deg,var(--sky),var(--surface)); border:1px solid var(--line); padding:8px 10px; display:flex; flex-direction:column; justify-content:center; gap:4px; overflow:hidden; margin-bottom:6px}
+.pcard .viz svg{width:100%; height:64px; overflow:visible}
+.pcard .sl{fill:none; stroke:var(--accent); stroke-width:2.5; stroke-dasharray:100; stroke-dashoffset:0; transition:stroke-dashoffset 0s}
+.pcard:hover .sl{animation:redraw 1s ease}
+@keyframes redraw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.pcard .sa{fill:var(--accent); opacity:.08}
+.pcard .sd circle{fill:var(--amber)}
+.vcap{font:500 .72rem var(--mono); color:var(--muted)}
+.tiles{display:flex; gap:4px; justify-content:center}
+.tiles i{font:700 .95rem var(--mono); font-style:normal; width:26px; height:30px; display:grid; place-items:center; border-radius:4px; background:var(--accent); color:#fff; transition:transform .4s}
+.tiles i:nth-child(3n+2){background:var(--amber)}
+.tiles i:nth-child(3n){background:var(--ink)}
+.pcard:hover .tiles i{transform:rotateX(360deg); transition-delay:var(--d)}
+.rbars{display:flex; flex-direction:column; gap:5px}
+.rbars div{display:grid; grid-template-columns:62px 1fr; align-items:center; gap:8px; font-size:.72rem}
+.rbars b{color:var(--ink); font-weight:600}
+.rbars span{position:relative; height:9px; background:var(--line); border-radius:5px}
+.rbars i{position:absolute; top:0; bottom:0; border-radius:5px; background:var(--accent); transform-origin:left; transition:transform .5s}
+.rbars div:nth-child(2) i{background:var(--amber)}
+.pcard:hover .rbars i{animation:grow .7s ease}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pcard .kick{font:600 .7rem var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+.pcard .t{font:650 1.12rem/1.3 var(--display); text-wrap:balance}
+.pcard .tags{display:flex; flex-wrap:wrap; gap:5px}
+.pcard .tags i{font-style:normal; font:600 .66rem var(--body); color:var(--accent-ink); background:var(--accent-soft); padding:2px 7px; border-radius:4px}
+.pcard .more{font-size:.86rem; color:var(--text); line-height:1.5; max-height:0; opacity:0; overflow:hidden; transition:max-height .35s ease, opacity .3s}
+.pcard:hover .more,.pcard:focus-visible .more{max-height:120px; opacity:1}
+@media (hover:none){.pcard .more{max-height:none; opacity:1}}
+.pcard .go{font:600 .84rem var(--body); color:var(--accent); margin-top:auto; padding-top:4px}
+
+/* recruiter summary view */
+.rhead{display:flex; gap:24px; align-items:center}
+.rhead h1{margin-bottom:.2em}
+.rphoto{width:120px; height:120px; border-radius:50%; object-fit:cover; outline:2px solid var(--accent); outline-offset:4px; flex-shrink:0}
+@media (max-width:600px){.rhead{flex-direction:column; align-items:flex-start}.rphoto{width:96px; height:96px}}
+.rgrid{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:32px}
+@media (max-width:820px){.rgrid{grid-template-columns:1fr}}
+.rcol h2{font-size:1.25rem; margin:4px 0 12px}
+.rcol h2:not(:first-child){margin-top:26px}
+.rcard{display:flex; flex-direction:column; gap:3px; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:13px 16px; margin-bottom:10px; text-decoration:none; color:var(--text); transition:transform .2s, border-color .2s}
+.rcard:hover{transform:translateX(4px); border-color:var(--accent)}
+.rcard .kick{font:600 .68rem var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+.rcard b{font:650 1.02rem var(--display); color:var(--ink)}
+.rcard span:last-child{font-size:.86rem}
+.rchips{display:flex; flex-wrap:wrap; gap:8px}
+.chipp{opacity:1; border:1px solid var(--accent); border-radius:999px; padding:5px 12px; background:var(--surface)}
+.chipp:hover{background:var(--accent); color:#fff; transform:none}
+.chipp::after{content:" ↗"}
+.rlist{margin:0; padding-left:18px}
+.rlist li{margin:.35rem 0; font-size:.92rem}
+.rcontact{display:flex; flex-wrap:wrap; gap:8px}
+.rcontact .copy{font:600 .9rem var(--body); padding:10px 17px; border-radius:8px; background:var(--surface); color:var(--accent); border:1px solid var(--accent)}
+.rback{margin-top:34px; display:flex; justify-content:center}
+.jtrack::before{display:none}
+.jstop::before{content:""; position:absolute; left:0; right:0; top:17px; height:2px; background:var(--line)}
+.jstop:first-child::before{left:16px}
+.jstop:last-child::before{right:calc(100% - 24px)}
+.jstop.done::before,.jstop[aria-selected="true"]::before{background:var(--accent)}
+.jstop[aria-selected="true"]::before{right:calc(100% - 24px)}
+.jstop:last-child[aria-selected="true"]::before{right:calc(100% - 24px)}
+.navr{order:3}
+.nav ul{order:2}
+@media (min-width:861px){.nav ul{margin-left:auto}}
+.jstop[aria-selected="true"]::before{right:0; background:linear-gradient(90deg,var(--accent) 0 24px,var(--line) 24px)}
+.jstop:last-child[aria-selected="true"]::before{right:calc(100% - 24px); background:var(--accent)}
+
+/* ===== v4: animation layer ===== */
+/* scroll reveal: only elements below the first screen start hidden, so the page is complete at rest */
+.rv-pre{opacity:0; transform:translateY(22px) scale(.985)}
+.rv-in{opacity:1; transform:none; transition:opacity .7s cubic-bezier(.2,.8,.2,1) var(--rd,0ms), transform .7s cubic-bezier(.2,.8,.2,1) var(--rd,0ms)}
+
+/* hero: drifting light blobs */
+.hero::before,.hero::after{content:""; position:absolute; z-index:0; border-radius:50%; filter:blur(60px); opacity:.45; pointer-events:none}
+.hero::before{width:380px; height:380px; background:var(--accent-soft); top:-80px; right:8%; animation:drift 16s ease-in-out infinite alternate}
+.hero::after{width:300px; height:300px; background:var(--amber-soft); bottom:-90px; left:12%; animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-60px,40px) scale(1.15)}}
+
+/* hero: rotating ring around the photo */
+.photo.has-img{position:relative; outline:0; overflow:visible; border:0; background:none}
+.photo.has-img::before{content:""; position:absolute; inset:-7px; border-radius:50%; background:conic-gradient(from 0deg,var(--accent),var(--amber),var(--accent-soft),var(--accent)); animation:spin 9s linear infinite; z-index:-1}
+.photo.has-img::after{content:""; position:absolute; inset:-3px; border-radius:50%; background:var(--surface); z-index:-1}
+.photo.has-img img{position:relative; z-index:1}
+.hero-grid{isolation:isolate}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* hero: name underline sweep and highlighted phrase */
+.hero h1{position:relative; display:inline-block}
+.hero h1::after{content:""; position:absolute; left:0; bottom:-4px; height:4px; width:100%; border-radius:2px; background:linear-gradient(90deg,var(--accent),var(--amber)); transform:scaleX(0); transform-origin:left; animation:sweep 1s cubic-bezier(.2,.8,.2,1) .6s forwards}
+@keyframes sweep{to{transform:scaleX(1)}}
+.mark{background:linear-gradient(transparent 62%,var(--amber-soft) 62%) no-repeat; background-size:0% 100%; animation:markIn 1.1s ease 1.2s forwards}
+@keyframes markIn{to{background-size:100% 100%}}
+.roles li{animation:pop .5s cubic-bezier(.3,1.5,.5,1) both; animation-delay:calc(.5s + var(--ri,0) * 90ms)}
+.roles li:nth-child(2){--ri:1}.roles li:nth-child(3){--ri:2}
+@keyframes pop{from{opacity:.001; transform:scale(.7)}to{opacity:1; transform:none}}
+.stat{animation:rise .6s ease both}
+.stat:nth-child(1){animation-delay:.5s}.stat:nth-child(2){animation-delay:.6s}.stat:nth-child(3){animation-delay:.7s}.stat:nth-child(4){animation-delay:.8s}
+
+/* buttons: light sweep on hover */
+.btn{position:relative; overflow:hidden}
+.btn::after{content:""; position:absolute; top:0; bottom:0; left:-60%; width:40%; background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent); transform:skewX(-20deg); transition:left .6s ease}
+.btn:hover::after{left:130%}
+
+/* nav: sliding indicator */
+.nav ul{position:relative}
+.nav-ind{position:absolute; bottom:-2px; height:2px; border-radius:2px; background:var(--accent); transition:left .35s cubic-bezier(.2,.8,.2,1), width .35s cubic-bezier(.2,.8,.2,1), opacity .2s; opacity:0; pointer-events:none}
+@media (max-width:860px){.nav-ind{display:none}}
+
+/* views: enter animation when switching pages */
+.view.enter{animation:viewIn .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes viewIn{from{opacity:.001; transform:translateY(16px)}to{opacity:1; transform:none}}
+
+/* project cards: 3D tilt + glare */
+.pgrid{perspective:900px}
+.pcard{transform-style:preserve-3d; will-change:transform}
+.pcard.tilting{transition:transform .08s linear, box-shadow .25s, border-color .25s}
+.pcard .viz{position:relative}
+.pcard .viz::after{content:""; position:absolute; inset:0; background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.55),transparent 55%); opacity:0; transition:opacity .3s; pointer-events:none}
+.pcard:hover .viz::after{opacity:1}
+
+/* timeline: pulse on the selected milestone */
+.jstop[aria-selected="true"] .jdot{animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(14,107,96,.45)}70%{box-shadow:0 0 0 12px rgba(14,107,96,0)}100%{box-shadow:0 0 0 0 rgba(14,107,96,0)}}
+.jpanel{animation:none}
+.jpanel.swap{animation:panelSwap .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes panelSwap{from{opacity:.001; transform:translateX(18px)}to{opacity:1; transform:none}}
+
+/* small hover motion */
+.cert,.cbox,.lcard,.kpi,.stat,.rcard{transition:transform .25s cubic-bezier(.2,.8,.2,1), border-color .2s, box-shadow .25s}
+.lcard:hover,.cbox:hover{transform:translateY(-3px); box-shadow:var(--shadow); border-color:var(--accent)}
+.st{transition:transform .2s}
+.skill:hover .st{transform:scale(1.06)}
+.timeline li::before{transition:transform .3s, background .3s}
+.timeline li:hover::before{transform:scale(1.3); background:var(--accent)}
+
+@media (prefers-reduced-motion:reduce){
+  .rv-pre{opacity:1; transform:none}
+  .hero::before,.hero::after,.photo.has-img::before{animation:none}
+  .hero h1::after{transform:none}
+  .mark{background-size:100% 100%}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#home"><i>IC</i>Isha Choudhary</a>
+  <div class="navr"><button class="rmode-btn" data-rmode aria-pressed="false">⚡ 60-sec view</button><button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <ul id="menu">
+    <li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></header>
+<main>
+<div class="view" id="v-home">
+<section class="hero" id="home"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,330 L100,300 L200,312 L300,262 L400,276 L500,226 L600,238 L700,182 L800,196 L900,140 L1000,152 L1100,98 L1200,74 L1200,420 L0,420 Z"/><path class="trend" d="M0,330 L100,300 L200,312 L300,262 L400,276 L500,226 L600,238 L700,182 L800,196 L900,140 L1000,152 L1100,98 L1200,74"/><circle class="dot" cx="100" cy="300" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="262" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="226" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="182" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="140" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="98" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="photo has-img"><img src="assets/img/isha-photo.jpg" alt="Isha Choudhary"></div>
+      <div class="intro">
+        <div class="eyebrow">PGDM – Financial Management · FIIB New Delhi</div>
+        <h1>Isha Choudhary</h1>
+        <p class="position">Finance student who turns company and market data into <span class="mark">clear, evidence-backed analysis</span>, and checks AI-generated insight against real-world facts.</p>
+        <ul class="creds"><li><b>PGDM-FM, FIIB</b> 2026–28 · CGPA 8.5</li><li><b>BBA, Amity University Kolkata</b> 2025 · CGPA 8.87 · Top 3 of batch</li><li>New Delhi</li></ul>
+        <ul class="roles" aria-label="Target roles"><li>Financial Analyst Intern</li><li>Equity Research Intern</li><li>Corporate Finance Intern</li></ul>
+        <div class="btns"><button class="btn primary" data-doc="resume">View Resume</button><a class="btn ghost" href="https://www.linkedin.com/in/isha-choudhary-b7796525b" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn ghost" href="#projects">View Projects</a></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="6" data-dec="0" data-pre="" data-suf="">6</b><span>certificates with verification links</span></div>
+      <div class="stat"><b data-count="5" data-dec="0" data-pre="" data-suf="">5</b><span>years of bond-market data analysed</span></div>
+      <div class="stat"><b data-count="50" data-dec="0" data-pre="" data-suf="+">50+</b><span>students and faculty played Word Wars</span></div>
+      <div class="stat"><b data-count="60" data-dec="0" data-pre="" data-suf="+">60+</b><span>volunteers and donors mobilised</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap shell"><aside class="side" aria-label="Profile summary">
+  <div class="sidecard">
+    <img class="sidephoto" src="assets/img/isha-photo.jpg" alt="Isha Choudhary">
+    <b class="sname">Isha Choudhary</b>
+    <span class="srole">PGDM-FM · FIIB New Delhi</span>
+    <div class="sbtns"><button class="btn small primary" data-doc="resume">View Resume</button><a class="btn small ghost" href="https://www.linkedin.com/in/isha-choudhary-b7796525b" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    <button class="copy scopy" data-copy="ishachoudhary2611@gmail.com">Copy email</button>
+  </div>
+  <nav class="snav" aria-label="On this page">
+    <span>On this page</span>
+    <a href="#about">About &amp; education</a><a href="#journey">Journey</a><a href="#skills">Skills &amp; tools</a><a href="#certifications">Certifications</a>
+    <a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="rmode-btn side-r" data-rmode>⚡ 60-second recruiter view</button>
+</aside>
+<div class="main">
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>Building a finance career on evidence</h2>
+      <p>I am a PGDM Financial Management student at FIIB, New Delhi, with a BBA from Amity University Kolkata.</p>
+      <p>I like turning raw numbers into decisions: reading financial statements, building models in Excel and Python, and testing claims against the data. If a figure cannot be verified from a reliable source, I mark it as not available rather than estimate it.</p>
+      <p>I am looking for a Financial Analyst, Equity Research or Corporate Finance internship where I can support sound investment and business decisions.</p>
+    </div>
+    <div>
+      <div class="eyebrow">Education</div>
+      <ol class="timeline">
+        <li><span class="yr">2026 – 2028</span><b>PGDM, Financial Management <span class="score">CGPA 8.5</span></b><small>Fortune Institute of International Business (FIIB), New Delhi</small>
+          <div class="course"><span>Financial Markets and Institutions</span><span>Global Economics</span><span>Business Models and Growth Strategy</span></div></li>
+        <li><span class="yr">2025</span><b>BBA <span class="score">CGPA 8.87</span></b><small>Amity University Kolkata · Top 3 of batch · First Division with Distinction</small><button class="ev" data-doc="mbba">View marksheet</button></li>
+        <li><span class="yr">2022</span><b>Senior Secondary (Class XII) <span class="score">88%</span></b><small>Jesus &amp; Mary Academy, Darbhanga · CBSE</small><button class="ev" data-doc="m12">View marksheet</button></li>
+        <li><span class="yr">2020</span><b>Secondary (Class X) <span class="score">79.5%</span></b><small>Holy Cross School, Darbhanga · CBSE</small><button class="ev" data-doc="m10">View marksheet</button></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<section id="journey">
+  <div class="wrap">
+    <div class="eyebrow">Journey</div>
+    <h2>Milestones since school</h2>
+    <p class="lead">Click a milestone to see what happened and open its proof.</p>
+    <div class="journey" data-stops='[["Oct 2022", "Advanced Excel training", "Completed a 4-week Advanced Excel training with Internshala Trainings.", [["doc", "excel", "View certificate"]]], ["Aug 2026", "Brand positioning field audit", "Audited H&amp;M, ZARA and Westside stores in New Delhi and tested AI analysis against field evidence.", [["go", "brand-audit", "Open case study"]]], ["2026", "Word Wars showcase", "Pitched and demonstrated an AI-built word game to 50+ students and faculty.", [["go", "word-wars", "Open case study"]]], ["2026", "Jagriti Club role", "Took charge of FIIB&#39;s social service club, running a blood donation camp and a cloth donation drive.", [["doc", "jagriti", "View photos"], ["go", "leadership", "Read more"]]], ["2026", "Unnat Bharat Abhiyan", "Visited government schools in the Chhawla area of New Delhi to conduct training sessions.", [["doc", "uba", "View photos"]]], ["Oct 2026", "8 LinkedIn Learning certificates", "Earned 8 certifications in one month, covering corporate finance, AI tools and GitHub.", [["go", "certifications", "Verify certificates"]]], ["Oct 2026", "Corporate bond market report", "Submitted a five-year analysis of India&#39;s corporate bond market with a full Excel model.", [["go", "bond-market", "Open case study"]]], ["Oct 2026", "HCLTech KPI dashboard", "Built, on my own, an interactive dashboard of HCLTech&#39;s FY2021–FY2025 performance from official filings.", [["go", "hcltech", "Open case study"]]]]'>
+      <div class="jbar"><button class="jnav jprev" aria-label="Previous milestone">←</button><div class="jtrack" role="tablist" aria-label="Milestones"></div><button class="jnav jnext" aria-label="Next milestone">→</button></div>
+      <div class="jpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<section id="skills" class="band">
+  <div class="wrap">
+    <div class="eyebrow">Skills &amp; Tools</div>
+    <h2>What I can do, and the proof behind it</h2>
+    <p class="lead">Each skill shows where it is evidenced. Click <b>See the proof</b> to jump straight to it, or pick a project to highlight what it proves.</p>
+    <div class="chips" role="group" aria-label="Highlight by project">
+      <button class="chip" data-skill="all" aria-pressed="true">All</button>
+      <button class="chip" data-skill="ww" aria-pressed="false">Word Wars</button>
+      <button class="chip" data-skill="bond" aria-pressed="false">Bond Market</button>
+      <button class="chip" data-skill="hcl" aria-pressed="false">HCLTech Dashboard</button>
+      <button class="chip" data-skill="stp" aria-pressed="false">Brand Audit</button>
+    </div>
+    <div class="lists">
+      <div class="panel"><h3>Finance and research skills</h3><ul>
+        <li class="skill" data-p="bond"><b>Financial market data analysis</b><span class="st proj">Shown in project</span><small>Growth, CAGR, % of GDP and share calculations</small><button class="proof" data-go="bond-market|proof-bond-chart">See the proof →</button></li>
+        <li class="skill" data-p="hcl"><b>Financial statement and ratio analysis</b><span class="st proj">Shown in project</span><small>Margins, ROE, debt-to-equity, cash conversion</small><button class="proof" data-go="hcltech|proof-hcl-dash">See the proof →</button></li>
+        <li class="skill" data-p=""><b>Time value of money</b><span class="st cert">Certified</span><small>LinkedIn Learning certificate</small><button class="proof" data-go="certifications|cert-tvm">See the proof →</button></li>
+        <li class="skill" data-p=""><b>Corporate finance</b><span class="st cert">Certified</span><small>International Business and Finance certificate</small><button class="proof" data-go="certifications|cert-ibf">See the proof →</button></li>
+        <li class="skill" data-p="bond"><b>Research from regulatory sources</b><span class="st proj">Shown in project</span><small>SEBI, RBI, MoSPI, NSDL, NITI Aayog</small><button class="proof" data-go="bond-market|tabs-bond-market|1">See the proof →</button></li>
+        <li class="skill" data-p="stp"><b>Primary field research and STP analysis</b><span class="st proj">Shown in project</span><small>Store audits, observation, interviews</small><button class="proof" data-go="brand-audit|proof-stp-ranges">See the proof →</button></li>
+        <li class="skill" data-p="stp"><b>Checking AI output against evidence</b><span class="st proj">Shown in project</span><small>AI-generated STP compared with field data</small><button class="proof" data-go="brand-audit|tabs-brand-audit|2">See the proof →</button></li>
+        <li class="skill" data-p="ww"><b>Pitching and presenting</b><span class="st proj">Shown in project</span><small>Concept pitch and live demo to 50+ people</small><button class="proof" data-go="word-wars|proof-ww-carousel">See the proof →</button></li>
+      </ul></div>
+      <div class="panel"><h3>Tools</h3><ul>
+        <li class="skill" data-p="bond"><b>Advanced Excel</b><span class="st proj">Shown in project</span><small>Formula-driven model, SUMIFS reconciliation, 6-chart dashboard · Internshala Advanced Excel certificate</small><button class="proof" data-go="bond-market|gal-bond-market">See the proof →</button></li>
+        <li class="skill" data-p="hcl"><b>Python (Pandas, Streamlit)</b><span class="st proj">Shown in project</span><small>Data pipeline and insight engine</small><button class="proof" data-go="hcltech|proof-hcl-dash">See the proof →</button></li>
+        <li class="skill" data-p="ww"><b>Generative AI (Claude)</b><span class="st proj">Shown in project</span><small>Built a working browser game</small><button class="proof" data-go="word-wars|ev-word-wars">See the proof →</button></li>
+        <li class="skill" data-p="bond stp"><b>MS Office (Word, PowerPoint)</b><span class="st proj">Shown in project</span><small>Structured reports with tables and figures</small><button class="proof" data-go="bond-market|ev-bond-market">See the proof →</button></li>
+        <li class="skill" data-p=""><b>GitHub</b><span class="st cert">Certified</span><small>GitHub Essential Training certificate</small><button class="proof" data-go="certifications|cert-git">See the proof →</button></li>
+        <li class="skill" data-p=""><b>Google Workspace</b><span class="st cert">Certified</span><small>AI Workflows in Google Workspace certificate</small><button class="proof" data-go="certifications|cert-gws">See the proof →</button></li>
+      </ul>
+      <p class="langs"><b>Languages:</b> English · Hindi · German (basic)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="eyebrow">Certifications</div>
+    <h2>Verified learning</h2>
+    <p class="lead">Eight LinkedIn Learning certifications earned in one month, plus Advanced Excel from Internshala. Each opens its official verification page.</p>
+    <ul class="certs">
+      <li class="cert" id="cert-ibf"><span class="iss">LinkedIn Learning</span><b>International Business and Finance</b><a href="https://www.linkedin.com/learning/certificates/dfc558176ec98a85b0c1d107d5b4451d619dc981e51ed687e564d36307faef65/" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li class="cert" id="cert-tvm"><span class="iss">LinkedIn Learning</span><b>Using the Time Value of Money to Make Financial Decisions</b><a href="https://www.linkedin.com/learning/certificates/b52f1d91f9d98c00f775b61926a02250305a8001027246d0b140622be9f7487d/" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li class="cert" id="cert-llm"><span class="iss">LinkedIn Learning</span><b>Build with AI: LLM Apps with Streamlit</b><a href="https://www.linkedin.com/learning/certificates/7f6f9f332e56ec63c2dca9ee3a380a449df8664538e26bde2e17b56bbfd8c12b/" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li class="cert" id="cert-gws"><span class="iss">LinkedIn Learning</span><b>Hands-On AI: Build Automated Workflows in Google Workspace Studio</b><a href="https://www.linkedin.com/learning/certificates/84685e1310edbe72091e784e470748d187b33170991cf833dca82e3cc2edbd5a/" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li class="cert" id="cert-git"><span class="iss">LinkedIn Learning</span><b>GitHub Essential Training</b><a href="https://www.linkedin.com/learning/certificates/89ba75725db16748d8957368c560e2a52b2e421ae680512d25949ac5ef9c3bd6/" target="_blank" rel="noopener">Verify certificate</a></li>
+      <li class="cert" id="cert-xl"><span class="iss">Internshala Trainings · Oct 2022</span><b>Advanced Excel (4-week training)</b><small>Certificate no. 4E3390D3-DB57-A656-9BF3-686110873E8C</small><span class="acts"><button data-doc="excel">View certificate</button><a href="https://trainings.internshala.com/verify_certificate" target="_blank" rel="noopener">Verify at Internshala</a></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="band">
+  <div class="wrap">
+    <div class="eyebrow">Projects</div>
+    <h2>Case studies</h2>
+    <p class="lead">Hover over a project for a quick summary, then open it to see its purpose, process and outcome, my own contribution, and the files behind it.</p>
+    <div class="chips" role="group" aria-label="Filter projects">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="finance" aria-pressed="false">Finance</button>
+      <button class="chip" data-filter="research" aria-pressed="false">Research</button>
+      <button class="chip" data-filter="team" aria-pressed="false">Team work</button>
+    </div>
+    <div class="pgrid"><a class="pcard" href="#word-wars" data-cat="team design"><div class="viz"><div class="tiles" aria-hidden="true"><i style="--d:0ms">W</i><i style="--d:70ms">O</i><i style="--d:140ms">R</i><i style="--d:210ms">D</i><i style="--d:280ms">W</i><i style="--d:350ms">A</i><i style="--d:420ms">R</i><i style="--d:490ms">S</i></div><span class="vcap">9 companies · 3 levels · 50+ players</span></div><span class="kick">AI-built browser game · Team of 3 · 2026</span><span class="t">Word Wars: Turning Brand Knowledge into a Hiring and Training Game</span><span class="tags"><i>Team project</i><i>Generative AI</i><i>Game design</i></span><span class="more">AI-built browser game shown to 50+ students and faculty. I led the pitch and designed the poster and 30+ achievement cards.</span><span class="go">View case study →</span></a><a class="pcard" href="#bond-market" data-cat="finance research"><div class="viz"><svg viewBox="0 0 280 70" preserveAspectRatio="none" aria-hidden="true"><path class="sa" d="M6.0,64.0 L73.0,56.5 L140.0,45.9 L207.0,29.8 L274.0,16.0 L274,70 L6,70 Z"/><path class="sl" pathLength="100" d="M6.0,64.0 L73.0,56.5 L140.0,45.9 L207.0,29.8 L274.0,16.0"/><g class="sd"><circle cx="6.0" cy="64.0" r="2.5"/><circle cx="73.0" cy="56.5" r="2.5"/><circle cx="140.0" cy="45.9" r="2.5"/><circle cx="207.0" cy="29.8" r="2.5"/><circle cx="274.0" cy="16.0" r="4"/></g></svg><span class="vcap">Bonds outstanding: ₹40.2 → ₹59.1 lakh cr</span></div><span class="kick">Financial research · Individual · FIN32</span><span class="t">Bigger, Not Deeper: India's Corporate Bond Market, FY22 to FY26</span><span class="tags"><i>Finance</i><i>Excel model</i><i>SEBI & RBI data</i></span><span class="more">Five years of SEBI and RBI data in a formula-driven Excel model: the market grew 10.1% a year but stayed near 17% of GDP.</span><span class="go">View case study →</span></a><a class="pcard" href="#hcltech" data-cat="finance"><div class="viz"><svg viewBox="0 0 280 70" preserveAspectRatio="none" aria-hidden="true"><path class="sa" d="M6.0,64.0 L73.0,52.2 L140.0,34.0 L207.0,24.2 L274.0,16.0 L274,70 L6,70 Z"/><path class="sl" pathLength="100" d="M6.0,64.0 L73.0,52.2 L140.0,34.0 L207.0,24.2 L274.0,16.0"/><g class="sd"><circle cx="6.0" cy="64.0" r="2.5"/><circle cx="73.0" cy="52.2" r="2.5"/><circle cx="140.0" cy="34.0" r="2.5"/><circle cx="207.0" cy="24.2" r="2.5"/><circle cx="274.0" cy="16.0" r="4"/></g></svg><span class="vcap">Revenue: ₹75,379 → ₹1,17,055 cr</span></div><span class="kick">Financial analysis · Individual · Python & Streamlit</span><span class="t">HCLTech Five-Year Financial Performance Dashboard, FY21 to FY25</span><span class="tags"><i>Finance</i><i>Ratio analysis</i><i>Interactive dashboard</i></span><span class="more">Interactive dashboard built alone from 7 official sources: revenue CAGR 11.6%, ROE up to 25.2%, free cash flow above net income every year.</span><span class="go">View case study →</span></a><a class="pcard" href="#brand-audit" data-cat="research"><div class="viz"><div class="rbars" aria-hidden="true"><div><b>H&amp;M</b><span><i style="left:15.98%;width:44.0%"></i></span></div><div><b>ZARA</b><span><i style="left:27.0%;width:72.0%"></i></span></div><div><b>Westside</b><span><i style="left:19.98%;width:26.0%"></i></span></div></div><span class="vcap">Observed price ladders, ₹0–₹5,000</span></div><span class="kick">Market research · Individual · MKT13</span><span class="t">Premium or Just Pricier? A Field Audit of H&amp;M, ZARA and Westside</span><span class="tags"><i>Field research</i><i>STP analysis</i><i>AI vs evidence</i></span><span class="more">Three-store field audit: ZARA's ₹4,950 price ceiling is nearly double H&amp;M's, and AI analysis missed store-level facts.</span><span class="go">View case study →</span></a></div>
+  </div>
+</section>
+
+<section id="leadership">
+  <div class="wrap">
+    <div class="eyebrow">Leadership &amp; Service</div>
+    <h2>Positions of responsibility</h2>
+    <div class="lead-grid">
+      <article class="lcard">
+        <span class="when">2026 – Present</span>
+        <h3>Head, Jagriti Club</h3>
+        <p class="org">Social Service Club · FIIB New Delhi</p>
+        <div class="figs"><span><b>4+</b>campus events</span><span><b>60+</b>volunteers and donors</span></div>
+        <ul>
+          <li>Delivered 4+ social service events on campus, including a blood donation camp and a cloth donation drive, by running the club's monthly event calendar.</li>
+          <li>Mobilised 60+ student volunteers and donors by planning logistics, outreach and coordination with partner organisations.</li>
+          <li>Kept the blood donation camp on schedule by anchoring the event and guiding donors and guests through each stage.</li>
+        </ul>
+        <button class="ev" data-doc="jagriti">View investiture photos (6)</button>
+      </article>
+      <article class="lcard">
+        <span class="when">2026</span>
+        <h3>Volunteer, Unnat Bharat Abhiyan (UBA)</h3>
+        <p class="org">Government school outreach · Chhawla area, New Delhi</p>
+        <ul>
+          <li>Visited government schools in the Chhawla area of New Delhi, including Govt. Sarvodaya Bal Vidyalaya and CM Shri School in Bijwasan (Bharthal), to conduct training sessions under the Unnat Bharat Abhiyan programme.</li>
+        </ul>
+        <button class="ev" data-doc="uba">View outreach photos (4)</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Get in touch</h2>
+    <p class="lead">I am open to finance internship opportunities. Email is the quickest way to reach me.</p>
+    <div class="contact-grid">
+      <div class="cbox"><span class="lab">Email <button class="copy" data-copy="ishachoudhary2611@gmail.com">Copy</button></span><span class="val">ishachoudhary2611@gmail.com</span></div>
+      <div class="cbox"><span class="lab">Phone <button class="copy" data-copy="+91 6203227100">Copy</button></span><span class="val">+91 6203227100</span></div>
+      <div class="cbox"><span class="lab">LinkedIn</span><a class="val" href="https://www.linkedin.com/in/isha-choudhary-b7796525b" target="_blank" rel="noopener">isha-choudhary-b7796525b ↗</a></div>
+      <div class="cbox"><span class="lab">City</span><span class="val">New Delhi, India</span></div>
+    </div>
+  </div>
+</section>
+</div></div>
+</div>
+
+<div class="view" data-route="word-wars" data-title="Word Wars" hidden>
+<section class="p-hero"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134 L1200,420 L0,420 Z"/><path class="trend" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134"/><circle class="dot" cx="100" cy="360" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="322" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="286" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="242" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="200" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="158" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <a class="crumb" href="#projects">← All projects</a>
+    <div class="kick">AI-built browser game · Team of 3 · 2026</div>
+    <h1>Word Wars: Turning Brand Knowledge into a Hiring and Training Game</h1>
+    <p class="sub">A browser game, built with generative AI, that tests how well players know a company's brands and products. It can be used for campus hiring screens and for employee or dealer training.</p>
+    <ul class="meta"><li>Team of 3: Tanishq Anand, Aditi Singh, Isha Choudhary</li><li>Built with Claude AI</li><li>FIIB Gamified AI Business Projects Showcase, 2026</li></ul>
+  </div>
+</section>
+<div class="p-body"><div class="wrap">
+  <div class="role"><p><b>My role:</b> Co-creator, pitch lead and presenter.</p><p><b>My contribution:</b> I built the game with generative AI (Claude) together with my two teammates. I led the concept pitch and the live gameplay demo, explaining how firms can use the game to test brand recall. I designed the A1 poster and the 30+ printed achievement cards that rewarded players at each milestone.</p></div>
+  <div class="kpis"><div class="kpi"><b data-count="50" data-dec="0" data-pre="" data-suf="+">50+</b><span>students and faculty engaged</span></div><div class="kpi"><b data-count="9" data-dec="0" data-pre="" data-suf="">9</b><span>companies across 3 sectors</span></div><div class="kpi"><b data-count="3" data-dec="0" data-pre="" data-suf="">3</b><span>game levels per brand</span></div><div class="kpi"><b data-count="30" data-dec="0" data-pre="" data-suf="+">30+</b><span>printed achievement cards</span></div></div>
+  <div class="tabs" id="tabs-word-wars"><div class="tablist" role="tablist" aria-label="Purpose, Process, Outcome"><button role="tab" id="word-wars-t0" aria-controls="word-wars-p0" aria-selected="true" tabindex="0"><span class="n">1</span>Purpose</button><button role="tab" id="word-wars-t1" aria-controls="word-wars-p1" aria-selected="false" tabindex="-1"><span class="n">2</span>Process</button><button role="tab" id="word-wars-t2" aria-controls="word-wars-p2" aria-selected="false" tabindex="-1"><span class="n">3</span>Outcome</button></div><div class="tabprog" aria-hidden="true"><i></i></div><div class="tabpanel" role="tabpanel" id="word-wars-p0" aria-labelledby="word-wars-t0"><p>Every company has a vocabulary of its own: its brands, products and story. We wanted a reusable way to learn that vocabulary through play rather than a lecture, which firms could also use to check brand recall in hiring screens or in employee and dealer training.</p></div><div class="tabpanel" role="tabpanel" id="word-wars-p1" aria-labelledby="word-wars-t1" hidden><ul><li>Designed rounds around 9 companies in 3 sectors: FMCG, IT and Automobile.</li><li>Three levels per brand: Co-Wordle, Crossword and Word Hunt.</li><li>Built the game with generative AI (Claude), including an AI coach that gives hints and an end-of-game analysis with a player profile.</li><li>Made it playable in any browser from a link or QR code, with no app to install.</li><li>Created an A1 poster and 30+ achievement cards to draw players in and reward each milestone.</li></ul></div><div class="tabpanel" role="tabpanel" id="word-wars-p2" aria-labelledby="word-wars-t2" hidden><ul><li>A working browser game, shareable by link.</li><li>50+ students and faculty engaged through the concept pitch and live gameplay demo at the showcase.</li><li>Every player took home a printed achievement card with a QR code to play again.</li></ul></div></div><p class="hint">Use the tabs to follow the project from Purpose to Process to Outcome.</p>
+  
+  <div class="block" id="ev-word-wars"><h2>Evidence</h2><div class="links"><a class="btn primary" href="https://claude.ai/artifact/3Yd4yAZVaPzHV3bHEnDJ37" target="_blank" rel="noopener">Play the live game ↗</a><span class="tba">To Be Added: photos of the A1 poster and achievement cards</span></div><div id="gal-word-wars"><div class="carousel" id="proof-ww-carousel"><button class="cbtn prev" aria-label="Previous slide">←</button><div class="ctrack"><figure><button aria-label="Enlarge: The idea: 3 sectors, 9 companies, 3 games"><img src="assets/img/wordwars-slide-2.jpg" alt="Word Wars concept: 3 sectors, 9 companies, 3 games" loading="lazy"></button><figcaption>The idea: 3 sectors, 9 companies, 3 games</figcaption></figure><figure><button aria-label="Enlarge: How to play, with the poster at the stall"><img src="assets/img/wordwars-slide-3.jpg" alt="How to play, with photo of the Word Wars poster" loading="lazy"></button><figcaption>How to play, with the poster at the stall</figcaption></figure><figure><button aria-label="Enlarge: The three levels"><img src="assets/img/wordwars-slide-4.jpg" alt="The three levels: Co-Wordle, Crossword and Word Hunt" loading="lazy"></button><figcaption>The three levels</figcaption></figure><figure><button aria-label="Enlarge: AI coach and gameplay analysis"><img src="assets/img/wordwars-slide-5.jpg" alt="AI coach and gameplay analysis screen" loading="lazy"></button><figcaption>AI coach and gameplay analysis</figcaption></figure><figure><button aria-label="Enlarge: Printed take-home cards"><img src="assets/img/wordwars-slide-7.jpg" alt="Printed take-home achievement cards" loading="lazy"></button><figcaption>Printed take-home cards</figcaption></figure></div><button class="cbtn next" aria-label="Next slide">→</button><div class="cdots"></div></div></div></div>
+  <nav class="pager" aria-label="More projects"><a href="#projects"><small>← Back</small>All projects</a><a class="nx" href="#bond-market"><small>Next →</small>Bigger, Not Deeper: India's Corporate Bond Market, FY22 to FY26</a></nav>
+</div></div>
+</div>
+<div class="view" data-route="bond-market" data-title="Corporate Bond Market" hidden>
+<section class="p-hero"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134 L1200,420 L0,420 Z"/><path class="trend" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134"/><circle class="dot" cx="100" cy="360" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="322" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="286" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="242" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="200" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="158" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <a class="crumb" href="#projects">← All projects</a>
+    <div class="kick">Financial research · Individual · FIN32</div>
+    <h1>Bigger, Not Deeper: India's Corporate Bond Market, FY22 to FY26</h1>
+    <p class="sub">A five-year study of how India's corporate bond market performed on size, depth, fundraising, trading and foreign investment, built on regulator data and a formula-driven Excel model.</p>
+    <ul class="meta"><li>Individual project</li><li>Financial Markets and Institutions (FIN32), FIIB</li><li>Submitted October 2026</li></ul>
+  </div>
+</section>
+<div class="p-body"><div class="wrap">
+  <div class="role"><p><b>My role:</b> Sole author.</p><p><b>My contribution:</b> I collected the data, built the Excel model and dashboard, and wrote the report.</p></div>
+  <div class="kpis"><div class="kpi"><b data-count="59.1" data-dec="1" data-pre="₹" data-suf=" lakh cr">₹59.1 lakh cr</b><span>bonds outstanding, March 2026</span></div><div class="kpi"><b data-count="10.1" data-dec="1" data-pre="" data-suf="%">10.1%</b><span>CAGR, FY22 to FY26</span></div><div class="kpi"><b data-count="17" data-dec="0" data-pre="~" data-suf="%">~17%</b><span>of GDP, almost unchanged</span></div><div class="kpi"><b>97.8–99.2%</b><span>of issuance via private placement</span></div></div>
+  <div class="tabs" id="tabs-bond-market"><div class="tablist" role="tablist" aria-label="Purpose, Process, Outcome"><button role="tab" id="bond-market-t0" aria-controls="bond-market-p0" aria-selected="true" tabindex="0"><span class="n">1</span>Purpose</button><button role="tab" id="bond-market-t1" aria-controls="bond-market-p1" aria-selected="false" tabindex="-1"><span class="n">2</span>Process</button><button role="tab" id="bond-market-t2" aria-controls="bond-market-p2" aria-selected="false" tabindex="-1"><span class="n">3</span>Outcome</button></div><div class="tabprog" aria-hidden="true"><i></i></div><div class="tabpanel" role="tabpanel" id="bond-market-p0" aria-labelledby="bond-market-t0"><p>To measure how India's corporate bond market performed over five years on size, depth relative to GDP, fundraising, issuance, trading, foreign investment and market structure, and to test whether the market is dominated by private placements and highly rated issuers.</p></div><div class="tabpanel" role="tabpanel" id="bond-market-p1" aria-labelledby="bond-market-t1" hidden><ul><li>Collected secondary data from SEBI statistics, annual reports and bulletins, MoSPI, NSDL, RBI Financial Stability Reports and NITI Aayog. Every figure is logged with a source ID.</li><li>Built an Excel model: raw data → formula-driven calculations (growth, CAGR, % of GDP, debt share, private-placement share) → a 6-chart dashboard.</li><li>Reconciled monthly private-placement data against annual totals.</li><li>Marked unavailable data as "n.a." instead of estimating, and stated every assumption (for example, 250 trading days a year and the change in GDP base year).</li></ul></div><div class="tabpanel" role="tabpanel" id="bond-market-p2" aria-labelledby="bond-market-t2" hidden><ul><li>Bonds outstanding rose from ₹40.2 to ₹59.1 lakh crore (CAGR ≈ 10.1%).</li><li>The market stayed at about 16–17% of GDP: bigger, but not deeper relative to the economy.</li><li>Debt's share of primary-market fundraising fell from 82.9% (FY23) to 66.9% (FY26) as equity raising grew.</li><li>Average daily trading rose 68%; private placements made up 97.8–99.2% of issuance every year.</li></ul></div></div><p class="hint">Use the tabs to follow the project from Purpose to Process to Outcome.</p>
+  <div class="block"><div class="chartbox" id="proof-bond-chart" data-labels='["FY22", "FY23", "FY24", "FY25", "FY26"]' data-series='{"out": {"values": [40.17, 43.14, 47.29, 53.64, 59.09], "dec": 2, "pre": "₹", "suf": " lakh cr", "extra": ["Growth 11.2%", "Growth 7.4%", "Growth 9.6%", "Growth 13.4%", "Growth 10.2%"], "insight": "Grew every year: about ₹18.9 lakh crore added between March 2022 and March 2026. Fastest growth in FY25 (13.4%), slowest in FY23 (7.4%) as interest rates rose.", "note": "Corporate bonds outstanding at end-March, ₹ lakh crore. Source: SEBI, compiled in my Excel workbook."}, "gdp": {"values": [17.02, 16.52, 16.32, 16.86, 17.06], "dec": 2, "pre": "", "suf": "% of GDP", "insight": "Almost flat between 16.3% and 17.1%. The market grew only as fast as the economy, so it got bigger but not deeper.", "note": "Bonds outstanding ÷ nominal GDP. Source: SEBI, MoSPI. FY22 GDP on the old base year; FY26 GDP provisional."}, "iss": {"values": [599626, 763688, 856924, 994884, 911079], "dec": 0, "pre": "₹", "suf": " cr", "insight": "Fresh issuance peaked at ₹9,94,884 crore in FY25, then fell 8.4% in FY26.", "note": "Listed private placements + public issues, ₹ crore. Source: SEBI."}, "trd": {"values": [5054, 5171, 5303, 6624, 8471], "dec": 0, "pre": "₹", "suf": " cr per day", "insight": "Average daily trading rose 68% from FY22 to FY26, but turnover was still only 0.36x the market&#39;s size in FY26.", "note": "Value traded in the year ÷ 250 assumed trading days, ₹ crore. Source: SEBI."}, "fpi": {"values": [14270, -3123, 118087, 62471, 10358], "dec": 0, "pre": "₹", "suf": " cr", "insight": "Foreign portfolio flows were volatile: a net outflow in FY23 and by far the biggest inflow in FY24.", "note": "Net FPI flows into debt (General + VRR routes, FAR excluded), ₹ crore. Source: NSDL."}}'><h2>Explore the data</h2><p class="sub">Pick a measure, then hover over or tap a bar to see the exact figure from my workbook.</p><div class="chips" role="group" aria-label="Choose a measure"><button class="chip" data-key="out" aria-pressed="true">Market size</button><button class="chip" data-key="gdp" aria-pressed="false">Size vs GDP</button><button class="chip" data-key="iss" aria-pressed="false">New issuance</button><button class="chip" data-key="trd" aria-pressed="false">Daily trading</button><button class="chip" data-key="fpi" aria-pressed="false">Net FPI flows</button></div><div class="chart"><div class="tip"></div></div><p class="chart-note"></p><p class="insight" aria-live="polite"></p></div></div>
+  <div class="block" id="ev-bond-market"><h2>Evidence</h2><div class="links"><button class="btn primary" data-doc="debt">Read the full report</button><a class="btn ghost" href="assets/docs/Corporate_Debt_Market_Workbook_FY22_FY26.xlsx" download>Download the Excel workbook</a></div><div id="gal-bond-market"><div class="gallery wide"><figure><button aria-label="Enlarge: Excel dashboard: key indicators, FY22 to FY26"><img src="assets/img/debt-dashboard.jpg" alt="Excel executive dashboard with key indicators" loading="lazy"></button><figcaption>Excel dashboard: key indicators, FY22 to FY26</figcaption></figure><figure><button aria-label="Enlarge: Bonds outstanding and size vs GDP"><img src="assets/img/debt-fig1.png" alt="Bonds outstanding and size relative to GDP chart" loading="lazy"></button><figcaption>Bonds outstanding and size vs GDP</figcaption></figure><figure><button aria-label="Enlarge: Equity vs debt fundraising"><img src="assets/img/debt-fig2.png" alt="Equity and debt mobilisation chart" loading="lazy"></button><figcaption>Equity vs debt fundraising</figcaption></figure><figure><button aria-label="Enlarge: Secondary-market trading and turnover"><img src="assets/img/debt-fig3.png" alt="Average daily trading value and turnover chart" loading="lazy"></button><figcaption>Secondary-market trading and turnover</figcaption></figure><figure><button aria-label="Enlarge: Net FPI flows into debt"><img src="assets/img/debt-fig4.png" alt="Net FPI flows into debt chart" loading="lazy"></button><figcaption>Net FPI flows into debt</figcaption></figure></div></div></div>
+  <nav class="pager" aria-label="More projects"><a href="#word-wars"><small>← Previous</small>Word Wars: Turning Brand Knowledge into a Hiring and Training Game</a><a class="nx" href="#hcltech"><small>Next →</small>HCLTech Five-Year Financial Performance Dashboard, FY21 to FY25</a></nav>
+</div></div>
+</div>
+<div class="view" data-route="hcltech" data-title="HCLTech Dashboard" hidden>
+<section class="p-hero"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134 L1200,420 L0,420 Z"/><path class="trend" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134"/><circle class="dot" cx="100" cy="360" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="322" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="286" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="242" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="200" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="158" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <a class="crumb" href="#projects">← All projects</a>
+    <div class="kick">Financial analysis · Individual · Python & Streamlit</div>
+    <h1>HCLTech Five-Year Financial Performance Dashboard, FY21 to FY25</h1>
+    <p class="sub">An interactive dashboard that tracks HCLTech's growth, profitability, cash conversion, returns and leverage over five years, using figures from the company's audited results and annual reports.</p>
+    <ul class="meta"><li>Individual project</li><li>PGDM project, FIIB</li><li>Python · Pandas · Streamlit</li><li>7 official sources · Ind AS consolidated</li></ul>
+  </div>
+</section>
+<div class="p-body"><div class="wrap">
+  <div class="role"><p><b>My role:</b> Analyst and builder.</p><p><b>My contribution:</b> I compiled HCLTech's reported figures for FY2021 to FY2025 from official filings, calculated the ratios, and built the dashboard and its rule-based insight engine in Python and Streamlit. The interactive version below runs on the same data.</p></div>
+  <div class="kpis"><div class="kpi"><b data-count="117055" data-dec="0" data-pre="₹" data-suf=" cr">₹117,055 cr</b><span>revenue in FY2025</span></div><div class="kpi"><b data-count="11.6" data-dec="1" data-pre="" data-suf="%">11.6%</b><span>revenue CAGR, FY21 to FY25</span></div><div class="kpi"><b data-count="25.2" data-dec="1" data-pre="" data-suf="%">25.2%</b><span>return on equity, FY2025</span></div><div class="kpi"><b data-count="122" data-dec="0" data-pre="" data-suf="%">122%</b><span>free cash flow ÷ net income, FY2025</span></div></div>
+  <div class="tabs" id="tabs-hcltech"><div class="tablist" role="tablist" aria-label="Purpose, Process, Outcome"><button role="tab" id="hcltech-t0" aria-controls="hcltech-p0" aria-selected="true" tabindex="0"><span class="n">1</span>Purpose</button><button role="tab" id="hcltech-t1" aria-controls="hcltech-p1" aria-selected="false" tabindex="-1"><span class="n">2</span>Process</button><button role="tab" id="hcltech-t2" aria-controls="hcltech-p2" aria-selected="false" tabindex="-1"><span class="n">3</span>Outcome</button></div><div class="tabprog" aria-hidden="true"><i></i></div><div class="tabpanel" role="tabpanel" id="hcltech-p0" aria-labelledby="hcltech-t0"><p>To judge how well HCLTech performed from FY2021 to FY2025, beyond headline revenue: whether profit kept pace with growth, whether profit was backed by cash, and how returns and leverage changed. The dashboard was built to be demonstrated and explained to faculty in a short presentation.</p></div><div class="tabpanel" role="tabpanel" id="hcltech-p1" aria-labelledby="hcltech-t1" hidden><ul><li>Copied revenue, EBIT, net income, cash flow, equity, borrowings and lease figures from 7 official sources (audited results, annual reports, investor releases) into a CSV, each with a source ID.</li><li>Calculated 11 measures, including revenue growth, EBIT and net margins, ROE on average equity, debt-to-equity with and without leases, and free cash flow ÷ net income.</li><li>Left figures blank, not zero, where they could not be verified from an official document (for example, rupee cash flow for FY2021 and FY2022), and flagged one-time items in FY2021.</li><li>Wrote a rule-based insight engine that turns each year's numbers into an observation, an explanation and a question for management.</li></ul></div><div class="tabpanel" role="tabpanel" id="hcltech-p2" aria-labelledby="hcltech-t2" hidden><ul><li>Revenue grew from ₹75,379 crore to ₹1,17,055 crore (CAGR ≈ 11.6%), but growth slowed each year after FY2023 (18.5% → 8.3% → 6.5%).</li><li>EBIT margin held steady at about 18.2–18.9% from FY2022; ROE rose from 22.2% to 25.2%, with borrowings at only about 0.03x equity.</li><li>Free cash flow exceeded net income in every year (110–159% on the company's US$ figures), so profit was backed by cash.</li><li>Area to investigate: employee cost rose from 54.5% to 57.0% of revenue between FY2023 and FY2025.</li></ul></div></div><p class="hint">Use the tabs to follow the project from Purpose to Process to Outcome.</p>
+  <div class="block" id="proof-hcl-dash"><h2>Try the live dashboard</h2><p class="lead">Pick a year for the KPI cards, change the chart range, switch on lease liabilities, or open the Insights, Data table and Sources tabs.</p><template id="hcl-tpl"><style>
+/* Layout: an annual-report reading desk — control strip, 8 KPI tiles, then tabbed chart / insight / table / source panels on one column grid */
+:host { display:block;
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #14171c; --ink-2: #4a5059; --ink-3: #7a808a;
+  --line: #dde1e7; --line-2: #eef0f3; --accent: #1c5cab; --accent-soft: #e6eefa;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --good: #0a7d0a; --bad: #c43232; --neutral: #7a808a;
+  --good-bg: #e8f5e8; --bad-bg: #fbeaea;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.dash { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+header h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(1.6rem, 3.4vw, 2.35rem); line-height: 1.1; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+header .sub { margin: 6px 0 0; color: var(--ink-2); font-size: 0.95rem; }
+.badge { display: inline-block; font-family: var(--f-mono); font-size: 0.72rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-2); margin-right: 6px; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: end; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.ctl { display: grid; gap: 4px; min-width: 0; }
+.ctl label, .lbl { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.seg { display: flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 500 0.85rem var(--f-mono); padding: 7px 11px; border: 0; border-right: 1px solid var(--line); background: transparent; color: var(--ink-2); cursor: pointer; }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--panel); }
+select { font: 500 0.85rem var(--f-mono); padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.switch { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--ink-2); cursor: pointer; padding-bottom: 6px; }
+button:focus-visible, select:focus-visible, input:focus-visible, [role="tab"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.kpi .v { font-family: var(--f-display); font-weight: 600; font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.kpi .v small { font-family: var(--f-body); font-weight: 500; font-size: 0.78rem; color: var(--ink-3); margin-left: 4px; }
+.delta { font: 500 0.8rem var(--f-mono); display: inline-flex; gap: 6px; align-items: center; width: fit-content; padding: 1px 7px; border-radius: 4px; }
+.delta.pos { color: var(--good); background: var(--good-bg); }
+.delta.neg { color: var(--bad); background: var(--bad-bg); }
+.delta.neu { color: var(--ink-3); background: var(--line-2); }
+.kpi .help { font-size: 0.78rem; color: var(--ink-3); line-height: 1.35; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); }
+.tabs button { font: 600 0.88rem var(--f-body); border: 0; background: none; color: var(--ink-3); padding: 10px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-width: 0; }
+.panel h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.05rem; margin: 0 0 2px; }
+.panel .note { font-size: 0.8rem; color: var(--ink-3); margin: 8px 0 0; max-width: 70ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.8rem; color: var(--ink-2); margin: 4px 0 6px; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart text { font-family: var(--f-mono); font-size: 11px; fill: var(--ink-3); }
+.chart .lab { fill: var(--ink-2); font-size: 11px; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: 0.78rem var(--f-mono); color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,0.12); white-space: nowrap; z-index: 2; }
+.ins { display: grid; gap: 12px; }
+.card-ins { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 6px; }
+.card-ins h4 { margin: 0; font-size: 1rem; display: flex; gap: 8px; align-items: center; }
+.pill { font: 600 0.68rem var(--f-mono); letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; }
+.pill.positive { color: var(--good); background: var(--good-bg); } .pill.negative { color: var(--bad); background: var(--bad-bg); } .pill.neutral { color: var(--ink-3); background: var(--line-2); }
+.card-ins p { margin: 0; font-size: 0.9rem; color: var(--ink-2); max-width: 95ch; }
+.card-ins b { color: var(--ink); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; min-width: 640px; }
+th, td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--line-2); font-variant-numeric: tabular-nums; }
+th { font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+td:first-child, th:first-child { text-align: left; }
+td.type { text-align: left; color: var(--ink-3); font-size: 0.75rem; }
+td.na { color: var(--ink-3); font-style: italic; }
+td.num { font-family: var(--f-mono); }
+.src td { text-align: left; vertical-align: top; }
+.src a { color: var(--accent); word-break: break-word; }
+footer { font-size: 0.78rem; color: var(--ink-3); text-align: center; }
+@media (prefers-reduced-motion: no-preference) { .chart path.ln { transition: d 0.2s; } }
+.wrap{padding:0 !important; max-width:none !important}</style><div class="dash">
+
+<div class="wrap">
+  <header>
+    <h1>HCLTech Financial Performance &amp; KPI Analytics Dashboard</h1>
+    <p class="sub">Annual Financial Performance | FY2021–FY2025 | Consolidated Data</p>
+    <p class="sub"><span class="badge">Ind AS · consolidated</span><span class="badge">₹ crore</span><span class="badge">FY ends 31 March</span><span class="badge">Verified 21 Oct 2026</span></p>
+  </header>
+
+  <section class="controls" aria-label="Dashboard controls">
+    <div class="ctl"><span class="lbl" id="yrlbl">Year for KPI cards</span><div class="seg" id="yearSeg" role="group" aria-labelledby="yrlbl"></div></div>
+    <div class="ctl"><label for="rangeFrom">Chart range from</label><select id="rangeFrom"></select></div>
+    <div class="ctl"><label for="rangeTo">to</label><select id="rangeTo"></select></div>
+    <label class="switch" for="leaseToggle"><input type="checkbox" id="leaseToggle"> Include lease liabilities in debt-to-equity</label>
+  </section>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="trends" id="tab-trends">Trends</button>
+    <button role="tab" aria-selected="false" data-tab="insights" id="tab-insights">Insights</button>
+    <button role="tab" aria-selected="false" data-tab="table" id="tab-table">Data table</button>
+    <button role="tab" aria-selected="false" data-tab="sources" id="tab-sources">Sources &amp; method</button>
+  </nav>
+
+  <section id="p-trends" class="grid2">
+    <div class="panel"><h3>Revenue trend</h3><div class="legend"><span><i style="background:var(--s1)"></i>Revenue, ₹ crore</span></div><div class="chart" id="c1"></div></div>
+    <div class="panel"><h3>Profitability</h3><div class="legend"><span><i style="background:var(--s1)"></i>EBIT margin</span><span><i style="background:var(--s2)"></i>Net profit margin</span></div><div class="chart" id="c2"></div><p class="note" id="n2"></p></div>
+    <div class="panel"><h3>Revenue growth vs net income growth</h3><div class="legend"><span><i style="background:var(--s1)"></i>Revenue growth</span><span><i style="background:var(--s2)"></i>Net income growth</span></div><div class="chart" id="c3"></div><p class="note" id="n3"></p></div>
+    <div class="panel"><h3>Cash flow</h3><div class="legend"><span><i style="background:var(--s1)"></i>Operating cash flow</span><span><i style="background:var(--bad)"></i>Capex (outflow)</span><span><i style="background:var(--s3)"></i>Free cash flow</span></div><div class="chart" id="c4"></div><p class="note">₹ cash-flow figures for FY2021–FY2022 could not be verified from an official document and are left blank, not zero.</p></div>
+    <div class="panel"><h3>Cash conversion: FCF ÷ net income</h3><div class="legend"><span><i style="background:var(--s3)"></i>Company-reported US$ figures</span><span><i style="background:var(--ink-3)"></i>100% line</span></div><div class="chart" id="c5"></div><p class="note">Above 100% means profit is fully backed by cash. US$ figures are used because they exist for all five years.</p></div>
+    <div class="panel"><h3>Cost ratios and net margin</h3><div class="legend"><span><i style="background:var(--s1)"></i>Operating cost ratio</span><span><i style="background:var(--s2)"></i>Employee cost ratio</span><span><i style="background:var(--s3)"></i>Net profit margin</span></div><div class="chart" id="c6"></div><p class="note">Operating cost ratio = (revenue − EBIT) ÷ revenue, so it mirrors EBIT margin. Employee cost verified for FY2023–FY2025 only.</p></div>
+  </section>
+
+  <section id="p-insights" class="ins" hidden></section>
+  <section id="p-table" class="panel" hidden><h3>Financial performance table</h3><div class="tablewrap"><table id="tbl"></table></div><p class="note" id="yearNote"></p></section>
+  <section id="p-sources" class="panel" hidden>
+    <h3>Data sources &amp; methodology</h3>
+    <p class="note">Figures were copied from HCLTech's audited results, annual reports and investor releases into a CSV; every ratio is calculated from those values. Net income = profit attributable to owners. FCF = operating cash flow − purchase of PP&amp;E and intangibles (HCLTech's definition, independently re-calculated). Debt = borrowings only unless leases are switched on. ROE uses average owners' equity, so FY2021 is not computable.</p>
+    <div class="tablewrap"><table class="src" id="srcTbl"></table></div>
+    <p class="note"><b>Limitations:</b> FY2021–FY2022 ₹ cash flow and FY2021 PBT/tax/other income not verified; FY2021 profit includes one-time items (₹728 cr milestone bonus in EBIT; ₹1,222 cr DTL-on-goodwill tax charge); rupee growth includes currency effects; annual data only. Educational analysis, not investment advice.</p>
+  </section>
+
+  <footer>Source: HCLTech Annual Reports | Financial analysis for educational purposes</footer>
+</div>
+
+</div></template><div class="dash-host" id="hcl-host"></div><script>(function(){var host=document.getElementById("hcl-host");if(!host||!host.attachShadow)return;var R00T=host.attachShadow({mode:"open"});R00T.appendChild(document.getElementById("hcl-tpl").content.cloneNode(true));
+const DATA = {"rows": [{"fiscal_year": "FY2021", "revenue": 75379.0, "ebit": 15437.0, "profit_before_tax": null, "net_income": 11145.0, "other_income": null, "employee_benefits_expense": null, "operating_cash_flow": null, "capex": null, "free_cash_flow_reported": null, "fcf_calculated": null, "total_assets": 86194.0, "equity_owners": 59913.0, "total_equity": 60082.0, "borrowings": 3907.0, "lease_liabilities": 2594.0, "revenue_growth_pct": null, "net_income_growth_pct": null, "ebit_margin_pct": 20.4792, "net_margin_pct": 14.7853, "opex_ratio_pct": 79.5208, "employee_cost_ratio_pct": null, "effective_tax_rate_pct": null, "roe_pct": null, "debt_to_equity": 0.0652, "debt_to_equity_incl_leases": 0.1085, "fcf_conversion_pct": null, "fcf_conversion_usd_pct": 158.8977, "fcf_usd_mn": 2393.0, "net_income_usd_mn": 1506.0, "data_notes": "EBIT and net income include one-time milestone bonus (Rs 728 cr pre-tax / Rs 575 cr post-tax) and net income includes Rs 1,222 cr DTL-on-goodwill tax charge. Company's normalised EBIT = Rs 16,165 cr. Consolidated PBT, other income, tax and Rs-denominated OCF/capex could not be verified from an accessible official document."}, {"fiscal_year": "FY2022", "revenue": 85651.0, "ebit": 16204.0, "profit_before_tax": 16951.0, "net_income": 13499.0, "other_income": 1067.0, "employee_benefits_expense": null, "operating_cash_flow": null, "capex": null, "free_cash_flow_reported": null, "fcf_calculated": null, "total_assets": 89033.0, "equity_owners": 61914.0, "total_equity": 62006.0, "borrowings": 3985.0, "lease_liabilities": 2358.0, "revenue_growth_pct": 13.6271, "net_income_growth_pct": 21.1216, "ebit_margin_pct": 18.9186, "net_margin_pct": 15.7605, "opex_ratio_pct": 81.0814, "employee_cost_ratio_pct": null, "effective_tax_rate_pct": 20.223, "roe_pct": 22.1609, "debt_to_equity": 0.0644, "debt_to_equity_incl_leases": 0.1024, "fcf_conversion_pct": null, "fcf_conversion_usd_pct": 113.1157, "fcf_usd_mn": 2044.0, "net_income_usd_mn": 1807.0, "data_notes": "Rs-denominated OCF/capex/FCF could not be verified from an accessible official document (company's investor release reports cash flow in US$ only)."}, {"fiscal_year": "FY2023", "revenue": 101456.0, "ebit": 18483.0, "profit_before_tax": 19488.0, "net_income": 14851.0, "other_income": 1358.0, "employee_benefits_expense": 55280.0, "operating_cash_flow": 18009.0, "capex": 1661.0, "free_cash_flow_reported": 16348.0, "fcf_calculated": 16348.0, "total_assets": 93411.0, "equity_owners": 65405.0, "total_equity": 65398.0, "borrowings": 2251.0, "lease_liabilities": 2535.0, "revenue_growth_pct": 18.4528, "net_income_growth_pct": 10.0156, "ebit_margin_pct": 18.2177, "net_margin_pct": 14.6379, "opex_ratio_pct": 81.7823, "employee_cost_ratio_pct": 54.4867, "effective_tax_rate_pct": 23.8249, "roe_pct": 23.3288, "debt_to_equity": 0.0344, "debt_to_equity_incl_leases": 0.0732, "fcf_conversion_pct": 110.0801, "fcf_conversion_usd_pct": 110.1796, "fcf_usd_mn": 2024.0, "net_income_usd_mn": 1837.0, "data_notes": null}, {"fiscal_year": "FY2024", "revenue": 109913.0, "ebit": 20027.0, "profit_before_tax": 20967.0, "net_income": 15702.0, "other_income": 1495.0, "employee_benefits_expense": 62480.0, "operating_cash_flow": 22448.0, "capex": 1048.0, "free_cash_flow_reported": 21400.0, "fcf_calculated": 21400.0, "total_assets": 99777.0, "equity_owners": 68263.0, "total_equity": 68271.0, "borrowings": 2327.0, "lease_liabilities": 3429.0, "revenue_growth_pct": 8.3356, "net_income_growth_pct": 5.7303, "ebit_margin_pct": 18.2208, "net_margin_pct": 14.2858, "opex_ratio_pct": 81.7792, "employee_cost_ratio_pct": 56.845, "effective_tax_rate_pct": 25.0727, "roe_pct": 23.494, "debt_to_equity": 0.0341, "debt_to_equity_incl_leases": 0.0843, "fcf_conversion_pct": 136.2884, "fcf_conversion_usd_pct": 136.2869, "fcf_usd_mn": 2584.0, "net_income_usd_mn": 1896.0, "data_notes": "OCF uses audited cash-flow statement value (22,448). The Q4 FY24 investor release summary printed 22,488; its own FCF (21,400 = 22,448 - 1,048) confirms 22,448."}, {"fiscal_year": "FY2025", "revenue": 117055.0, "ebit": 21420.0, "profit_before_tax": 23261.0, "net_income": 17390.0, "other_income": 2485.0, "employee_benefits_expense": 66755.0, "operating_cash_flow": 22261.0, "capex": 1108.0, "free_cash_flow_reported": 21153.0, "fcf_calculated": 21153.0, "total_assets": 105544.0, "equity_owners": 69655.0, "total_equity": 69673.0, "borrowings": 2291.0, "lease_liabilities": 3985.0, "revenue_growth_pct": 6.4979, "net_income_growth_pct": 10.7502, "ebit_margin_pct": 18.2991, "net_margin_pct": 14.8563, "opex_ratio_pct": 81.7009, "employee_cost_ratio_pct": 57.0287, "effective_tax_rate_pct": 25.201, "roe_pct": 25.2179, "debt_to_equity": 0.0329, "debt_to_equity_incl_leases": 0.0901, "fcf_conversion_pct": 121.6389, "fcf_conversion_usd_pct": 122.538, "fcf_usd_mn": 2501.0, "net_income_usd_mn": 2041.0, "data_notes": "Other income includes effect of divestment of subsidiaries (cash-flow adjustment of Rs 574 cr labelled 'Divestment in subsidiaries')."}], "insights": {"FY2021": [{"title": "No prior-year comparison", "tone": "neutral", "observation": "FY2021 is the first year in the dataset.", "figures": "Revenue ₹75,379 crore; EBIT margin 20.5%; net margin 14.8%.", "explanation": "Year-on-year insights need two consecutive years. Select a later year.", "question": "What was the starting position the following years should be judged against?"}], "FY2022": [{"title": "Revenue growth", "tone": "positive", "observation": "Revenue grew 13.6% in FY2022.", "figures": "₹75,379 crore → ₹85,651 crore.", "explanation": "No earlier growth rate is available, so acceleration cannot be judged.", "question": "Is this growth rate sustainable given the order book?"}, {"title": "Operating margin declined", "tone": "negative", "observation": "EBIT margin moved from 20.5% to 18.9% (-156 bps); net margin moved from 14.8% to 15.8%.", "figures": "EBIT ₹15,437 crore → ₹16,204 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs. FY2021 EBIT includes a one-time ₹728 crore milestone bonus, so the comparison is distorted.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit grew faster than revenue", "tone": "positive", "observation": "Net income grew 21.1% while revenue grew 13.6% (gap +7.5 pp).", "figures": "Net income ₹11,145 crore → ₹13,499 crore.", "explanation": "Net income outpaced revenue, so more of each rupee of revenue reached shareholders. FY2021 net income was reduced by one-time items (₹575 cr bonus after tax and a ₹1,222 cr DTL-on-goodwill charge), which inflates FY2022 profit growth.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Cash conversion (US$ basis)", "tone": "positive", "observation": "Company-reported FCF was 113% of net income in FY2022 versus 159% in FY2021 (US$ figures).", "figures": "FCF US$2,044 mn; net income US$1,807 mn.", "explanation": "Rupee cash-flow figures for this year could not be verified, so the company's US$ figures are used for the ratio only.", "question": "What drove the change in cash conversion between the two years?"}, {"title": "Returns and leverage", "tone": "neutral", "observation": "ROE 22.2%; borrowings-to-equity 0.06x.", "figures": "Average owners' equity ₹60,914 crore; borrowings ₹3,985 crore; lease liabilities ₹2,358 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}], "FY2023": [{"title": "Revenue growth accelerated", "tone": "positive", "observation": "Revenue grew 18.5% in FY2023 versus 13.6% in FY2022.", "figures": "₹85,651 crore → ₹1,01,456 crore (change in growth rate: +4.8 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin declined", "tone": "negative", "observation": "EBIT margin moved from 18.9% to 18.2% (-70 bps); net margin moved from 15.8% to 14.6%.", "figures": "EBIT ₹16,204 crore → ₹18,483 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit lagged revenue growth", "tone": "negative", "observation": "Net income grew 10.0% while revenue grew 18.5% (gap -8.4 pp).", "figures": "Net income ₹13,499 crore → ₹14,851 crore.", "explanation": "Profitability has not kept pace with revenue growth. The reasons (costs, tax, other income) need further investigation.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Cash conversion (US$ basis)", "tone": "positive", "observation": "Company-reported FCF was 110% of net income in FY2023 versus 113% in FY2022 (US$ figures).", "figures": "FCF US$2,024 mn; net income US$1,837 mn.", "explanation": "Rupee cash-flow figures for this year could not be verified, so the company's US$ figures are used for the ratio only.", "question": "What drove the change in cash conversion between the two years?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 23.3% (prior year 22.2%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹63,660 crore; borrowings ₹2,251 crore; lease liabilities ₹2,535 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}], "FY2024": [{"title": "Revenue growth decelerated", "tone": "negative", "observation": "Revenue grew 8.3% in FY2024 versus 18.5% in FY2023.", "figures": "₹1,01,456 crore → ₹1,09,913 crore (change in growth rate: -10.1 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin was broadly flat", "tone": "neutral", "observation": "EBIT margin moved from 18.2% to 18.2% (+0 bps); net margin moved from 14.6% to 14.3%.", "figures": "EBIT ₹18,483 crore → ₹20,027 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit lagged revenue growth", "tone": "negative", "observation": "Net income grew 5.7% while revenue grew 8.3% (gap -2.6 pp).", "figures": "Net income ₹14,851 crore → ₹15,702 crore.", "explanation": "Profitability has not kept pace with revenue growth. The reasons (costs, tax, other income) need further investigation.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Free cash flow increased", "tone": "positive", "observation": "FCF moved from ₹16,348 crore to ₹21,400 crore (+30.9%). FCF was 136% of net income.", "figures": "OCF ₹22,448 crore; capex ₹1,048 crore.", "explanation": "FCF above 100% of net income means profits are converting fully into cash. FCF can fall even when profit rises if working capital or taxes paid increase.", "question": "Did receivables, unbilled revenue or tax payments absorb more cash this year?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 23.5% (prior year 23.3%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹66,834 crore; borrowings ₹2,327 crore; lease liabilities ₹3,429 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}, {"title": "Area to investigate: employee cost ratio", "tone": "negative", "observation": "Employee benefits expense was 56.8% of revenue versus 54.5% the year before.", "figures": "₹55,280 crore → ₹62,480 crore.", "explanation": "Employee cost is the largest cost for an IT services company; small ratio changes move margins noticeably. The data does not show why the ratio changed.", "question": "Was this due to wage increases, utilisation, onsite/offshore mix, or acquisitions?"}], "FY2025": [{"title": "Revenue growth decelerated", "tone": "negative", "observation": "Revenue grew 6.5% in FY2025 versus 8.3% in FY2024.", "figures": "₹1,09,913 crore → ₹1,17,055 crore (change in growth rate: -1.8 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin was broadly flat", "tone": "neutral", "observation": "EBIT margin moved from 18.2% to 18.3% (+8 bps); net margin moved from 14.3% to 14.9%.", "figures": "EBIT ₹20,027 crore → ₹21,420 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit grew faster than revenue", "tone": "positive", "observation": "Net income grew 10.8% while revenue grew 6.5% (gap +4.3 pp).", "figures": "Net income ₹15,702 crore → ₹17,390 crore.", "explanation": "Net income outpaced revenue, so more of each rupee of revenue reached shareholders.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Non-operating items contributed more to profit", "tone": "neutral", "observation": "Profit before tax minus EBIT was 7.9% of PBT in FY2025 versus 4.5% in FY2024.", "figures": "PBT ₹23,261 crore; EBIT ₹21,420 crore; other income ₹2,485 crore (prior year ₹1,495 crore).", "explanation": "Profit from other income (interest, investment gains, one-off gains) is usually less repeatable than operating profit. In FY2025 the cash-flow statement shows a ₹574 crore non-cash adjustment labelled 'Divestment in subsidiaries', indicating a divestment gain within other income.", "question": "How much of this year's profit growth would remain without non-recurring other income?"}, {"title": "Free cash flow decreased", "tone": "negative", "observation": "FCF moved from ₹21,400 crore to ₹21,153 crore (-1.2%). FCF was 122% of net income.", "figures": "OCF ₹22,261 crore; capex ₹1,108 crore.", "explanation": "FCF above 100% of net income means profits are converting fully into cash. FCF can fall even when profit rises if working capital or taxes paid increase.", "question": "Did receivables, unbilled revenue or tax payments absorb more cash this year?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 25.2% (prior year 23.5%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹68,959 crore; borrowings ₹2,291 crore; lease liabilities ₹3,985 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}, {"title": "Area to investigate: employee cost ratio", "tone": "negative", "observation": "Employee benefits expense was 57.0% of revenue versus 56.8% the year before.", "figures": "₹62,480 crore → ₹66,755 crore.", "explanation": "Employee cost is the largest cost for an IT services company; small ratio changes move margins noticeably. The data does not show why the ratio changed.", "question": "Was this due to wage increases, utilisation, onsite/offshore mix, or acquisitions?"}]}, "sources": [{"source_id": "S1", "fiscal_year": "FY2025 & FY2024", "document_title": "Audited Financial Results for the quarter and year ended March 31, 2025 (Regulation 33 filing)", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2025-04/Audited-Financial-Results-for-the-quarter-and-year-ended-March-31-2025.pdf", "page_or_section": "Consolidated Statement of Financial Results (Year ended columns); Consolidated Balance Sheet; Consolidated Statement of Cash Flows (pages not numbered in filing)", "verification_status": "Verified against official filing"}, {"source_id": "S2", "fiscal_year": "FY2025 & FY2024", "document_title": "HCLTech Q4 & Annual FY 2025 Investor Release", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2025-05/HCLTech_Q4_FY25_Investor_Release.pdf", "page_or_section": "Annual Performance Trends (Rs and US$); Annual Results Annexure - Consolidated Income Statement, Cost Breakup, Consolidated Cash Flow Summary", "verification_status": "Verified against official filing"}, {"source_id": "S3", "fiscal_year": "FY2024 & FY2023", "document_title": "HCLTech Q4 & Annual FY 2024 Investor Release (NSE filing)", "url": "https://nsearchives.nseindia.com/corporate/HCLTECH_26042024174139_InvestorRelease.pdf", "page_or_section": "Annual Results Annexure - Consolidated Income Statement; Cost Breakup; Consolidated Balance Sheet; Consolidated Cash Flow Summary", "verification_status": "Verified against official filing"}, {"source_id": "S4", "fiscal_year": "FY2023 & FY2022", "document_title": "HCLTech Annual Report 2022-23 - Directors' Report, Financial Results table", "url": "https://hcltech.com/hcl-annual-report-2023/pdfs/directors_report.pdf", "page_or_section": "Directors' Report, Section 1 'Financial Results' (Annual Report page 121)", "verification_status": "Verified against official annual report"}, {"source_id": "S5", "fiscal_year": "FY2024 & FY2023", "document_title": "HCLTech Annual Report 2023-24 - Directors' Report, Financial Results table", "url": "https://hcltech.com/hcl-annual-report-2024/pdfs/Director's-report.pdf", "page_or_section": "Directors' Report, Section 1 'Financial Results' (Annual Report page 117)", "verification_status": "Verified against official annual report"}, {"source_id": "S6", "fiscal_year": "FY2022 & FY2021", "document_title": "HCL Technologies Fourth Quarter & Annual Results FY 2022 - Investor Release", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2022-09/HCL_Tech_Q4_FY22_Investor_Release.pdf", "page_or_section": "Page 22 'Financials in Rs (Ind AS) - Consolidated Income Statement'; Page 23 'Consolidated Balance Sheet'; Pages 1-2 footnote on one-time items", "verification_status": "Verified against official filing"}, {"source_id": "S7", "fiscal_year": "FY2023 & FY2022", "document_title": "HCLTech Q4 & Annual FY 2024 Investor Release and Q4 FY22 Investor Release - Annual Performance Trends", "url": "https://nsearchives.nseindia.com/corporate/HCLTECH_26042024174139_InvestorRelease.pdf", "page_or_section": "Annual Performance Trends - Rs (Net Income FY20-FY24)", "verification_status": "Verified against official filing"}, {"source_id": "GAP1", "fiscal_year": "FY2021 & FY2022", "document_title": "Not available from an accessible official source", "url": "", "page_or_section": "", "verification_status": "Unavailable - left blank"}], "defs": [["Revenue", "Revenue from operations (consolidated, Ind AS).", "Reported"], ["Revenue growth (%)", "(This year's revenue − last year's) ÷ last year's revenue × 100.", "Calculated"], ["EBIT", "Company-reported Earnings Before Interest and Tax = revenue − operating costs (incl. D&A); excludes other income and finance costs.", "Reported"], ["EBIT margin (%)", "EBIT ÷ revenue × 100.", "Calculated"], ["Net income (PAT)", "Profit for the year attributable to owners of HCLTech (excludes the small non-controlling interest share). This is the company's 'Net Income'.", "Reported"], ["Net profit margin (%)", "Net income ÷ revenue × 100.", "Calculated"], ["Operating expense ratio (%)", "(Revenue − EBIT) ÷ revenue × 100. Includes employee cost, outsourcing, other operating costs and D&A. Note: equals 100% − EBIT margin by construction.", "Calculated"], ["Free cash flow", "Net cash from operating activities − purchase of property, plant & equipment and intangibles (company definition; independently re-calculated and matched).", "Reported + recalculated"], ["ROE (%)", "Net income ÷ average of opening and closing equity attributable to owners × 100.", "Calculated"], ["Debt-to-equity (x)", "Interest-bearing borrowings (current + non-current) ÷ equity attributable to owners. Lease liabilities excluded (a version including them is in the table).", "Calculated"], ["FCF / net income (%)", "Free cash flow ÷ net income. Above 100% = profits fully backed by cash.", "Calculated"]]};
+const R = DATA.rows;
+const YEARS = R.map(r => r.fiscal_year);
+let state = { year: YEARS[YEARS.length - 1], from: 0, to: YEARS.length - 1, leases: false };
+
+function indian(n) {
+  if (n === null || n === undefined) return null;
+  const neg = n < 0; let s = String(Math.round(Math.abs(n)));
+  if (s.length > 3) { let head = s.slice(0, -3), tail = s.slice(-3); head = head.replace(/\B(?=(\d{2})+(?!\d))/g, ","); s = head + "," + tail; }
+  return (neg ? "-" : "") + s;
+}
+const crore = v => v == null ? "N/A" : "₹" + indian(v);
+const pc = (v, d = 1) => v == null ? "N/A" : v.toFixed(d) + "%";
+const css = name => getComputedStyle(R00T.host).getPropertyValue(name).trim();
+
+/* ---------- KPI cards ---------- */
+function delta(cur, prev, kind, better, prevYear) {
+  if (prevYear === null) return ["No prior-year comparison", "neu"];
+  if (cur == null || prev == null) return ["Prior-year comparison not available", "neu"];
+  let ch, txt, th;
+  if (kind === "amt") { ch = (cur - prev) / Math.abs(prev) * 100; txt = (ch >= 0 ? "+" : "") + ch.toFixed(1) + "% vs " + prevYear; th = 0.5; }
+  else if (kind === "pp") { ch = cur - prev; txt = (ch >= 0 ? "+" : "") + ch.toFixed(1) + " pp vs " + prevYear; th = 0.1; }
+  else { ch = cur - prev; txt = (ch >= 0 ? "+" : "") + ch.toFixed(3) + "x vs " + prevYear; th = 0.005; }
+  let cls = Math.abs(ch) < th ? "neu" : ((ch > 0) === (better === "higher") ? "pos" : "neg");
+  return [(ch > 0 ? "▲ " : ch < 0 ? "▼ " : "■ ") + txt, cls];
+}
+function renderKpis() {
+  const i = YEARS.indexOf(state.year), c = R[i], p = i > 0 ? R[i - 1] : {}, py = i > 0 ? R[i - 1].fiscal_year : null;
+  const de = state.leases ? "debt_to_equity_incl_leases" : "debt_to_equity";
+  const cards = [
+    ["Revenue", crore(c.revenue), "crore", delta(c.revenue, p.revenue, "amt", "higher", py), "Income from operations, consolidated."],
+    ["Revenue growth", pc(c.revenue_growth_pct), "YoY", delta(c.revenue_growth_pct, p.revenue_growth_pct, "pp", "higher", py), "Speed of top-line growth; change in percentage points."],
+    ["EBIT margin", pc(c.ebit_margin_pct), "", delta(c.ebit_margin_pct, p.ebit_margin_pct, "pp", "higher", py), "Operating profit per ₹100 of revenue."],
+    ["Net profit margin", pc(c.net_margin_pct), "", delta(c.net_margin_pct, p.net_margin_pct, "pp", "higher", py), "Net income per ₹100 of revenue."],
+    ["Profit after tax", crore(c.net_income), "crore", delta(c.net_income, p.net_income, "amt", "higher", py), "Net income attributable to shareholders."],
+    ["Free cash flow", crore(c.free_cash_flow_reported), c.free_cash_flow_reported == null ? "" : "crore", delta(c.free_cash_flow_reported, p.free_cash_flow_reported, "amt", "higher", py), c.free_cash_flow_reported == null ? "₹ figure not verified for this year." : "Operating cash flow minus capex."],
+    ["Return on equity", pc(c.roe_pct), "", delta(c.roe_pct, p.roe_pct, "pp", "higher", py), c.roe_pct == null ? "Needs prior-year equity (not in dataset)." : "Net income ÷ average shareholders' equity."],
+    ["Debt-to-equity", c[de] == null ? "N/A" : c[de].toFixed(2), "x", delta(c[de], p[de], "x", "lower", py), (state.leases ? "Borrowings + leases" : "Borrowings") + " ÷ equity. Lower means less financial risk."],
+  ];
+  R00T.getElementById("kpis").innerHTML = cards.map(([n, v, u, [dt, dc], h]) =>
+    `<article class="kpi"><span class="lbl">${n}</span><div class="v">${v}<small>${u}</small></div><span class="delta ${dc}">${dt}</span><span class="help">${h}</span></article>`).join("");
+}
+
+/* ---------- SVG charts (one scale per chart, no dual axes) ---------- */
+const W = 620, H = 270, PL = 62, PR = 14, PT = 22, PB = 30;
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (m * p >= v) return m * p; return v; }
+function frame(el, ys, yMin, yMax, fmt, ticks = 5) {
+  const xs = i => PL + (W - PL - PR) * (i + 0.5) / ys.length;
+  const y = v => PT + (H - PT - PB) * (1 - (v - yMin) / (yMax - yMin));
+  let g = "";
+  for (let t = 0; t <= ticks; t++) { const v = yMin + (yMax - yMin) * t / ticks; g += `<line x1="${PL}" x2="${W - PR}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line-2)"/><text x="${PL - 8}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`; }
+  if (yMin < 0) g += `<line x1="${PL}" x2="${W - PR}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink-3)"/>`;
+  ys.forEach((yr, i) => g += `<text x="${xs(i)}" y="${H - 8}" text-anchor="middle">${yr}</text>`);
+  return { xs, y, g, bw: (W - PL - PR) / ys.length };
+}
+function mount(el, svg, rows, tipFn, bw, xs) {
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img">${svg}${rows.map((r, i) => `<rect class="hit" data-i="${i}" x="${xs(i) - bw / 2}" y="${PT}" width="${bw}" height="${H - PT - PB}" fill="transparent"/>`).join("")}</svg><div class="tip" hidden></div>`;
+  const tip = el.querySelector(".tip");
+  el.querySelectorAll(".hit").forEach(h => {
+    const show = e => { const i = +h.dataset.i; tip.innerHTML = tipFn(rows[i]); tip.hidden = false;
+      const box = el.getBoundingClientRect(), hb = h.getBoundingClientRect();
+      let left = hb.left - box.left + hb.width / 2 - tip.offsetWidth / 2; left = Math.max(0, Math.min(left, box.width - tip.offsetWidth));
+      tip.style.left = left + "px"; tip.style.top = "4px"; h.setAttribute("fill", "var(--line-2)"); h.setAttribute("fill-opacity", "0.5"); };
+    h.addEventListener("mouseenter", show); h.addEventListener("click", show);
+    h.addEventListener("mouseleave", () => { tip.hidden = true; h.setAttribute("fill", "transparent"); });
+  });
+}
+function line(f, rows, key, color, labelFmt) {
+  const pts = rows.map((r, i) => r[key] == null ? null : [f.xs(i), f.y(r[key])]);
+  let d = "", started = false;
+  pts.forEach(p => { if (!p) { started = false; return; } d += (started ? "L" : "M") + p[0] + "," + p[1]; started = true; });
+  let s = `<path class="ln" d="${d}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  pts.forEach((p, i) => { if (p) { s += `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${color}" stroke="var(--panel)" stroke-width="2"/>`; if (labelFmt) s += `<text class="lab" x="${p[0]}" y="${p[1] - 11}" text-anchor="middle">${labelFmt(rows[i][key])}</text>`; } });
+  return s;
+}
+function bars(f, rows, keys, colors, labelFmt) {
+  const n = keys.length, gw = f.bw * 0.62, w = (gw - (n - 1) * 3) / n; let s = "";
+  rows.forEach((r, i) => keys.forEach((k, j) => {
+    const v = r[k]; if (v == null) return;
+    const x = f.xs(i) - gw / 2 + j * (w + 3), y0 = f.y(0), y1 = f.y(v);
+    s += `<rect x="${x}" y="${Math.min(y0, y1)}" width="${w}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="3" fill="${colors[j]}"/>`;
+    if (labelFmt) s += `<text class="lab" x="${x + w / 2}" y="${(v >= 0 ? y1 - 6 : y1 + 14)}" text-anchor="middle">${labelFmt(v)}</text>`;
+  }));
+  return s;
+}
+const kfmt = v => v >= 1000 ? (v / 1000).toFixed(0) + "k" : v.toFixed(0);
+function renderCharts() {
+  const rows = R.slice(state.from, state.to + 1), ys = rows.map(r => r.fiscal_year);
+  // 1 Revenue
+  let mx = niceMax(Math.max(...rows.map(r => r.revenue)) * 1.12), f = frame(null, ys, 0, mx, v => "₹" + kfmt(v));
+  mount(R00T.getElementById("c1"), f.g + line(f, rows, "revenue", "var(--s1)", v => "₹" + indian(v)), rows,
+    r => `<b>${r.fiscal_year}</b><br>Revenue ₹${indian(r.revenue)} cr<br>YoY ${r.revenue_growth_pct == null ? "n/a" : r.revenue_growth_pct.toFixed(1) + "%"}`, f.bw, f.xs);
+  // 2 Margins
+  f = frame(null, ys, 0, 25, v => v.toFixed(0) + "%");
+  mount(R00T.getElementById("c2"), f.g + line(f, rows, "ebit_margin_pct", "var(--s1)", v => v.toFixed(1) + "%") + line(f, rows, "net_margin_pct", "var(--s2)", v => v.toFixed(1) + "%"), rows,
+    r => `<b>${r.fiscal_year}</b><br>EBIT margin ${pc(r.ebit_margin_pct)}<br>Net margin ${pc(r.net_margin_pct)}`, f.bw, f.xs);
+  R00T.getElementById("n2").textContent = ys.includes("FY2021") ? "FY2021 includes a one-time ₹728 cr milestone bonus (EBIT) and a ₹1,222 cr DTL-on-goodwill tax charge (net income). The company's FY2021 EBIT excluding the bonus is ₹16,165 cr." : "";
+  // 3 Growth
+  const gr = rows.filter(r => r.revenue_growth_pct != null);
+  if (gr.length) {
+    f = frame(null, gr.map(r => r.fiscal_year), 0, 25, v => v.toFixed(0) + "%");
+    mount(R00T.getElementById("c3"), f.g + bars(f, gr, ["revenue_growth_pct", "net_income_growth_pct"], ["var(--s1)", "var(--s2)"], v => v.toFixed(1)), gr,
+      r => `<b>${r.fiscal_year}</b><br>Revenue ${pc(r.revenue_growth_pct)}<br>Net income ${pc(r.net_income_growth_pct)}`, f.bw, f.xs);
+    const div = gr.map(r => { const g = r.net_income_growth_pct - r.revenue_growth_pct; return Math.abs(g) > 2 ? `${r.fiscal_year}: profit ${g > 0 ? "outpaced" : "lagged"} revenue by ${Math.abs(g).toFixed(1)} pp` : null; }).filter(Boolean);
+    R00T.getElementById("n3").textContent = "Where bars diverge, margins changed. " + (div.join("; ") || "No gap above 2 pp in this range.") + (gr.some(r => r.fiscal_year === "FY2022") ? ". FY2022 profit growth is inflated by one-time charges in FY2021." : "");
+  } else { R00T.getElementById("c3").innerHTML = '<p class="note">Select at least two years to see growth.</p>'; R00T.getElementById("n3").textContent = ""; }
+  // 4 Cash flow
+  f = frame(null, ys, -5000, 25000, v => kfmt(v), 6);
+  let s = f.g + bars(f, rows.map(r => ({ ...r, cap_neg: r.capex == null ? null : -r.capex })), ["operating_cash_flow", "cap_neg"], ["var(--s1)", "var(--bad)"]) + line(f, rows, "free_cash_flow_reported", "var(--s3)");
+  rows.forEach((r, i) => { if (r.operating_cash_flow == null) s += `<text x="${f.xs(i)}" y="${f.y(3000)}" text-anchor="middle">not</text><text x="${f.xs(i)}" y="${f.y(3000) + 13}" text-anchor="middle">verified</text>`; });
+  mount(R00T.getElementById("c4"), s, rows, r => `<b>${r.fiscal_year}</b><br>OCF ${crore(r.operating_cash_flow)}<br>Capex ${crore(r.capex)}<br>FCF ${crore(r.free_cash_flow_reported)}`, f.bw, f.xs);
+  // 5 Conversion
+  f = frame(null, ys, 0, 175, v => v.toFixed(0) + "%", 7);
+  s = f.g + bars(f, rows, ["fcf_conversion_usd_pct"], ["var(--s3)"], v => v.toFixed(0) + "%") + `<line x1="${PL}" x2="${W - PR}" y1="${f.y(100)}" y2="${f.y(100)}" stroke="var(--ink-3)" stroke-dasharray="4 4"/>`;
+  mount(R00T.getElementById("c5"), s, rows, r => `<b>${r.fiscal_year}</b><br>FCF/NI ${pc(r.fcf_conversion_usd_pct, 0)}<br>FCF US$${r.fcf_usd_mn} mn · NI US$${r.net_income_usd_mn} mn`, f.bw, f.xs);
+  // 6 Cost ratios
+  f = frame(null, ys, 0, 100, v => v.toFixed(0) + "%");
+  s = f.g + bars(f, rows, ["opex_ratio_pct"], ["var(--accent-soft)"]) + rows.map((r, i) => `<rect x="${f.xs(i) - f.bw * 0.31}" y="${f.y(r.opex_ratio_pct)}" width="${f.bw * 0.62}" height="2" fill="var(--s1)"/>`).join("")
+    + line(f, rows, "employee_cost_ratio_pct", "var(--s2)") + line(f, rows, "net_margin_pct", "var(--s3)");
+  mount(R00T.getElementById("c6"), s, rows, r => `<b>${r.fiscal_year}</b><br>Operating cost ${pc(r.opex_ratio_pct)}<br>Employee cost ${pc(r.employee_cost_ratio_pct)}<br>Net margin ${pc(r.net_margin_pct)}`, f.bw, f.xs);
+}
+
+/* ---------- Insights, table, sources ---------- */
+function renderInsights() {
+  const list = DATA.insights[state.year] || [];
+  R00T.getElementById("p-insights").innerHTML = `<p class="note" style="margin:0">Rule-based insights for <b>${state.year}</b>, generated by the same Python engine as the Streamlit app. Observations are facts from the data; explanations and questions are interpretation.</p>` +
+    list.map(x => `<article class="card-ins"><h4><span class="pill ${x.tone}">${x.tone}</span>${x.title}</h4><p><b>Observation:</b> ${x.observation}</p><p><b>Figures:</b> ${x.figures}</p><p><b>Explanation:</b> ${x.explanation}</p><p><b>Management question:</b> ${x.question}</p></article>`).join("");
+}
+const TROWS = [["Revenue (₹ cr)", "revenue", "m", "Reported"], ["EBIT (₹ cr)", "ebit", "m", "Reported"], ["Profit before tax (₹ cr)", "profit_before_tax", "m", "Reported"], ["Net income (₹ cr)", "net_income", "m", "Reported"], ["Operating cash flow (₹ cr)", "operating_cash_flow", "m", "Reported"], ["Capex (₹ cr)", "capex", "m", "Reported"], ["Free cash flow (₹ cr)", "free_cash_flow_reported", "m", "Reported"], ["Total assets (₹ cr)", "total_assets", "m", "Reported"], ["Owners' equity (₹ cr)", "equity_owners", "m", "Reported"], ["Borrowings (₹ cr)", "borrowings", "m", "Reported"], ["Lease liabilities (₹ cr)", "lease_liabilities", "m", "Reported"], ["Revenue growth", "revenue_growth_pct", "p", "Calculated"], ["Net income growth", "net_income_growth_pct", "p", "Calculated"], ["EBIT margin", "ebit_margin_pct", "p", "Calculated"], ["Net profit margin", "net_margin_pct", "p", "Calculated"], ["Employee cost ratio", "employee_cost_ratio_pct", "p", "Calculated"], ["Effective tax rate", "effective_tax_rate_pct", "p", "Calculated"], ["ROE (avg equity)", "roe_pct", "p", "Calculated"], ["Debt-to-equity (x)", "debt_to_equity", "r", "Calculated"], ["Debt incl. leases-to-equity (x)", "debt_to_equity_incl_leases", "r", "Calculated"], ["FCF ÷ net income (US$)", "fcf_conversion_usd_pct", "p", "Calculated"]];
+function renderTable() {
+  const rows = R.slice(state.from, state.to + 1);
+  const cell = (v, k) => v == null ? `<td class="na">Not available</td>` : `<td class="num">${k === "m" ? indian(v) : k === "p" ? v.toFixed(1) + "%" : v.toFixed(3)}</td>`;
+  R00T.getElementById("tbl").innerHTML = `<thead><tr><th>Metric</th><th>Type</th>${rows.map(r => `<th>${r.fiscal_year}</th>`).join("")}</tr></thead><tbody>` +
+    TROWS.map(([n, k, t, ty]) => `<tr><td>${n}</td><td class="type">${ty}</td>${rows.map(r => cell(r[k], t)).join("")}</tr>`).join("") + "</tbody>";
+  const c = R[YEARS.indexOf(state.year)];
+  R00T.getElementById("yearNote").textContent = `${state.year} data note: ` + (c.data_notes || "none.");
+}
+function renderSources() {
+  R00T.getElementById("srcTbl").innerHTML = "<thead><tr><th>ID</th><th>Years</th><th>Document</th><th>Section</th><th>Status</th></tr></thead><tbody>" +
+    DATA.sources.map(s => `<tr><td>${s.source_id}</td><td>${s.fiscal_year}</td><td>${s.url ? `<a href="${s.url}" target="_blank" rel="noopener">${s.document_title}</a>` : s.document_title}</td><td>${s.page_or_section}</td><td>${s.verification_status}</td></tr>`).join("") + "</tbody>";
+}
+
+/* ---------- Controls ---------- */
+function renderControls() {
+  R00T.getElementById("yearSeg").innerHTML = YEARS.map(y => `<button type="button" aria-pressed="${y === state.year}" data-y="${y}">${y}</button>`).join("");
+  R00T.querySelectorAll("#yearSeg button").forEach(b => b.onclick = () => { state.year = b.dataset.y; renderAll(); });
+}
+function renderAll() { renderControls(); renderKpis(); renderCharts(); renderInsights(); renderTable(); }
+const rf = R00T.getElementById("rangeFrom"), rt = R00T.getElementById("rangeTo");
+rf.innerHTML = rt.innerHTML = YEARS.map((y, i) => `<option value="${i}">${y}</option>`).join("");
+rf.value = state.from; rt.value = state.to;
+rf.onchange = () => { state.from = Math.min(+rf.value, +rt.value); state.to = Math.max(+rf.value, +rt.value); rf.value = state.from; rt.value = state.to; renderAll(); };
+rt.onchange = rf.onchange;
+R00T.getElementById("leaseToggle").onchange = e => { state.leases = e.target.checked; renderKpis(); };
+R00T.querySelectorAll('[role="tab"]').forEach(t => t.onclick = () => {
+  R00T.querySelectorAll('[role="tab"]').forEach(x => x.setAttribute("aria-selected", x === t));
+  ["trends", "insights", "table", "sources"].forEach(n => R00T.getElementById("p-" + n).hidden = n !== t.dataset.tab);
+});
+renderSources(); renderAll();
+})();</script></div>
+  <div class="block" id="ev-hcltech"><h2>Evidence</h2><div class="links"><a class="btn primary" href="assets/demo/HCLTech_KPI_Dashboard.html" target="_blank" rel="noopener">Open the dashboard full screen ↗</a></div><div id="gal-hcltech"><div class="gallery wide"><figure><button aria-label="Enlarge: Dashboard overview: KPI cards for FY2025"><img src="assets/img/hcl-dashboard.jpg" alt="HCLTech dashboard: KPI cards and trend charts" loading="lazy"></button><figcaption>Dashboard overview: KPI cards for FY2025</figcaption></figure><figure><button aria-label="Enlarge: Rule-based insights for each year"><img src="assets/img/hcl-insights.jpg" alt="HCLTech dashboard: rule-based insights" loading="lazy"></button><figcaption>Rule-based insights for each year</figcaption></figure></div></div></div>
+  <nav class="pager" aria-label="More projects"><a href="#bond-market"><small>← Previous</small>Bigger, Not Deeper: India's Corporate Bond Market, FY22 to FY26</a><a class="nx" href="#brand-audit"><small>Next →</small>Premium or Just Pricier? A Field Audit of H&amp;M, ZARA and Westside</a></nav>
+</div></div>
+</div>
+<div class="view" data-route="brand-audit" data-title="Brand Positioning Audit" hidden>
+<section class="p-hero"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134 L1200,420 L0,420 Z"/><path class="trend" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134"/><circle class="dot" cx="100" cy="360" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="322" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="286" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="242" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="200" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="158" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <a class="crumb" href="#projects">← All projects</a>
+    <div class="kick">Market research · Individual · MKT13</div>
+    <h1>Premium or Just Pricier? A Field Audit of H&amp;M, ZARA and Westside</h1>
+    <p class="sub">A first-hand store audit testing whether each brand's reputation for price and style holds up on the sales floor, and how far AI-generated analysis can stand in for fieldwork.</p>
+    <ul class="meta"><li>Individual project</li><li>Marketing in Practice (MKT13), FIIB</li><li>Field visits: 25 and 28 August 2026, New Delhi</li></ul>
+  </div>
+</section>
+<div class="p-body"><div class="wrap">
+  <div class="role"><p><b>My role:</b> Sole researcher and author.</p><p><b>My contribution:</b> I carried out all three store visits, photographed the evidence, observed customers, interviewed sales staff, did the analysis and wrote the report.</p></div>
+  <div class="kpis"><div class="kpi"><b data-count="3" data-dec="0" data-pre="" data-suf="">3</b><span>stores audited in New Delhi</span></div><div class="kpi"><b>₹799–₹4,950</b><span>observed price span</span></div><div class="kpi"><b data-count="10" data-dec="0" data-pre="" data-suf=" min">10 min</b><span>customer observation per store</span></div><div class="kpi"><b data-count="9" data-dec="0" data-pre="" data-suf="">9</b><span>price tags photographed</span></div></div>
+  <div class="tabs" id="tabs-brand-audit"><div class="tablist" role="tablist" aria-label="Purpose, Process, Outcome"><button role="tab" id="brand-audit-t0" aria-controls="brand-audit-p0" aria-selected="true" tabindex="0"><span class="n">1</span>Purpose</button><button role="tab" id="brand-audit-t1" aria-controls="brand-audit-p1" aria-selected="false" tabindex="-1"><span class="n">2</span>Process</button><button role="tab" id="brand-audit-t2" aria-controls="brand-audit-p2" aria-selected="false" tabindex="-1"><span class="n">3</span>Outcome</button></div><div class="tabprog" aria-hidden="true"><i></i></div><div class="tabpanel" role="tabpanel" id="brand-audit-p0" aria-labelledby="brand-audit-t0"><p>Brands are often described as "affordable" or "premium" without checking. This audit tested whether each brand's assumed positioning actually holds up on the sales floor, and how far AI-generated analysis can replace field observation.</p></div><div class="tabpanel" role="tabpanel" id="brand-audit-p1" aria-labelledby="brand-audit-t1" hidden><ul><li>Visited H&amp;M (Ambience Mall), ZARA (DLF Promenade) and Westside (South Extension-I).</li><li>Photographed the lowest, middle and highest price tags, plus lighting, layout and signage.</li><li>Carried out 10 minutes of structured customer observation and asked 2 standard salesperson questions per store.</li><li>Rebuilt segmentation, targeting and positioning, then compared the result with an AI-generated STP analysis.</li></ul></div><div class="tabpanel" role="tabpanel" id="brand-audit-p2" aria-labelledby="brand-audit-t2" hidden><ul><li>Observed price ranges: H&amp;M ₹799–₹2,999; ZARA ₹1,350–₹4,950; Westside ₹999–₹2,299.</li><li>ZARA has the sharpest positioning; Westside (Trent/Tata) has the most defensible one.</li><li>AI output matched each brand's general reputation but could not reproduce store-specific facts such as exact prices or lighting.</li></ul></div></div><p class="hint">Use the tabs to follow the project from Purpose to Process to Outcome.</p>
+  <div class="block"><div class="chartbox" id="proof-stp-ranges"><h2>Price ladders, as observed in store</h2><p class="sub">Each dot is a real price tag I photographed. Hover over or tap a dot to see the item.</p><div class="chart-wrap"><div class="ranges" data-max="5000"><div class="rrow" data-brand="H&amp;M" data-lo="799" data-hi="2999"><b>H&amp;M</b><div class="track"><span class="base"></span><span class="span"></span><span class="pt" tabindex="0" role="button" aria-label="H&amp;M lowest price ₹799, Women's top" data-v="799" data-l="Lowest" data-item="Women's top"></span><span class="pt mid" tabindex="0" role="button" aria-label="H&amp;M middle price ₹1,999, Trousers" data-v="1999" data-l="Middle" data-item="Trousers"></span><span class="pt" tabindex="0" role="button" aria-label="H&amp;M highest price ₹2,999, Houndstooth jacket" data-v="2999" data-l="Highest" data-item="Houndstooth jacket"></span></div></div><div class="rrow" data-brand="ZARA" data-lo="1350" data-hi="4950"><b>ZARA</b><div class="track"><span class="base"></span><span class="span"></span><span class="pt z" tabindex="0" role="button" aria-label="ZARA lowest price ₹1,350, Ribbed top" data-v="1350" data-l="Lowest" data-item="Ribbed top"></span><span class="pt mid" tabindex="0" role="button" aria-label="ZARA middle price ₹2,350, Pink top" data-v="2350" data-l="Middle" data-item="Pink top"></span><span class="pt z" tabindex="0" role="button" aria-label="ZARA highest price ₹4,950, Tailored blazer" data-v="4950" data-l="Highest" data-item="Tailored blazer"></span></div></div><div class="rrow" data-brand="Westside" data-lo="999" data-hi="2299"><b>Westside</b><div class="track"><span class="base"></span><span class="span"></span><span class="pt" tabindex="0" role="button" aria-label="Westside lowest price ₹999, NUON cardigan" data-v="999" data-l="Lowest" data-item="NUON cardigan"></span><span class="pt mid" tabindex="0" role="button" aria-label="Westside middle price ₹1,499, Strappy dress" data-v="1499" data-l="Middle" data-item="Strappy dress"></span><span class="pt" tabindex="0" role="button" aria-label="Westside highest price ₹2,299, Pinstripe jacket" data-v="2299" data-l="Highest" data-item="Pinstripe jacket"></span></div></div></div><div class="rscale" style="min-width:416px"><span style="left:0%">₹0</span><span style="left:20%">₹1,000</span><span style="left:40%">₹2,000</span><span style="left:60%">₹3,000</span><span style="left:80%">₹4,000</span><span style="left:100%">₹5,000</span></div></div><div class="rlegend"><span><i></i>Lowest and highest tag</span><span><i class="m"></i>Middle tag</span><span><i class="z"></i>ZARA, highlighted for its wide ladder</span></div><p class="insight">ZARA's entry price is close to the other two brands, but its ceiling is nearly double H&amp;M's.</p><div class="tip"></div></div></div>
+  <div class="block" id="ev-brand-audit"><h2>Evidence</h2><div class="links"><button class="btn primary" data-doc="stp">Read the full report</button></div><div id="gal-brand-audit"><div class="gallery"><figure><button aria-label="Enlarge: H&amp;M lowest tag: ₹799"><img src="assets/img/stp-tag-hm.jpg" alt="H&amp;M price tag, ₹799" loading="lazy"></button><figcaption>H&amp;M lowest tag: ₹799</figcaption></figure><figure><button aria-label="Enlarge: ZARA highest tag: ₹4,950"><img src="assets/img/stp-tag-zara.jpg" alt="ZARA blazer price tag, ₹4,950" loading="lazy"></button><figcaption>ZARA highest tag: ₹4,950</figcaption></figure><figure><button aria-label="Enlarge: Westside highest tag: ₹2,299"><img src="assets/img/stp-tag-westside.jpg" alt="Westside jacket price tag, ₹2,299" loading="lazy"></button><figcaption>Westside highest tag: ₹2,299</figcaption></figure><figure><button aria-label="Enlarge: ZARA floor: directional lighting, styled displays"><img src="assets/img/stp-zara-floor.jpg" alt="ZARA sales floor with directional lighting and styled mannequins" loading="lazy"></button><figcaption>ZARA floor: directional lighting, styled displays</figcaption></figure><figure><button aria-label="Enlarge: Positioning map from field observations"><img src="assets/img/stp-positioning-map.jpg" alt="Positioning map of the three brands" loading="lazy"></button><figcaption>Positioning map from field observations</figcaption></figure></div></div></div>
+  <nav class="pager" aria-label="More projects"><a href="#hcltech"><small>← Previous</small>HCLTech Five-Year Financial Performance Dashboard, FY21 to FY25</a><a class="nx" href="#projects"><small>Back →</small>All projects</a></nav>
+</div></div>
+</div>
+<div class="view" data-route="summary" data-title="Recruiter summary" hidden>
+<section class="p-hero"><svg class="ledger" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="grid"><line x1="0" y1="0" x2="0" y2="420"/><line x1="60" y1="0" x2="60" y2="420"/><line x1="120" y1="0" x2="120" y2="420"/><line x1="180" y1="0" x2="180" y2="420"/><line x1="240" y1="0" x2="240" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="360" y1="0" x2="360" y2="420"/><line x1="420" y1="0" x2="420" y2="420"/><line x1="480" y1="0" x2="480" y2="420"/><line x1="540" y1="0" x2="540" y2="420"/><line x1="600" y1="0" x2="600" y2="420"/><line x1="660" y1="0" x2="660" y2="420"/><line x1="720" y1="0" x2="720" y2="420"/><line x1="780" y1="0" x2="780" y2="420"/><line x1="840" y1="0" x2="840" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="960" y1="0" x2="960" y2="420"/><line x1="1020" y1="0" x2="1020" y2="420"/><line x1="1080" y1="0" x2="1080" y2="420"/><line x1="1140" y1="0" x2="1140" y2="420"/><line x1="1200" y1="0" x2="1200" y2="420"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/></g><path class="area" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134 L1200,420 L0,420 Z"/><path class="trend" d="M0,390 L100,360 L200,372 L300,322 L400,336 L500,286 L600,298 L700,242 L800,256 L900,200 L1000,212 L1100,158 L1200,134"/><circle class="dot" cx="100" cy="360" r="4" style="animation-delay:0.40s"/><circle class="dot" cx="300" cy="322" r="4" style="animation-delay:0.65s"/><circle class="dot" cx="500" cy="286" r="4" style="animation-delay:0.90s"/><circle class="dot" cx="700" cy="242" r="4" style="animation-delay:1.15s"/><circle class="dot" cx="900" cy="200" r="4" style="animation-delay:1.40s"/><circle class="dot" cx="1100" cy="158" r="4" style="animation-delay:1.65s"/></svg>
+  <div class="wrap">
+    <div class="kick">60-second recruiter view</div>
+    <div class="rhead">
+      <img class="rphoto" src="assets/img/isha-photo.jpg" alt="Isha Choudhary">
+      <div><h1>Isha Choudhary</h1><p class="sub">Finance student who turns company and market data into clear, evidence-backed analysis. Looking for a Financial Analyst, Equity Research or Corporate Finance internship.</p>
+      <ul class="meta"><li>PGDM-FM, FIIB · CGPA 8.5</li><li>BBA, Amity · CGPA 8.87 · Top 3</li><li>New Delhi</li></ul></div>
+    </div>
+  </div>
+</section>
+<div class="p-body"><div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><b data-count="4" data-dec="0" data-pre="" data-suf="">4</b><span>case studies with files and data</span></div>
+    <div class="kpi"><b data-count="6" data-dec="0" data-pre="" data-suf="">6</b><span>certificates with verification links</span></div>
+    <div class="kpi"><b data-count="8.5" data-dec="1" data-pre="" data-suf="">8.5</b><span>PGDM CGPA, out of 10</span></div>
+    <div class="kpi"><b data-count="60" data-dec="0" data-pre="" data-suf="+">60+</b><span>volunteers and donors mobilised</span></div>
+  </div>
+  <div class="rgrid">
+    <div class="rcol"><h2>Best evidence</h2>
+      <a class="rcard" href="#hcltech"><span class="kick">Finance · Python · Built alone</span><b>HCLTech five-year KPI dashboard</b><span>Revenue CAGR 11.6%, ROE 25.2%; live, interactive dashboard from 7 official sources.</span></a>
+      <a class="rcard" href="#bond-market"><span class="kick">Finance · Excel · Individual</span><b>India's corporate bond market, FY22–FY26</b><span>Grew 10.1% a year but stayed ~17% of GDP; formula-driven Excel model and report.</span></a>
+      <a class="rcard" href="#word-wars"><span class="kick">Generative AI · Pitching · Team of 3</span><b>Word Wars brand-recall game</b><span>AI-built browser game; led the pitch and live demo to 50+ students and faculty.</span></a>
+      <a class="rcard" href="#brand-audit"><span class="kick">Field research · Individual</span><b>H&amp;M, ZARA and Westside positioning audit</b><span>Real price-tag evidence from 3 stores, checked against AI-generated analysis.</span></a>
+    </div>
+    <div class="rcol"><h2>Skills, with proof</h2>
+      <div class="rchips">
+        <button class="proof chipp" data-go="bond-market|gal-bond-market">Advanced Excel</button>
+        <button class="proof chipp" data-go="hcltech|proof-hcl-dash">Ratio analysis</button>
+        <button class="proof chipp" data-go="hcltech|proof-hcl-dash">Python &amp; Streamlit</button>
+        <button class="proof chipp" data-go="bond-market|proof-bond-chart">Market data analysis</button>
+        <button class="proof chipp" data-go="brand-audit|proof-stp-ranges">Field research</button>
+        <button class="proof chipp" data-go="word-wars|ev-word-wars">Generative AI</button>
+        <button class="proof chipp" data-go="certifications|cert-tvm">Time value of money</button>
+        <button class="proof chipp" data-go="certifications|cert-git">GitHub</button>
+      </div>
+      <h2>Leadership</h2>
+      <ul class="rlist"><li><b>Jagriti Club, FIIB:</b> 4+ social service events, 60+ volunteers and donors.</li><li><b>Unnat Bharat Abhiyan:</b> training sessions in government schools, Chhawla area, New Delhi.</li></ul>
+      <h2>Contact</h2>
+      <div class="rcontact"><button class="btn primary" data-doc="resume">View Resume</button><a class="btn ghost" href="https://www.linkedin.com/in/isha-choudhary-b7796525b" target="_blank" rel="noopener">LinkedIn ↗</a><button class="btn ghost copy" data-copy="ishachoudhary2611@gmail.com">Copy email</button><button class="btn ghost copy" data-copy="+91 6203227100">Copy phone</button></div>
+      <p class="hint">ishachoudhary2611@gmail.com · +91 6203227100</p>
+    </div>
+  </div>
+  <div class="rback"><button class="btn primary" data-rmode>See the full portfolio →</button></div>
+</div></div>
+</div>
+
+</main>
+<footer><div class="wrap">© 2026 Isha Choudhary · PGDM Financial Management, FIIB New Delhi · ishachoudhary2611@gmail.com</div></footer>
+<button class="totop" aria-label="Back to top">↑</button>
+<div class="overlay lb" role="dialog" aria-modal="true" aria-label="Enlarged image" hidden><button class="x" aria-label="Close">×</button><img alt=""><p></p></div>
+<div class="overlay docv" role="dialog" aria-modal="true" aria-label="Document viewer" data-docs='{"resume": {"title": "Isha Choudhary \u2013 Resume", "pages": ["assets/docs/pages/resume-1.jpg"], "pdf": "assets/docs/Isha_Choudhary_Resume.pdf"}, "debt": {"title": "Performance of the Indian Corporate Debt Market \u2013 Report", "pages": ["assets/docs/pages/debt-01.jpg", "assets/docs/pages/debt-02.jpg", "assets/docs/pages/debt-03.jpg", "assets/docs/pages/debt-04.jpg", "assets/docs/pages/debt-05.jpg", "assets/docs/pages/debt-06.jpg", "assets/docs/pages/debt-07.jpg", "assets/docs/pages/debt-08.jpg", "assets/docs/pages/debt-09.jpg", "assets/docs/pages/debt-10.jpg"], "pdf": "assets/docs/Corporate_Debt_Market_Report_Isha_Choudhary.pdf"}, "m12": {"title": "Class XII marksheet \u2013 CBSE 2022 (personal details hidden)", "pages": ["assets/docs/pages/marksheet-12.jpg"], "pdf": ""}, "m10": {"title": "Class X marksheet \u2013 CBSE 2020 (personal details hidden)", "pages": ["assets/docs/pages/marksheet-10.jpg"], "pdf": ""}, "mbba": {"title": "BBA statement of grades \u2013 Amity University Kolkata (personal details hidden)", "pages": ["assets/docs/pages/marksheet-bba-1.jpg", "assets/docs/pages/marksheet-bba-2.jpg"], "pdf": ""}, "jagriti": {"title": "Jagriti Club \u2013 Student Council Investiture 2026\u201328", "pages": [["assets/img/jagriti-1-slide.jpg", "Investiture slide naming Isha Choudhary to the Jaagriti role, FIIB Student Council 2026\u201328"], ["assets/img/jagriti-2-badge.jpg", "Receiving the Jaagriti badge at the investiture ceremony"], ["assets/img/jagriti-3-pair.jpg", "On stage after receiving the badge"], ["assets/img/jagriti-4-council.jpg", "Incoming student council, 2026\u201328"], ["assets/img/jagriti-5-faculty.jpg", "Student council with FIIB faculty after the investiture"], ["assets/img/jagriti-6-campus.jpg", "At the FIIB campus, New Delhi"]], "pdf": ""}, "uba": {"title": "Unnat Bharat Abhiyan \u2013 Government school training sessions", "pages": [["assets/img/uba-1-staff.jpg", "With school staff during the Unnat Bharat Abhiyan visit"], ["assets/img/uba-2-sarvodaya.jpg", "Govt. Sarvodaya Bal Vidyalaya, Bijwasan (Bharthal), New Delhi"], ["assets/img/uba-3-cmshri.jpg", "CM Shri School, Bharthal Road, Bijwasan, New Delhi"], ["assets/img/uba-4-team.jpg", "UBA volunteer team at the school"]], "pdf": ""}, "excel": {"title": "Advanced Excel \u2013 Internshala Trainings certificate", "pages": ["assets/img/cert-internshala-excel.jpg"], "pdf": ""}, "stp": {"title": "Brand Positioning Audit (STP) \u2013 Report", "pages": ["assets/docs/pages/stp-01.jpg", "assets/docs/pages/stp-02.jpg", "assets/docs/pages/stp-03.jpg", "assets/docs/pages/stp-04.jpg", "assets/docs/pages/stp-05.jpg", "assets/docs/pages/stp-06.jpg", "assets/docs/pages/stp-07.jpg", "assets/docs/pages/stp-08.jpg", "assets/docs/pages/stp-09.jpg", "assets/docs/pages/stp-10.jpg", "assets/docs/pages/stp-11.jpg", "assets/docs/pages/stp-12.jpg", "assets/docs/pages/stp-13.jpg", "assets/docs/pages/stp-14.jpg", "assets/docs/pages/stp-15.jpg", "assets/docs/pages/stp-16.jpg", "assets/docs/pages/stp-17.jpg", "assets/docs/pages/stp-18.jpg", "assets/docs/pages/stp-19.jpg", "assets/docs/pages/stp-20.jpg", "assets/docs/pages/stp-21.jpg"], "pdf": "assets/docs/STP_Brand_Positioning_Audit_Isha_Choudhary.pdf"}}' hidden>
+  <div class="sheet"><div class="bar"><button class="back" aria-label="Go back">← Back</button><span class="ttl"><b></b><small class="count"></small></span><span class="acts"><a class="btn small primary dl" href="#" target="_blank" rel="noopener">Download PDF</a><button class="close" aria-label="Close">✕</button></span></div><div class="pages"></div></div>
+</div>
+<script>(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(s,c){return (c||document).querySelector(s)}
+  function $$(s,c){return [].slice.call((c||document).querySelectorAll(s))}
+  function fmt(n,d){return Number(n).toLocaleString('en-IN',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+  function place(tip,box,x,y){tip.style.left=x+'px';tip.style.top=y+'px';tip.classList.add('show');
+    var w=tip.offsetWidth,bw=box.clientWidth;tip.style.left=Math.max(w/2+4,Math.min(bw-w/2-4,x))+'px'}
+
+  /* ---------- menu ---------- */
+  var mbtn=$('.menu-btn'),menu=$('#menu');
+  mbtn.addEventListener('click',function(){var o=menu.classList.toggle('open');mbtn.setAttribute('aria-expanded',o)});
+  $$('a',menu).forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');mbtn.setAttribute('aria-expanded','false')})});
+
+  /* ---------- progress + back to top ---------- */
+  var bar=$('.progress'),top=$('.totop');
+  function onScroll(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';top.classList.toggle('show',window.scrollY>600);spy()}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+
+  /* ---------- nav highlight (home view) ---------- */
+  var navLinks=$$('#menu a, .snav a');
+  function spy(){
+    if($('#v-home').hidden){var h=location.hash.slice(1);navLinks.forEach(function(l){l.classList.toggle('active',h!=='summary'&&l.getAttribute('href')==='#projects')});moveInd();return}
+    var cur=null;navLinks.forEach(function(l){var s=document.getElementById(l.getAttribute('href').slice(1));if(s&&s.getBoundingClientRect().top<window.innerHeight*.4)cur=l});
+    navLinks.forEach(function(l){l.classList.toggle('active',l===cur)});moveInd();
+  }
+  var ind=document.createElement('span');ind.className='nav-ind';menu.appendChild(ind);
+  function moveInd(){var a=$('#menu a.active');if(!a){ind.style.opacity=0;return}var mr=menu.getBoundingClientRect(),r=a.getBoundingClientRect();ind.style.left=(r.left-mr.left+10)+'px';ind.style.width=(r.width-20)+'px';ind.style.opacity=1}
+  window.addEventListener('resize',moveInd);
+
+  /* ---------- typed roles ---------- */
+  var typed=$('.typed');
+  if(typed){var words=JSON.parse(typed.getAttribute('data-words')),wi=0,ci=words[0].length,del=false;
+    typed.textContent=words[0];
+    if(!reduce) setTimeout(function tick(){var w=words[wi];typed.textContent=w.slice(0,ci);
+      if(!del&&ci<w.length){ci++;setTimeout(tick,55)}else if(!del){del=true;setTimeout(tick,1800)}
+      else if(ci>0){ci--;setTimeout(tick,25)}else{del=false;wi=(wi+1)%words.length;setTimeout(tick,250)}},1800);
+  }
+
+  /* ---------- count-up (runs when its view is shown; final value is in the HTML) ---------- */
+  function countUp(scope){
+    if(reduce) return;
+    $$('[data-count]',scope).forEach(function(el){
+      var end=parseFloat(el.getAttribute('data-count')),d=+(el.getAttribute('data-dec')||0),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'',t0=null;
+      (function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(end*e,d)+suf;if(p<1)requestAnimationFrame(step)})(performance.now());
+    });
+  }
+
+  /* ---------- project filter, hover preview, skill highlight ---------- */
+  var pchips=$$('[data-filter]'),items=$$('.plist li');
+  pchips.forEach(function(c){c.addEventListener('click',function(){
+    pchips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});var f=c.getAttribute('data-filter');
+    items.forEach(function(li){li.classList.toggle('hide',f!=='all'&&(' '+li.getAttribute('data-cat')+' ').indexOf(' '+f+' ')<0)})})});
+  var peek=$('.peek');
+  if(peek&&window.matchMedia('(hover:hover)').matches){var pimg=$('img',peek);
+    $$('.plist a[data-img]').forEach(function(a){
+      a.addEventListener('mouseenter',function(){var r=a.getBoundingClientRect();pimg.src=a.getAttribute('data-img');peek.style.left=(r.right-320)+'px';peek.style.top=(r.top+r.height/2-88)+'px';peek.classList.add('show')});
+      a.addEventListener('mouseleave',function(){peek.classList.remove('show')});
+      a.addEventListener('click',function(){peek.classList.remove('show')});
+    })}
+  var schips=$$('[data-skill]'),skills=$$('.skill');
+  schips.forEach(function(c){c.addEventListener('click',function(){
+    schips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});var f=c.getAttribute('data-skill');
+    skills.forEach(function(s){s.classList.toggle('dim',f!=='all'&&(' '+s.getAttribute('data-p')+' ').indexOf(' '+f+' ')<0)})})});
+
+  /* ---------- tabs ---------- */
+  $$('.tabs').forEach(function(t){var tabs=$$('[role="tab"]',t),prog=$('.tabprog i',t);
+    function show(i){tabs.forEach(function(b,j){var on=i===j;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});prog.style.width=((i+1)/tabs.length*100)+'%'}
+    t._reset=function(){show(0)};t._show=show;
+    tabs.forEach(function(b,i){b.addEventListener('click',function(){show(i)});
+      b.addEventListener('keydown',function(e){var k=null;if(e.key==='ArrowRight')k=(i+1)%tabs.length;if(e.key==='ArrowLeft')k=(i-1+tabs.length)%tabs.length;if(k!==null){show(k);tabs[k].focus()}})})});
+
+  /* ---------- bar chart ---------- */
+  $$('.chartbox[data-series]').forEach(function(box){
+    var series=JSON.parse(box.getAttribute('data-series')),labels=JSON.parse(box.getAttribute('data-labels'));
+    var chart=$('.chart',box),tip=$('.tip',box),ins=$('.insight',box),note=$('.chart-note',box),btns=$$('.chip',box),NS='http://www.w3.org/2000/svg';
+    var W=640,H=300,L=62,R=10,T=26,B=30,svg=document.createElementNS(NS,'svg');
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('role','img');chart.insertBefore(svg,tip);
+    function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+    function draw(key){
+      var s=series[key];while(svg.firstChild)svg.removeChild(svg.firstChild);
+      svg.setAttribute('aria-label',$('.chip[data-key="'+key+'"]',box).textContent+' by year');
+      var v=s.values,max=Math.max.apply(null,v.concat([0])),min=Math.min.apply(null,v.concat([0]));
+      var raw=(max-min)/4,mag=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/mag,st=(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*mag;
+      max=Math.ceil(max*1.08/st)*st;min=min<0?Math.floor(min*1.3/st)*st:0;
+      var y=function(x){return T+(H-T-B)*(1-(x-min)/(max-min))},g=el('g',{'class':'axis'});
+      for(var val=min;val<=max+1e-9;val+=st){var yy=y(val);g.appendChild(el('line',{x1:L,x2:W-R,y1:yy,y2:yy}));var tx=el('text',{x:L-8,y:yy+4,'text-anchor':'end'});tx.textContent=fmt(val,st<1?1:0);g.appendChild(tx)}
+      svg.appendChild(g);if(min<0)svg.appendChild(el('line',{'class':'zero',x1:L,x2:W-R,y1:y(0),y2:y(0)}));
+      var slot=(W-L-R)/v.length,bw=Math.min(64,slot*.56);
+      v.forEach(function(val,i){
+        var x=L+slot*i+(slot-bw)/2,y0=y(0),y1=y(val),r=el('rect',{'class':'bar'+(val<0?' neg':''),x:x,width:bw,y:y0,height:0,rx:3});svg.appendChild(r);
+        var lb=el('text',{'class':'xl',x:x+bw/2,y:H-10,'text-anchor':'middle'});lb.textContent=labels[i];svg.appendChild(lb);
+        var vl=el('text',{'class':'vl',x:x+bw/2,y:(val<0?y1+14:y1-7)});vl.textContent=fmt(val,s.dec||0);svg.appendChild(vl);
+        var fy=Math.min(y0,y1),fh=Math.abs(y1-y0);
+        if(reduce){r.setAttribute('y',fy);r.setAttribute('height',fh)}
+        else{vl.style.opacity=0;r.style.transition='y .8s cubic-bezier(.2,.8,.2,1) '+i*80+'ms, height .8s cubic-bezier(.2,.8,.2,1) '+i*80+'ms';vl.style.transition='opacity .3s ease '+(450+i*80)+'ms';
+          requestAnimationFrame(function(){requestAnimationFrame(function(){r.setAttribute('y',fy);r.setAttribute('height',fh);vl.style.opacity=1})})}
+        function sh(){$$('.bar',svg).forEach(function(b){b.classList.remove('on')});r.classList.add('on');var bb=chart.getBoundingClientRect(),rb=r.getBoundingClientRect();
+          tip.innerHTML='<b>'+labels[i]+'</b> · '+s.pre+fmt(val,s.dec||0)+s.suf+(s.extra?'<br>'+s.extra[i]:'');place(tip,chart,rb.left-bb.left+rb.width/2,rb.top-bb.top)}
+        r.addEventListener('mouseenter',sh);r.addEventListener('click',sh);r.addEventListener('mouseleave',function(){tip.classList.remove('show');r.classList.remove('on')});
+      });
+      ins.textContent=s.insight;note.textContent=s.note;
+    }
+    btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});tip.classList.remove('show');draw(b.getAttribute('data-key'))})});
+    box._show=function(){var on=$('.chip[aria-pressed="true"]',box)||btns[0];draw(on.getAttribute('data-key'))};
+  });
+
+  /* ---------- price ranges ---------- */
+  $$('.ranges').forEach(function(box){var max=+box.getAttribute('data-max'),holder=box.closest('.chartbox'),tip=$('.tip',holder);
+    $$('.rrow',box).forEach(function(row){var lo=+row.getAttribute('data-lo'),hi=+row.getAttribute('data-hi'),sp=$('.span',row);sp.style.left=(lo/max*100)+'%';
+      $$('.pt',row).forEach(function(p){var v=+p.getAttribute('data-v');p.style.left=(v/max*100)+'%';
+        function sh(){var bb=holder.getBoundingClientRect(),pb=p.getBoundingClientRect();tip.innerHTML='<b>'+row.getAttribute('data-brand')+'</b> · '+p.getAttribute('data-l')+': ₹'+fmt(v)+'<br>'+p.getAttribute('data-item');place(tip,holder,pb.left-bb.left+pb.width/2,pb.top-bb.top)}
+        p.addEventListener('mouseenter',sh);p.addEventListener('click',sh);p.addEventListener('focus',sh);
+        p.addEventListener('mouseleave',function(){tip.classList.remove('show')});p.addEventListener('blur',function(){tip.classList.remove('show')})});
+      row._w=((hi-lo)/max*100)+'%'});
+    box._show=function(){$$('.rrow',box).forEach(function(r){var sp=$('.span',r);if(reduce){sp.style.width=r._w;return}sp.style.width=0;requestAnimationFrame(function(){requestAnimationFrame(function(){sp.style.width=r._w})})})};
+  });
+
+  /* ---------- carousel ---------- */
+  $$('.carousel').forEach(function(c){var tr=$('.ctrack',c),prev=$('.prev',c),next=$('.next',c),dots=$('.cdots',c),figs=$$('figure',tr);
+    figs.forEach(function(f,i){var d=document.createElement('button');d.setAttribute('aria-label','Go to slide '+(i+1));d.addEventListener('click',function(){tr.scrollTo({left:f.offsetLeft-tr.offsetLeft,behavior:reduce?'auto':'smooth'})});dots.appendChild(d)});
+    var ds=$$('button',dots);
+    function upd(){var x=tr.scrollLeft,idx=0,best=1e9;figs.forEach(function(f,i){var d=Math.abs(f.offsetLeft-tr.offsetLeft-x);if(d<best){best=d;idx=i}});
+      ds.forEach(function(d,i){d.classList.toggle('on',i===idx)});prev.disabled=x<=4;next.disabled=x>=tr.scrollWidth-tr.clientWidth-4}
+    function stp(){return figs[0].getBoundingClientRect().width+14}
+    prev.addEventListener('click',function(){tr.scrollBy({left:-stp(),behavior:reduce?'auto':'smooth'})});
+    next.addEventListener('click',function(){tr.scrollBy({left:stp(),behavior:reduce?'auto':'smooth'})});
+    tr.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});window.addEventListener('resize',upd);c._show=upd;
+  });
+
+  /* ---------- overlays: back button / swipe-back closes them ---------- */
+  var pushed=0;
+  function pushLayer(){try{history.pushState({layer:1},'');pushed++}catch(e){}}
+  function anyOpen(){return !lb.hidden||!dv.hidden}
+  function hideTop(){if(!lb.hidden){lb.hidden=true;if(lastF)lastF.focus()}else if(!dv.hidden){dv.hidden=true;document.body.style.overflow='';if(lastD)lastD.focus()}}
+  function closeTop(){if(pushed>0){history.back()}else hideTop()}
+  window.addEventListener('popstate',function(){if(pushed>0)pushed--;if(anyOpen())hideTop()});
+
+  /* ---------- lightbox ---------- */
+  var lb=$('.lb'),lbi=$('img',lb),lbp=$('p',lb),lbx=$('.x',lb),lastF=null;
+  $$('figure button').forEach(function(b){b.addEventListener('click',function(){var im=$('img',b);lastF=b;lbi.src=im.src;lbi.alt=im.alt;var cp=$('figcaption',b.parentNode);lbp.textContent=cp?cp.textContent:'';lb.hidden=false;pushLayer();lbx.focus()})});
+  lbx.addEventListener('click',closeTop);lb.addEventListener('click',function(e){if(e.target===lb)closeTop()});
+
+  /* ---------- document / photo viewer ---------- */
+  var dv=$('.docv'),docs=JSON.parse(dv.getAttribute('data-docs')),dvT=$('.bar b',dv),dvP=$('.pages',dv),dvDl=$('.dl',dv),dvN=$('.count',dv),lastD=null;
+  function bindDoc(b){if(b._bound)return;b._bound=1;b.addEventListener('click',function(e){e.preventDefault();var d=docs[b.getAttribute('data-doc')];lastD=b;
+    dvT.textContent=d.title;dvP.innerHTML='';
+    for(var i=0;i<d.pages.length;i++){var pg=d.pages[i],src=typeof pg==='string'?pg:pg[0],cap=typeof pg==='string'?'':pg[1];
+      var im=document.createElement('img');im.src=src;im.alt=cap||(d.title+', page '+(i+1));im.loading='lazy';
+      if(cap){var f=document.createElement('figure');f.className='dvfig';f.appendChild(im);var fc=document.createElement('figcaption');fc.textContent=(i+1)+' / '+d.pages.length+' · '+cap;f.appendChild(fc);dvP.appendChild(f)}else dvP.appendChild(im)}
+    dvN.textContent=d.pages.length>1?d.pages.length+(typeof d.pages[0]==='string'?' pages':' photos'):'';
+    if(dvDl){if(d.pdf){dvDl.href=d.pdf;dvDl.hidden=false}else dvDl.hidden=true}
+    dv.hidden=false;dvP.scrollTop=0;document.body.style.overflow='hidden';pushLayer();$('.back',dv).focus()})}
+  $$('[data-doc]').forEach(bindDoc);
+  $('.close',dv).addEventListener('click',closeTop);$('.back',dv).addEventListener('click',closeTop);
+  dv.addEventListener('click',function(e){if(e.target===dv)closeTop()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&anyOpen())closeTop()});
+
+  /* ---------- copy buttons ---------- */
+  $$('.copy').forEach(function(c){c.addEventListener('click',function(){var v=c.getAttribute('data-copy'),t=c.textContent;
+    function ok(){c.textContent='Copied';setTimeout(function(){c.textContent=t},1500)}
+    function fallback(){var box=c.closest('.cbox');if(box){var s=box.querySelector('.val'),r=document.createRange();r.selectNodeContents(s);var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);c.textContent='Selected, press Ctrl/⌘+C'}else{c.textContent=v}setTimeout(function(){c.textContent=t},2600)}
+    try{navigator.clipboard.writeText(v).then(ok,fallback)}catch(err){fallback()}})});
+
+  /* ---------- journey timeline ---------- */
+  $$('.journey').forEach(function(j){
+    var stops=JSON.parse(j.getAttribute('data-stops')),tr=$('.jtrack',j),panel=$('.jpanel',j),cur=0,btns=[];
+    stops.forEach(function(st,i){var b=document.createElement('button');b.className='jstop';b.setAttribute('role','tab');
+      b.innerHTML='<span class="jdot"></span><span class="jyr">'+st[0]+'</span><span class="jt">'+st[1]+'</span>';
+      b.addEventListener('click',function(){sel(i,true)});tr.appendChild(b);btns.push(b)});
+    function sel(i,scroll){cur=i;var st=stops[i];
+      btns.forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.classList.toggle('done',k<i)});
+      j.style.setProperty('--prog',(stops.length>1?i/(stops.length-1)*100:0)+'%');
+      var acts=st[3].map(function(a){return a[0]==='doc'?'<button class="ev" data-doc="'+a[1]+'">'+a[2]+'</button>':'<a class="ev" href="#'+a[1]+'">'+a[2]+'</a>'}).join('');
+      panel.classList.remove('swap');void panel.offsetWidth;panel.classList.add('swap');
+      panel.innerHTML='<span class="jwhen">'+st[0]+' · '+(i+1)+' of '+stops.length+'</span><h3>'+st[1]+'</h3><p>'+st[2]+'</p><div class="jacts">'+acts+'</div>';
+      $$('[data-doc]',panel).forEach(bindDoc);
+      if(scroll){var b=btns[i];tr.scrollTo({left:b.offsetLeft-tr.clientWidth/2+b.offsetWidth/2,behavior:reduce?'auto':'smooth'})}
+      $('.jprev',j).disabled=i===0;$('.jnext',j).disabled=i===stops.length-1}
+    $('.jprev',j).addEventListener('click',function(){if(cur>0)sel(cur-1,true)});
+    $('.jnext',j).addEventListener('click',function(){if(cur<stops.length-1)sel(cur+1,true)});
+    tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'&&cur<stops.length-1){sel(cur+1,true);btns[cur].focus()}if(e.key==='ArrowLeft'&&cur>0){sel(cur-1,true);btns[cur].focus()}});
+    sel(stops.length-1,false);requestAnimationFrame(function(){tr.scrollLeft=tr.scrollWidth});
+  });
+
+  /* ---------- "See the proof" jumps ---------- */
+  var pending=null;
+  function flash(el){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');setTimeout(function(){el.classList.remove('flash')},2400)}
+  function goPending(){if(!pending)return;var p=pending;pending=null;
+    setTimeout(function(){var el=document.getElementById(p[1]);if(!el)return;
+      if(p[2]!==undefined&&el._show)el._show(+p[2]);
+      el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});setTimeout(function(){flash(el)},reduce?0:350)},120)}
+  $$('[data-go]').forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-go').split('|');pending=p;
+    if(location.hash.slice(1)===p[0])goPending();else location.hash=p[0]})});
+
+  /* ---------- recruiter mode toggle ---------- */
+  $$('[data-rmode]').forEach(function(b){b.addEventListener('click',function(){location.hash=location.hash.slice(1)==='summary'?'home':'summary'})});
+
+  /* ---------- scroll reveal (elements already on screen stay visible) ---------- */
+  if(!reduce&&'IntersectionObserver' in window){
+    var RV='.main .eyebrow,.main h2,.main .lead,.timeline li,.journey,.skill,.cert,.pcard,.lcard,.cbox,.chips,.p-body .kpi,.p-body .role,.p-body .tabs,.p-body .block,.rcard,.rchips';
+    var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target;el.classList.add('rv-in');el.classList.remove('rv-pre');rio.unobserve(el);setTimeout(function(){el.classList.remove('rv-in');el.style.removeProperty('--rd')},1600)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+    window._reveal=function(scope){var vh=window.innerHeight;
+      $$(RV,scope).forEach(function(el){if(el.offsetParent===null||el._rv)return;el._rv=1;var r=el.getBoundingClientRect();if(r.top<vh*.92)return;
+        var sib=el.parentNode?[].indexOf.call(el.parentNode.children,el):0;el.style.setProperty('--rd',Math.min(sib,6)*70+'ms');el.classList.add('rv-pre');rio.observe(el)})};
+  }else window._reveal=function(){};
+
+  /* ---------- project card tilt ---------- */
+  if(!reduce&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    $$('.pcard').forEach(function(c){
+      c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.classList.add('tilting');c.style.transform='translateY(-4px) rotateX('+((.5-y)*7)+'deg) rotateY('+((x-.5)*9)+'deg)';c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')});
+      c.addEventListener('mouseleave',function(){c.classList.remove('tilting');c.style.transform=''});
+    });
+  }
+
+  /* ---------- router: home view and one view per project ---------- */
+  var home=$('#v-home'),views=$$('.view[data-route]');
+  function route(){
+    var h=location.hash.slice(1),pv=null;
+    views.forEach(function(v){if(v.getAttribute('data-route')===h)pv=v});
+    if(pv){
+      home.hidden=true;views.forEach(function(v){v.hidden=v!==pv});window.scrollTo(0,0);pv.classList.remove('enter');void pv.offsetWidth;pv.classList.add('enter');
+      var tb=$('.tabs',pv);if(tb&&tb._reset)tb._reset();
+      countUp(pv);$$('.chartbox[data-series],.ranges,.carousel',pv).forEach(function(x){if(x._show)x._show()});
+      document.title=pv.getAttribute('data-title')+' | Isha Choudhary';
+    }else{
+      var wasHidden=home.hidden;home.hidden=false;if(wasHidden){home.classList.remove('enter');void home.offsetWidth;home.classList.add('enter')}views.forEach(function(v){v.hidden=true});document.title=TITLE;
+      var t=h&&document.getElementById(h);
+      if(t&&home.contains(t))requestAnimationFrame(function(){t.scrollIntoView({behavior:wasHidden||reduce?'auto':'smooth'})});
+      else if(wasHidden)window.scrollTo(0,0);
+    }
+    var inR=h==='summary';$$('.rmode-btn').forEach(function(b){b.classList.toggle('on',inR);b.setAttribute('aria-pressed',inR);if(!b.classList.contains('side-r'))b.textContent=inR?'← Full portfolio':'⚡ 60-sec view'});
+    onScroll();goPending();
+    setTimeout(function(){window._reveal(pv||home)},60);
+  }
+  var TITLE=document.title;
+  window.addEventListener('hashchange',route);route();countUp($('.hero'));
+})();
+</script>
+</body>
+</html>

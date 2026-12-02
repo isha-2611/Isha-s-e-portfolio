@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0">
+<title>HCLTech KPI Dashboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an annual-report reading desk — control strip, 8 KPI tiles, then tabbed chart / insight / table / source panels on one column grid */
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #14171c; --ink-2: #4a5059; --ink-3: #7a808a;
+  --line: #dde1e7; --line-2: #eef0f3; --accent: #1c5cab; --accent-soft: #e6eefa;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --good: #0a7d0a; --bad: #c43232; --neutral: #7a808a;
+  --good-bg: #e8f5e8; --bad-bg: #fbeaea;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121417; --panel: #1b1e23; --ink: #eceef1; --ink-2: #b6bcc5; --ink-3: #868d97;
+  --line: #2e333a; --line-2: #24282e; --accent: #6da7ec; --accent-soft: #1d2a3b;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --good: #4cc44c; --bad: #e66767; --neutral: #868d97;
+  --good-bg: #183019; --bad-bg: #3a1d1d; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #121417; --panel: #1b1e23; --ink: #eceef1; --ink-2: #b6bcc5; --ink-3: #868d97;
+  --line: #2e333a; --line-2: #24282e; --accent: #6da7ec; --accent-soft: #1d2a3b;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --good: #4cc44c; --bad: #e66767; --neutral: #868d97;
+  --good-bg: #183019; --bad-bg: #3a1d1d; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+header h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(1.6rem, 3.4vw, 2.35rem); line-height: 1.1; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+header .sub { margin: 6px 0 0; color: var(--ink-2); font-size: 0.95rem; }
+.badge { display: inline-block; font-family: var(--f-mono); font-size: 0.72rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-2); margin-right: 6px; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: end; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.ctl { display: grid; gap: 4px; min-width: 0; }
+.ctl label, .lbl { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.seg { display: flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 500 0.85rem var(--f-mono); padding: 7px 11px; border: 0; border-right: 1px solid var(--line); background: transparent; color: var(--ink-2); cursor: pointer; }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--panel); }
+select { font: 500 0.85rem var(--f-mono); padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.switch { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--ink-2); cursor: pointer; padding-bottom: 6px; }
+button:focus-visible, select:focus-visible, input:focus-visible, [role="tab"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.kpi .v { font-family: var(--f-display); font-weight: 600; font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.kpi .v small { font-family: var(--f-body); font-weight: 500; font-size: 0.78rem; color: var(--ink-3); margin-left: 4px; }
+.delta { font: 500 0.8rem var(--f-mono); display: inline-flex; gap: 6px; align-items: center; width: fit-content; padding: 1px 7px; border-radius: 4px; }
+.delta.pos { color: var(--good); background: var(--good-bg); }
+.delta.neg { color: var(--bad); background: var(--bad-bg); }
+.delta.neu { color: var(--ink-3); background: var(--line-2); }
+.kpi .help { font-size: 0.78rem; color: var(--ink-3); line-height: 1.35; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); }
+.tabs button { font: 600 0.88rem var(--f-body); border: 0; background: none; color: var(--ink-3); padding: 10px 12px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-width: 0; }
+.panel h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.05rem; margin: 0 0 2px; }
+.panel .note { font-size: 0.8rem; color: var(--ink-3); margin: 8px 0 0; max-width: 70ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.8rem; color: var(--ink-2); margin: 4px 0 6px; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart text { font-family: var(--f-mono); font-size: 11px; fill: var(--ink-3); }
+.chart .lab { fill: var(--ink-2); font-size: 11px; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: 0.78rem var(--f-mono); color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,0.12); white-space: nowrap; z-index: 2; }
+.ins { display: grid; gap: 12px; }
+.card-ins { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 6px; }
+.card-ins h4 { margin: 0; font-size: 1rem; display: flex; gap: 8px; align-items: center; }
+.pill { font: 600 0.68rem var(--f-mono); letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; }
+.pill.positive { color: var(--good); background: var(--good-bg); } .pill.negative { color: var(--bad); background: var(--bad-bg); } .pill.neutral { color: var(--ink-3); background: var(--line-2); }
+.card-ins p { margin: 0; font-size: 0.9rem; color: var(--ink-2); max-width: 95ch; }
+.card-ins b { color: var(--ink); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; min-width: 640px; }
+th, td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--line-2); font-variant-numeric: tabular-nums; }
+th { font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+td:first-child, th:first-child { text-align: left; }
+td.type { text-align: left; color: var(--ink-3); font-size: 0.75rem; }
+td.na { color: var(--ink-3); font-style: italic; }
+td.num { font-family: var(--f-mono); }
+.src td { text-align: left; vertical-align: top; }
+.src a { color: var(--accent); word-break: break-word; }
+footer { font-size: 0.78rem; color: var(--ink-3); text-align: center; }
+@media (prefers-reduced-motion: no-preference) { .chart path.ln { transition: d 0.2s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>HCLTech Financial Performance &amp; KPI Analytics Dashboard</h1>
+    <p class="sub">Annual Financial Performance | FY2021–FY2025 | Consolidated Data</p>
+    <p class="sub"><span class="badge">Ind AS · consolidated</span><span class="badge">₹ crore</span><span class="badge">FY ends 31 March</span><span class="badge">Verified 21 Oct 2026</span></p>
+  </header>
+
+  <section class="controls" aria-label="Dashboard controls">
+    <div class="ctl"><span class="lbl" id="yrlbl">Year for KPI cards</span><div class="seg" id="yearSeg" role="group" aria-labelledby="yrlbl"></div></div>
+    <div class="ctl"><label for="rangeFrom">Chart range from</label><select id="rangeFrom"></select></div>
+    <div class="ctl"><label for="rangeTo">to</label><select id="rangeTo"></select></div>
+    <label class="switch" for="leaseToggle"><input type="checkbox" id="leaseToggle"> Include lease liabilities in debt-to-equity</label>
+  </section>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="trends" id="tab-trends">Trends</button>
+    <button role="tab" aria-selected="false" data-tab="insights" id="tab-insights">Insights</button>
+    <button role="tab" aria-selected="false" data-tab="table" id="tab-table">Data table</button>
+    <button role="tab" aria-selected="false" data-tab="sources" id="tab-sources">Sources &amp; method</button>
+  </nav>
+
+  <section id="p-trends" class="grid2">
+    <div class="panel"><h3>Revenue trend</h3><div class="legend"><span><i style="background:var(--s1)"></i>Revenue, ₹ crore</span></div><div class="chart" id="c1"></div></div>
+    <div class="panel"><h3>Profitability</h3><div class="legend"><span><i style="background:var(--s1)"></i>EBIT margin</span><span><i style="background:var(--s2)"></i>Net profit margin</span></div><div class="chart" id="c2"></div><p class="note" id="n2"></p></div>
+    <div class="panel"><h3>Revenue growth vs net income growth</h3><div class="legend"><span><i style="background:var(--s1)"></i>Revenue growth</span><span><i style="background:var(--s2)"></i>Net income growth</span></div><div class="chart" id="c3"></div><p class="note" id="n3"></p></div>
+    <div class="panel"><h3>Cash flow</h3><div class="legend"><span><i style="background:var(--s1)"></i>Operating cash flow</span><span><i style="background:var(--bad)"></i>Capex (outflow)</span><span><i style="background:var(--s3)"></i>Free cash flow</span></div><div class="chart" id="c4"></div><p class="note">₹ cash-flow figures for FY2021–FY2022 could not be verified from an official document and are left blank, not zero.</p></div>
+    <div class="panel"><h3>Cash conversion: FCF ÷ net income</h3><div class="legend"><span><i style="background:var(--s3)"></i>Company-reported US$ figures</span><span><i style="background:var(--ink-3)"></i>100% line</span></div><div class="chart" id="c5"></div><p class="note">Above 100% means profit is fully backed by cash. US$ figures are used because they exist for all five years.</p></div>
+    <div class="panel"><h3>Cost ratios and net margin</h3><div class="legend"><span><i style="background:var(--s1)"></i>Operating cost ratio</span><span><i style="background:var(--s2)"></i>Employee cost ratio</span><span><i style="background:var(--s3)"></i>Net profit margin</span></div><div class="chart" id="c6"></div><p class="note">Operating cost ratio = (revenue − EBIT) ÷ revenue, so it mirrors EBIT margin. Employee cost verified for FY2023–FY2025 only.</p></div>
+  </section>
+
+  <section id="p-insights" class="ins" hidden></section>
+  <section id="p-table" class="panel" hidden><h3>Financial performance table</h3><div class="tablewrap"><table id="tbl"></table></div><p class="note" id="yearNote"></p></section>
+  <section id="p-sources" class="panel" hidden>
+    <h3>Data sources &amp; methodology</h3>
+    <p class="note">Figures were copied from HCLTech's audited results, annual reports and investor releases into a CSV; every ratio is calculated from those values. Net income = profit attributable to owners. FCF = operating cash flow − purchase of PP&amp;E and intangibles (HCLTech's definition, independently re-calculated). Debt = borrowings only unless leases are switched on. ROE uses average owners' equity, so FY2021 is not computable.</p>
+    <div class="tablewrap"><table class="src" id="srcTbl"></table></div>
+    <p class="note"><b>Limitations:</b> FY2021–FY2022 ₹ cash flow and FY2021 PBT/tax/other income not verified; FY2021 profit includes one-time items (₹728 cr milestone bonus in EBIT; ₹1,222 cr DTL-on-goodwill tax charge); rupee growth includes currency effects; annual data only. Educational analysis, not investment advice.</p>
+  </section>
+
+  <footer>Source: HCLTech Annual Reports | Financial analysis for educational purposes</footer>
+</div>
+
+<script>
+const DATA = {"rows": [{"fiscal_year": "FY2021", "revenue": 75379.0, "ebit": 15437.0, "profit_before_tax": null, "net_income": 11145.0, "other_income": null, "employee_benefits_expense": null, "operating_cash_flow": null, "capex": null, "free_cash_flow_reported": null, "fcf_calculated": null, "total_assets": 86194.0, "equity_owners": 59913.0, "total_equity": 60082.0, "borrowings": 3907.0, "lease_liabilities": 2594.0, "revenue_growth_pct": null, "net_income_growth_pct": null, "ebit_margin_pct": 20.4792, "net_margin_pct": 14.7853, "opex_ratio_pct": 79.5208, "employee_cost_ratio_pct": null, "effective_tax_rate_pct": null, "roe_pct": null, "debt_to_equity": 0.0652, "debt_to_equity_incl_leases": 0.1085, "fcf_conversion_pct": null, "fcf_conversion_usd_pct": 158.8977, "fcf_usd_mn": 2393.0, "net_income_usd_mn": 1506.0, "data_notes": "EBIT and net income include one-time milestone bonus (Rs 728 cr pre-tax / Rs 575 cr post-tax) and net income includes Rs 1,222 cr DTL-on-goodwill tax charge. Company's normalised EBIT = Rs 16,165 cr. Consolidated PBT, other income, tax and Rs-denominated OCF/capex could not be verified from an accessible official document."}, {"fiscal_year": "FY2022", "revenue": 85651.0, "ebit": 16204.0, "profit_before_tax": 16951.0, "net_income": 13499.0, "other_income": 1067.0, "employee_benefits_expense": null, "operating_cash_flow": null, "capex": null, "free_cash_flow_reported": null, "fcf_calculated": null, "total_assets": 89033.0, "equity_owners": 61914.0, "total_equity": 62006.0, "borrowings": 3985.0, "lease_liabilities": 2358.0, "revenue_growth_pct": 13.6271, "net_income_growth_pct": 21.1216, "ebit_margin_pct": 18.9186, "net_margin_pct": 15.7605, "opex_ratio_pct": 81.0814, "employee_cost_ratio_pct": null, "effective_tax_rate_pct": 20.223, "roe_pct": 22.1609, "debt_to_equity": 0.0644, "debt_to_equity_incl_leases": 0.1024, "fcf_conversion_pct": null, "fcf_conversion_usd_pct": 113.1157, "fcf_usd_mn": 2044.0, "net_income_usd_mn": 1807.0, "data_notes": "Rs-denominated OCF/capex/FCF could not be verified from an accessible official document (company's investor release reports cash flow in US$ only)."}, {"fiscal_year": "FY2023", "revenue": 101456.0, "ebit": 18483.0, "profit_before_tax": 19488.0, "net_income": 14851.0, "other_income": 1358.0, "employee_benefits_expense": 55280.0, "operating_cash_flow": 18009.0, "capex": 1661.0, "free_cash_flow_reported": 16348.0, "fcf_calculated": 16348.0, "total_assets": 93411.0, "equity_owners": 65405.0, "total_equity": 65398.0, "borrowings": 2251.0, "lease_liabilities": 2535.0, "revenue_growth_pct": 18.4528, "net_income_growth_pct": 10.0156, "ebit_margin_pct": 18.2177, "net_margin_pct": 14.6379, "opex_ratio_pct": 81.7823, "employee_cost_ratio_pct": 54.4867, "effective_tax_rate_pct": 23.8249, "roe_pct": 23.3288, "debt_to_equity": 0.0344, "debt_to_equity_incl_leases": 0.0732, "fcf_conversion_pct": 110.0801, "fcf_conversion_usd_pct": 110.1796, "fcf_usd_mn": 2024.0, "net_income_usd_mn": 1837.0, "data_notes": null}, {"fiscal_year": "FY2024", "revenue": 109913.0, "ebit": 20027.0, "profit_before_tax": 20967.0, "net_income": 15702.0, "other_income": 1495.0, "employee_benefits_expense": 62480.0, "operating_cash_flow": 22448.0, "capex": 1048.0, "free_cash_flow_reported": 21400.0, "fcf_calculated": 21400.0, "total_assets": 99777.0, "equity_owners": 68263.0, "total_equity": 68271.0, "borrowings": 2327.0, "lease_liabilities": 3429.0, "revenue_growth_pct": 8.3356, "net_income_growth_pct": 5.7303, "ebit_margin_pct": 18.2208, "net_margin_pct": 14.2858, "opex_ratio_pct": 81.7792, "employee_cost_ratio_pct": 56.845, "effective_tax_rate_pct": 25.0727, "roe_pct": 23.494, "debt_to_equity": 0.0341, "debt_to_equity_incl_leases": 0.0843, "fcf_conversion_pct": 136.2884, "fcf_conversion_usd_pct": 136.2869, "fcf_usd_mn": 2584.0, "net_income_usd_mn": 1896.0, "data_notes": "OCF uses audited cash-flow statement value (22,448). The Q4 FY24 investor release summary printed 22,488; its own FCF (21,400 = 22,448 - 1,048) confirms 22,448."}, {"fiscal_year": "FY2025", "revenue": 117055.0, "ebit": 21420.0, "profit_before_tax": 23261.0, "net_income": 17390.0, "other_income": 2485.0, "employee_benefits_expense": 66755.0, "operating_cash_flow": 22261.0, "capex": 1108.0, "free_cash_flow_reported": 21153.0, "fcf_calculated": 21153.0, "total_assets": 105544.0, "equity_owners": 69655.0, "total_equity": 69673.0, "borrowings": 2291.0, "lease_liabilities": 3985.0, "revenue_growth_pct": 6.4979, "net_income_growth_pct": 10.7502, "ebit_margin_pct": 18.2991, "net_margin_pct": 14.8563, "opex_ratio_pct": 81.7009, "employee_cost_ratio_pct": 57.0287, "effective_tax_rate_pct": 25.201, "roe_pct": 25.2179, "debt_to_equity": 0.0329, "debt_to_equity_incl_leases": 0.0901, "fcf_conversion_pct": 121.6389, "fcf_conversion_usd_pct": 122.538, "fcf_usd_mn": 2501.0, "net_income_usd_mn": 2041.0, "data_notes": "Other income includes effect of divestment of subsidiaries (cash-flow adjustment of Rs 574 cr labelled 'Divestment in subsidiaries')."}], "insights": {"FY2021": [{"title": "No prior-year comparison", "tone": "neutral", "observation": "FY2021 is the first year in the dataset.", "figures": "Revenue ₹75,379 crore; EBIT margin 20.5%; net margin 14.8%.", "explanation": "Year-on-year insights need two consecutive years. Select a later year.", "question": "What was the starting position the following years should be judged against?"}], "FY2022": [{"title": "Revenue growth", "tone": "positive", "observation": "Revenue grew 13.6% in FY2022.", "figures": "₹75,379 crore → ₹85,651 crore.", "explanation": "No earlier growth rate is available, so acceleration cannot be judged.", "question": "Is this growth rate sustainable given the order book?"}, {"title": "Operating margin declined", "tone": "negative", "observation": "EBIT margin moved from 20.5% to 18.9% (-156 bps); net margin moved from 14.8% to 15.8%.", "figures": "EBIT ₹15,437 crore → ₹16,204 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs. FY2021 EBIT includes a one-time ₹728 crore milestone bonus, so the comparison is distorted.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit grew faster than revenue", "tone": "positive", "observation": "Net income grew 21.1% while revenue grew 13.6% (gap +7.5 pp).", "figures": "Net income ₹11,145 crore → ₹13,499 crore.", "explanation": "Net income outpaced revenue, so more of each rupee of revenue reached shareholders. FY2021 net income was reduced by one-time items (₹575 cr bonus after tax and a ₹1,222 cr DTL-on-goodwill charge), which inflates FY2022 profit growth.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Cash conversion (US$ basis)", "tone": "positive", "observation": "Company-reported FCF was 113% of net income in FY2022 versus 159% in FY2021 (US$ figures).", "figures": "FCF US$2,044 mn; net income US$1,807 mn.", "explanation": "Rupee cash-flow figures for this year could not be verified, so the company's US$ figures are used for the ratio only.", "question": "What drove the change in cash conversion between the two years?"}, {"title": "Returns and leverage", "tone": "neutral", "observation": "ROE 22.2%; borrowings-to-equity 0.06x.", "figures": "Average owners' equity ₹60,914 crore; borrowings ₹3,985 crore; lease liabilities ₹2,358 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}], "FY2023": [{"title": "Revenue growth accelerated", "tone": "positive", "observation": "Revenue grew 18.5% in FY2023 versus 13.6% in FY2022.", "figures": "₹85,651 crore → ₹1,01,456 crore (change in growth rate: +4.8 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin declined", "tone": "negative", "observation": "EBIT margin moved from 18.9% to 18.2% (-70 bps); net margin moved from 15.8% to 14.6%.", "figures": "EBIT ₹16,204 crore → ₹18,483 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit lagged revenue growth", "tone": "negative", "observation": "Net income grew 10.0% while revenue grew 18.5% (gap -8.4 pp).", "figures": "Net income ₹13,499 crore → ₹14,851 crore.", "explanation": "Profitability has not kept pace with revenue growth. The reasons (costs, tax, other income) need further investigation.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Cash conversion (US$ basis)", "tone": "positive", "observation": "Company-reported FCF was 110% of net income in FY2023 versus 113% in FY2022 (US$ figures).", "figures": "FCF US$2,024 mn; net income US$1,837 mn.", "explanation": "Rupee cash-flow figures for this year could not be verified, so the company's US$ figures are used for the ratio only.", "question": "What drove the change in cash conversion between the two years?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 23.3% (prior year 22.2%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹63,660 crore; borrowings ₹2,251 crore; lease liabilities ₹2,535 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}], "FY2024": [{"title": "Revenue growth decelerated", "tone": "negative", "observation": "Revenue grew 8.3% in FY2024 versus 18.5% in FY2023.", "figures": "₹1,01,456 crore → ₹1,09,913 crore (change in growth rate: -10.1 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin was broadly flat", "tone": "neutral", "observation": "EBIT margin moved from 18.2% to 18.2% (+0 bps); net margin moved from 14.6% to 14.3%.", "figures": "EBIT ₹18,483 crore → ₹20,027 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit lagged revenue growth", "tone": "negative", "observation": "Net income grew 5.7% while revenue grew 8.3% (gap -2.6 pp).", "figures": "Net income ₹14,851 crore → ₹15,702 crore.", "explanation": "Profitability has not kept pace with revenue growth. The reasons (costs, tax, other income) need further investigation.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Free cash flow increased", "tone": "positive", "observation": "FCF moved from ₹16,348 crore to ₹21,400 crore (+30.9%). FCF was 136% of net income.", "figures": "OCF ₹22,448 crore; capex ₹1,048 crore.", "explanation": "FCF above 100% of net income means profits are converting fully into cash. FCF can fall even when profit rises if working capital or taxes paid increase.", "question": "Did receivables, unbilled revenue or tax payments absorb more cash this year?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 23.5% (prior year 23.3%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹66,834 crore; borrowings ₹2,327 crore; lease liabilities ₹3,429 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}, {"title": "Area to investigate: employee cost ratio", "tone": "negative", "observation": "Employee benefits expense was 56.8% of revenue versus 54.5% the year before.", "figures": "₹55,280 crore → ₹62,480 crore.", "explanation": "Employee cost is the largest cost for an IT services company; small ratio changes move margins noticeably. The data does not show why the ratio changed.", "question": "Was this due to wage increases, utilisation, onsite/offshore mix, or acquisitions?"}], "FY2025": [{"title": "Revenue growth decelerated", "tone": "negative", "observation": "Revenue grew 6.5% in FY2025 versus 8.3% in FY2024.", "figures": "₹1,09,913 crore → ₹1,17,055 crore (change in growth rate: -1.8 percentage points).", "explanation": "Growth measured in rupees also reflects exchange-rate movements; the company separately reports constant-currency growth, which removes that effect.", "question": "How much of the change came from volume (deals, clients) versus pricing and currency?"}, {"title": "Operating margin was broadly flat", "tone": "neutral", "observation": "EBIT margin moved from 18.2% to 18.3% (+8 bps); net margin moved from 14.3% to 14.9%.", "figures": "EBIT ₹20,027 crore → ₹21,420 crore.", "explanation": "EBIT margin shows how much of each rupee of revenue is left after operating costs.", "question": "Which cost lines (employee cost, subcontracting, D&A) moved faster or slower than revenue?"}, {"title": "Profit grew faster than revenue", "tone": "positive", "observation": "Net income grew 10.8% while revenue grew 6.5% (gap +4.3 pp).", "figures": "Net income ₹15,702 crore → ₹17,390 crore.", "explanation": "Net income outpaced revenue, so more of each rupee of revenue reached shareholders.", "question": "Is the gap driven by operations, or by items below EBIT such as other income and tax?"}, {"title": "Non-operating items contributed more to profit", "tone": "neutral", "observation": "Profit before tax minus EBIT was 7.9% of PBT in FY2025 versus 4.5% in FY2024.", "figures": "PBT ₹23,261 crore; EBIT ₹21,420 crore; other income ₹2,485 crore (prior year ₹1,495 crore).", "explanation": "Profit from other income (interest, investment gains, one-off gains) is usually less repeatable than operating profit. In FY2025 the cash-flow statement shows a ₹574 crore non-cash adjustment labelled 'Divestment in subsidiaries', indicating a divestment gain within other income.", "question": "How much of this year's profit growth would remain without non-recurring other income?"}, {"title": "Free cash flow decreased", "tone": "negative", "observation": "FCF moved from ₹21,400 crore to ₹21,153 crore (-1.2%). FCF was 122% of net income.", "figures": "OCF ₹22,261 crore; capex ₹1,108 crore.", "explanation": "FCF above 100% of net income means profits are converting fully into cash. FCF can fall even when profit rises if working capital or taxes paid increase.", "question": "Did receivables, unbilled revenue or tax payments absorb more cash this year?"}, {"title": "Returns and leverage", "tone": "positive", "observation": "ROE 25.2% (prior year 23.5%); borrowings-to-equity 0.03x.", "figures": "Average owners' equity ₹68,959 crore; borrowings ₹2,291 crore; lease liabilities ₹3,985 crore.", "explanation": "With very little debt, ROE is driven by profitability and by how much profit is returned to shareholders (dividends keep the equity base from growing quickly).", "question": "Is the low-debt structure optimal, or could capital be deployed in acquisitions or buybacks?"}, {"title": "Area to investigate: employee cost ratio", "tone": "negative", "observation": "Employee benefits expense was 57.0% of revenue versus 56.8% the year before.", "figures": "₹62,480 crore → ₹66,755 crore.", "explanation": "Employee cost is the largest cost for an IT services company; small ratio changes move margins noticeably. The data does not show why the ratio changed.", "question": "Was this due to wage increases, utilisation, onsite/offshore mix, or acquisitions?"}]}, "sources": [{"source_id": "S1", "fiscal_year": "FY2025 & FY2024", "document_title": "Audited Financial Results for the quarter and year ended March 31, 2025 (Regulation 33 filing)", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2025-04/Audited-Financial-Results-for-the-quarter-and-year-ended-March-31-2025.pdf", "page_or_section": "Consolidated Statement of Financial Results (Year ended columns); Consolidated Balance Sheet; Consolidated Statement of Cash Flows (pages not numbered in filing)", "verification_status": "Verified against official filing"}, {"source_id": "S2", "fiscal_year": "FY2025 & FY2024", "document_title": "HCLTech Q4 & Annual FY 2025 Investor Release", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2025-05/HCLTech_Q4_FY25_Investor_Release.pdf", "page_or_section": "Annual Performance Trends (Rs and US$); Annual Results Annexure - Consolidated Income Statement, Cost Breakup, Consolidated Cash Flow Summary", "verification_status": "Verified against official filing"}, {"source_id": "S3", "fiscal_year": "FY2024 & FY2023", "document_title": "HCLTech Q4 & Annual FY 2024 Investor Release (NSE filing)", "url": "https://nsearchives.nseindia.com/corporate/HCLTECH_26042024174139_InvestorRelease.pdf", "page_or_section": "Annual Results Annexure - Consolidated Income Statement; Cost Breakup; Consolidated Balance Sheet; Consolidated Cash Flow Summary", "verification_status": "Verified against official filing"}, {"source_id": "S4", "fiscal_year": "FY2023 & FY2022", "document_title": "HCLTech Annual Report 2022-23 - Directors' Report, Financial Results table", "url": "https://hcltech.com/hcl-annual-report-2023/pdfs/directors_report.pdf", "page_or_section": "Directors' Report, Section 1 'Financial Results' (Annual Report page 121)", "verification_status": "Verified against official annual report"}, {"source_id": "S5", "fiscal_year": "FY2024 & FY2023", "document_title": "HCLTech Annual Report 2023-24 - Directors' Report, Financial Results table", "url": "https://hcltech.com/hcl-annual-report-2024/pdfs/Director's-report.pdf", "page_or_section": "Directors' Report, Section 1 'Financial Results' (Annual Report page 117)", "verification_status": "Verified against official annual report"}, {"source_id": "S6", "fiscal_year": "FY2022 & FY2021", "document_title": "HCL Technologies Fourth Quarter & Annual Results FY 2022 - Investor Release", "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2022-09/HCL_Tech_Q4_FY22_Investor_Release.pdf", "page_or_section": "Page 22 'Financials in Rs (Ind AS) - Consolidated Income Statement'; Page 23 'Consolidated Balance Sheet'; Pages 1-2 footnote on one-time items", "verification_status": "Verified against official filing"}, {"source_id": "S7", "fiscal_year": "FY2023 & FY2022", "document_title": "HCLTech Q4 & Annual FY 2024 Investor Release and Q4 FY22 Investor Release - Annual Performance Trends", "url": "https://nsearchives.nseindia.com/corporate/HCLTECH_26042024174139_InvestorRelease.pdf", "page_or_section": "Annual Performance Trends - Rs (Net Income FY20-FY24)", "verification_status": "Verified against official filing"}, {"source_id": "GAP1", "fiscal_year": "FY2021 & FY2022", "document_title": "Not available from an accessible official source", "url": "", "page_or_section": "", "verification_status": "Unavailable - left blank"}], "defs": [["Revenue", "Revenue from operations (consolidated, Ind AS).", "Reported"], ["Revenue growth (%)", "(This year's revenue − last year's) ÷ last year's revenue × 100.", "Calculated"], ["EBIT", "Company-reported Earnings Before Interest and Tax = revenue − operating costs (incl. D&A); excludes other income and finance costs.", "Reported"], ["EBIT margin (%)", "EBIT ÷ revenue × 100.", "Calculated"], ["Net income (PAT)", "Profit for the year attributable to owners of HCLTech (excludes the small non-controlling interest share). This is the company's 'Net Income'.", "Reported"], ["Net profit margin (%)", "Net income ÷ revenue × 100.", "Calculated"], ["Operating expense ratio (%)", "(Revenue − EBIT) ÷ revenue × 100. Includes employee cost, outsourcing, other operating costs and D&A. Note: equals 100% − EBIT margin by construction.", "Calculated"], ["Free cash flow", "Net cash from operating activities − purchase of property, plant & equipment and intangibles (company definition; independently re-calculated and matched).", "Reported + recalculated"], ["ROE (%)", "Net income ÷ average of opening and closing equity attributable to owners × 100.", "Calculated"], ["Debt-to-equity (x)", "Interest-bearing borrowings (current + non-current) ÷ equity attributable to owners. Lease liabilities excluded (a version including them is in the table).", "Calculated"], ["FCF / net income (%)", "Free cash flow ÷ net income. Above 100% = profits fully backed by cash.", "Calculated"]]};
+const R = DATA.rows;
+const YEARS = R.map(r => r.fiscal_year);
+let state = { year: YEARS[YEARS.length - 1], from: 0, to: YEARS.length - 1, leases: false };
+
+function indian(n) {
+  if (n === null || n === undefined) return null;
+  const neg = n < 0; let s = String(Math.round(Math.abs(n)));
+  if (s.length > 3) { let head = s.slice(0, -3), tail = s.slice(-3); head = head.replace(/\B(?=(\d{2})+(?!\d))/g, ","); s = head + "," + tail; }
+  return (neg ? "-" : "") + s;
+}
+const crore = v => v == null ? "N/A" : "₹" + indian(v);
+const pc = (v, d = 1) => v == null ? "N/A" : v.toFixed(d) + "%";
+const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+/* ---------- KPI cards ---------- */
+function delta(cur, prev, kind, better, prevYear) {
+  if (prevYear === null) return ["No prior-year comparison", "neu"];
+  if (cur == null || prev == null) return ["Prior-year comparison not available", "neu"];
+  let ch, txt, th;
+  if (kind === "amt") { ch = (cur - prev) / Math.abs(prev) * 100; txt = (ch >= 0 ? "+" : "") + ch.toFixed(1) + "% vs " + prevYear; th = 0.5; }
+  else if (kind === "pp") { ch = cur - prev; txt = (ch >= 0 ? "+" : "") + ch.toFixed(1) + " pp vs " + prevYear; th = 0.1; }
+  else { ch = cur - prev; txt = (ch >= 0 ? "+" : "") + ch.toFixed(3) + "x vs " + prevYear; th = 0.005; }
+  let cls = Math.abs(ch) < th ? "neu" : ((ch > 0) === (better === "higher") ? "pos" : "neg");
+  return [(ch > 0 ? "▲ " : ch < 0 ? "▼ " : "■ ") + txt, cls];
+}
+function renderKpis() {
+  const i = YEARS.indexOf(state.year), c = R[i], p = i > 0 ? R[i - 1] : {}, py = i > 0 ? R[i - 1].fiscal_year : null;
+  const de = state.leases ? "debt_to_equity_incl_leases" : "debt_to_equity";
+  const cards = [
+    ["Revenue", crore(c.revenue), "crore", delta(c.revenue, p.revenue, "amt", "higher", py), "Income from operations, consolidated."],
+    ["Revenue growth", pc(c.revenue_growth_pct), "YoY", delta(c.revenue_growth_pct, p.revenue_growth_pct, "pp", "higher", py), "Speed of top-line growth; change in percentage points."],
+    ["EBIT margin", pc(c.ebit_margin_pct), "", delta(c.ebit_margin_pct, p.ebit_margin_pct, "pp", "higher", py), "Operating profit per ₹100 of revenue."],
+    ["Net profit margin", pc(c.net_margin_pct), "", delta(c.net_margin_pct, p.net_margin_pct, "pp", "higher", py), "Net income per ₹100 of revenue."],
+    ["Profit after tax", crore(c.net_income), "crore", delta(c.net_income, p.net_income, "amt", "higher", py), "Net income attributable to shareholders."],
+    ["Free cash flow", crore(c.free_cash_flow_reported), c.free_cash_flow_reported == null ? "" : "crore", delta(c.free_cash_flow_reported, p.free_cash_flow_reported, "amt", "higher", py), c.free_cash_flow_reported == null ? "₹ figure not verified for this year." : "Operating cash flow minus capex."],
+    ["Return on equity", pc(c.roe_pct), "", delta(c.roe_pct, p.roe_pct, "pp", "higher", py), c.roe_pct == null ? "Needs prior-year equity (not in dataset)." : "Net income ÷ average shareholders' equity."],
+    ["Debt-to-equity", c[de] == null ? "N/A" : c[de].toFixed(2), "x", delta(c[de], p[de], "x", "lower", py), (state.leases ? "Borrowings + leases" : "Borrowings") + " ÷ equity. Lower means less financial risk."],
+  ];
+  document.getElementById("kpis").innerHTML = cards.map(([n, v, u, [dt, dc], h]) =>
+    `<article class="kpi"><span class="lbl">${n}</span><div class="v">${v}<small>${u}</small></div><span class="delta ${dc}">${dt}</span><span class="help">${h}</span></article>`).join("");
+}
+
+/* ---------- SVG charts (one scale per chart, no dual axes) ---------- */
+const W = 620, H = 270, PL = 62, PR = 14, PT = 22, PB = 30;
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (m * p >= v) return m * p; return v; }
+function frame(el, ys, yMin, yMax, fmt, ticks = 5) {
+  const xs = i => PL + (W - PL - PR) * (i + 0.5) / ys.length;
+  const y = v => PT + (H - PT - PB) * (1 - (v - yMin) / (yMax - yMin));
+  let g = "";
+  for (let t = 0; t <= ticks; t++) { const v = yMin + (yMax - yMin) * t / ticks; g += `<line x1="${PL}" x2="${W - PR}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line-2)"/><text x="${PL - 8}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`; }
+  if (yMin < 0) g += `<line x1="${PL}" x2="${W - PR}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink-3)"/>`;
+  ys.forEach((yr, i) => g += `<text x="${xs(i)}" y="${H - 8}" text-anchor="middle">${yr}</text>`);
+  return { xs, y, g, bw: (W - PL - PR) / ys.length };
+}
+function mount(el, svg, rows, tipFn, bw, xs) {
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img">${svg}${rows.map((r, i) => `<rect class="hit" data-i="${i}" x="${xs(i) - bw / 2}" y="${PT}" width="${bw}" height="${H - PT - PB}" fill="transparent"/>`).join("")}</svg><div class="tip" hidden></div>`;
+  const tip = el.querySelector(".tip");
+  el.querySelectorAll(".hit").forEach(h => {
+    const show = e => { const i = +h.dataset.i; tip.innerHTML = tipFn(rows[i]); tip.hidden = false;
+      const box = el.getBoundingClientRect(), hb = h.getBoundingClientRect();
+      let left = hb.left - box.left + hb.width / 2 - tip.offsetWidth / 2; left = Math.max(0, Math.min(left, box.width - tip.offsetWidth));
+      tip.style.left = left + "px"; tip.style.top = "4px"; h.setAttribute("fill", "var(--line-2)"); h.setAttribute("fill-opacity", "0.5"); };
+    h.addEventListener("mouseenter", show); h.addEventListener("click", show);
+    h.addEventListener("mouseleave", () => { tip.hidden = true; h.setAttribute("fill", "transparent"); });
+  });
+}
+function line(f, rows, key, color, labelFmt) {
+  const pts = rows.map((r, i) => r[key] == null ? null : [f.xs(i), f.y(r[key])]);
+  let d = "", started = false;
+  pts.forEach(p => { if (!p) { started = false; return; } d += (started ? "L" : "M") + p[0] + "," + p[1]; started = true; });
+  let s = `<path class="ln" d="${d}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  pts.forEach((p, i) => { if (p) { s += `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${color}" stroke="var(--panel)" stroke-width="2"/>`; if (labelFmt) s += `<text class="lab" x="${p[0]}" y="${p[1] - 11}" text-anchor="middle">${labelFmt(rows[i][key])}</text>`; } });
+  return s;
+}
+function bars(f, rows, keys, colors, labelFmt) {
+  const n = keys.length, gw = f.bw * 0.62, w = (gw - (n - 1) * 3) / n; let s = "";
+  rows.forEach((r, i) => keys.forEach((k, j) => {
+    const v = r[k]; if (v == null) return;
+    const x = f.xs(i) - gw / 2 + j * (w + 3), y0 = f.y(0), y1 = f.y(v);
+    s += `<rect x="${x}" y="${Math.min(y0, y1)}" width="${w}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="3" fill="${colors[j]}"/>`;
+    if (labelFmt) s += `<text class="lab" x="${x + w / 2}" y="${(v >= 0 ? y1 - 6 : y1 + 14)}" text-anchor="middle">${labelFmt(v)}</text>`;
+  }));
+  return s;
+}
+const kfmt = v => v >= 1000 ? (v / 1000).toFixed(0) + "k" : v.toFixed(0);
+function renderCharts() {
+  const rows = R.slice(state.from, state.to + 1), ys = rows.map(r => r.fiscal_year);
+  // 1 Revenue
+  let mx = niceMax(Math.max(...rows.map(r => r.revenue)) * 1.12), f = frame(null, ys, 0, mx, v => "₹" + kfmt(v));
+  mount(document.getElementById("c1"), f.g + line(f, rows, "revenue", "var(--s1)", v => "₹" + indian(v)), rows,
+    r => `<b>${r.fiscal_year}</b><br>Revenue ₹${indian(r.revenue)} cr<br>YoY ${r.revenue_growth_pct == null ? "n/a" : r.revenue_growth_pct.toFixed(1) + "%"}`, f.bw, f.xs);
+  // 2 Margins
+  f = frame(null, ys, 0, 25, v => v.toFixed(0) + "%");
+  mount(document.getElementById("c2"), f.g + line(f, rows, "ebit_margin_pct", "var(--s1)", v => v.toFixed(1) + "%") + line(f, rows, "net_margin_pct", "var(--s2)", v => v.toFixed(1) + "%"), rows,
+    r => `<b>${r.fiscal_year}</b><br>EBIT margin ${pc(r.ebit_margin_pct)}<br>Net margin ${pc(r.net_margin_pct)}`, f.bw, f.xs);
+  document.getElementById("n2").textContent = ys.includes("FY2021") ? "FY2021 includes a one-time ₹728 cr milestone bonus (EBIT) and a ₹1,222 cr DTL-on-goodwill tax charge (net income). The company's FY2021 EBIT excluding the bonus is ₹16,165 cr." : "";
+  // 3 Growth
+  const gr = rows.filter(r => r.revenue_growth_pct != null);
+  if (gr.length) {
+    f = frame(null, gr.map(r => r.fiscal_year), 0, 25, v => v.toFixed(0) + "%");
+    mount(document.getElementById("c3"), f.g + bars(f, gr, ["revenue_growth_pct", "net_income_growth_pct"], ["var(--s1)", "var(--s2)"], v => v.toFixed(1)), gr,
+      r => `<b>${r.fiscal_year}</b><br>Revenue ${pc(r.revenue_growth_pct)}<br>Net income ${pc(r.net_income_growth_pct)}`, f.bw, f.xs);
+    const div = gr.map(r => { const g = r.net_income_growth_pct - r.revenue_growth_pct; return Math.abs(g) > 2 ? `${r.fiscal_year}: profit ${g > 0 ? "outpaced" : "lagged"} revenue by ${Math.abs(g).toFixed(1)} pp` : null; }).filter(Boolean);
+    document.getElementById("n3").textContent = "Where bars diverge, margins changed. " + (div.join("; ") || "No gap above 2 pp in this range.") + (gr.some(r => r.fiscal_year === "FY2022") ? ". FY2022 profit growth is inflated by one-time charges in FY2021." : "");
+  } else { document.getElementById("c3").innerHTML = '<p class="note">Select at least two years to see growth.</p>'; document.getElementById("n3").textContent = ""; }
+  // 4 Cash flow
+  f = frame(null, ys, -5000, 25000, v => kfmt(v), 6);
+  let s = f.g + bars(f, rows.map(r => ({ ...r, cap_neg: r.capex == null ? null : -r.capex })), ["operating_cash_flow", "cap_neg"], ["var(--s1)", "var(--bad)"]) + line(f, rows, "free_cash_flow_reported", "var(--s3)");
+  rows.forEach((r, i) => { if (r.operating_cash_flow == null) s += `<text x="${f.xs(i)}" y="${f.y(3000)}" text-anchor="middle">not</text><text x="${f.xs(i)}" y="${f.y(3000) + 13}" text-anchor="middle">verified</text>`; });
+  mount(document.getElementById("c4"), s, rows, r => `<b>${r.fiscal_year}</b><br>OCF ${crore(r.operating_cash_flow)}<br>Capex ${crore(r.capex)}<br>FCF ${crore(r.free_cash_flow_reported)}`, f.bw, f.xs);
+  // 5 Conversion
+  f = frame(null, ys, 0, 175, v => v.toFixed(0) + "%", 7);
+  s = f.g + bars(f, rows, ["fcf_conversion_usd_pct"], ["var(--s3)"], v => v.toFixed(0) + "%") + `<line x1="${PL}" x2="${W - PR}" y1="${f.y(100)}" y2="${f.y(100)}" stroke="var(--ink-3)" stroke-dasharray="4 4"/>`;
+  mount(document.getElementById("c5"), s, rows, r => `<b>${r.fiscal_year}</b><br>FCF/NI ${pc(r.fcf_conversion_usd_pct, 0)}<br>FCF US$${r.fcf_usd_mn} mn · NI US$${r.net_income_usd_mn} mn`, f.bw, f.xs);
+  // 6 Cost ratios
+  f = frame(null, ys, 0, 100, v => v.toFixed(0) + "%");
+  s = f.g + bars(f, rows, ["opex_ratio_pct"], ["var(--accent-soft)"]) + rows.map((r, i) => `<rect x="${f.xs(i) - f.bw * 0.31}" y="${f.y(r.opex_ratio_pct)}" width="${f.bw * 0.62}" height="2" fill="var(--s1)"/>`).join("")
+    + line(f, rows, "employee_cost_ratio_pct", "var(--s2)") + line(f, rows, "net_margin_pct", "var(--s3)");
+  mount(document.getElementById("c6"), s, rows, r => `<b>${r.fiscal_year}</b><br>Operating cost ${pc(r.opex_ratio_pct)}<br>Employee cost ${pc(r.employee_cost_ratio_pct)}<br>Net margin ${pc(r.net_margin_pct)}`, f.bw, f.xs);
+}
+
+/* ---------- Insights, table, sources ---------- */
+function renderInsights() {
+  const list = DATA.insights[state.year] || [];
+  document.getElementById("p-insights").innerHTML = `<p class="note" style="margin:0">Rule-based insights for <b>${state.year}</b>, generated by the same Python engine as the Streamlit app. Observations are facts from the data; explanations and questions are interpretation.</p>` +
+    list.map(x => `<article class="card-ins"><h4><span class="pill ${x.tone}">${x.tone}</span>${x.title}</h4><p><b>Observation:</b> ${x.observation}</p><p><b>Figures:</b> ${x.figures}</p><p><b>Explanation:</b> ${x.explanation}</p><p><b>Management question:</b> ${x.question}</p></article>`).join("");
+}
+const TROWS = [["Revenue (₹ cr)", "revenue", "m", "Reported"], ["EBIT (₹ cr)", "ebit", "m", "Reported"], ["Profit before tax (₹ cr)", "profit_before_tax", "m", "Reported"], ["Net income (₹ cr)", "net_income", "m", "Reported"], ["Operating cash flow (₹ cr)", "operating_cash_flow", "m", "Reported"], ["Capex (₹ cr)", "capex", "m", "Reported"], ["Free cash flow (₹ cr)", "free_cash_flow_reported", "m", "Reported"], ["Total assets (₹ cr)", "total_assets", "m", "Reported"], ["Owners' equity (₹ cr)", "equity_owners", "m", "Reported"], ["Borrowings (₹ cr)", "borrowings", "m", "Reported"], ["Lease liabilities (₹ cr)", "lease_liabilities", "m", "Reported"], ["Revenue growth", "revenue_growth_pct", "p", "Calculated"], ["Net income growth", "net_income_growth_pct", "p", "Calculated"], ["EBIT margin", "ebit_margin_pct", "p", "Calculated"], ["Net profit margin", "net_margin_pct", "p", "Calculated"], ["Employee cost ratio", "employee_cost_ratio_pct", "p", "Calculated"], ["Effective tax rate", "effective_tax_rate_pct", "p", "Calculated"], ["ROE (avg equity)", "roe_pct", "p", "Calculated"], ["Debt-to-equity (x)", "debt_to_equity", "r", "Calculated"], ["Debt incl. leases-to-equity (x)", "debt_to_equity_incl_leases", "r", "Calculated"], ["FCF ÷ net income (US$)", "fcf_conversion_usd_pct", "p", "Calculated"]];
+function renderTable() {
+  const rows = R.slice(state.from, state.to + 1);
+  const cell = (v, k) => v == null ? `<td class="na">Not available</td>` : `<td class="num">${k === "m" ? indian(v) : k === "p" ? v.toFixed(1) + "%" : v.toFixed(3)}</td>`;
+  document.getElementById("tbl").innerHTML = `<thead><tr><th>Metric</th><th>Type</th>${rows.map(r => `<th>${r.fiscal_year}</th>`).join("")}</tr></thead><tbody>` +
+    TROWS.map(([n, k, t, ty]) => `<tr><td>${n}</td><td class="type">${ty}</td>${rows.map(r => cell(r[k], t)).join("")}</tr>`).join("") + "</tbody>";
+  const c = R[YEARS.indexOf(state.year)];
+  document.getElementById("yearNote").textContent = `${state.year} data note: ` + (c.data_notes || "none.");
+}
+function renderSources() {
+  document.getElementById("srcTbl").innerHTML = "<thead><tr><th>ID</th><th>Years</th><th>Document</th><th>Section</th><th>Status</th></tr></thead><tbody>" +
+    DATA.sources.map(s => `<tr><td>${s.source_id}</td><td>${s.fiscal_year}</td><td>${s.url ? `<a href="${s.url}" target="_blank" rel="noopener">${s.document_title}</a>` : s.document_title}</td><td>${s.page_or_section}</td><td>${s.verification_status}</td></tr>`).join("") + "</tbody>";
+}
+
+/* ---------- Controls ---------- */
+function renderControls() {
+  document.getElementById("yearSeg").innerHTML = YEARS.map(y => `<button type="button" aria-pressed="${y === state.year}" data-y="${y}">${y}</button>`).join("");
+  document.querySelectorAll("#yearSeg button").forEach(b => b.onclick = () => { state.year = b.dataset.y; renderAll(); });
+}
+function renderAll() { renderControls(); renderKpis(); renderCharts(); renderInsights(); renderTable(); }
+const rf = document.getElementById("rangeFrom"), rt = document.getElementById("rangeTo");
+rf.innerHTML = rt.innerHTML = YEARS.map((y, i) => `<option value="${i}">${y}</option>`).join("");
+rf.value = state.from; rt.value = state.to;
+rf.onchange = () => { state.from = Math.min(+rf.value, +rt.value); state.to = Math.max(+rf.value, +rt.value); rf.value = state.from; rt.value = state.to; renderAll(); };
+rt.onchange = rf.onchange;
+document.getElementById("leaseToggle").onchange = e => { state.leases = e.target.checked; renderKpis(); };
+document.querySelectorAll('[role="tab"]').forEach(t => t.onclick = () => {
+  document.querySelectorAll('[role="tab"]').forEach(x => x.setAttribute("aria-selected", x === t));
+  ["trends", "insights", "table", "sources"].forEach(n => document.getElementById("p-" + n).hidden = n !== t.dataset.tab);
+});
+renderSources(); renderAll();
+</script>
+
+</body></html>
